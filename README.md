@@ -11,6 +11,19 @@ Les conditions en vigueur sont celles des établissements et de l’appel offici
 
 Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (branche `main`, dossier racine) ou directement dans un navigateur. La recherche locale interroge les fiches françaises et le vocabulaire indexé par page des documents anglais. Les documents originaux restent hébergés par HODACE. Les favoris sont propres à chaque navigateur et à chaque adresse du site. Aucun service d’analyse d’audience n’est intégré.
 
+## Se repérer dans l’Atlas · alpha-0.7.1.0
+
+| Rubrique | Accès |
+| --- | --- |
+| Explorer | Les 15 doctorats, Découverte, Carte européenne, Galaxie scientifique, Chemins de la connaissance |
+| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel |
+| Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
+| Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
+
+Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
+
+Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
 ## Le doctorat à l’aveugle · alpha-0.4.1.0
 
 [Ouvrir le livre dont tu es le chercheur](https://ugadavid.github.io/phd/#aveugle). Cinq chapitres suivent trois années fictives au laboratoire. Les vingt scènes permettent de comparer quatre projets. Les exemples et le lexique s’ouvrent sans voter. Choisir une ou deux activités par scène répartit un point entre elles. « Sans préférence » et « J’ai du mal à me projeter » restent hors score et sont distingués dans le bilan. Les résultats décrivent les préférences exprimées, sans prédiction d’admission.
