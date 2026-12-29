@@ -16,13 +16,29 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 | Rubrique | Accès |
 | --- | --- |
 | Explorer | Les 15 doctorats, Découverte, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Les frontières de la connaissance, Constellation humaine, Chemins de la connaissance |
-| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, Les accidents de la recherche, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
+| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, Le tribunal scientifique, Les accidents de la recherche, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
 
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## Le tribunal scientifique · alpha-0.19.0.0
+
+Dans **S’orienter → Le tribunal scientifique**, quinze procès fictifs invitent à juger une phrase, une par doctorat. [Ouvrir la première audience à Forlì](https://ugadavid.github.io/phd/#tribunal-DC9) ou [consulter le registre](https://ugadavid.github.io/phd/#tribunal-registre). **Surprends-moi !** privilégie les dossiers sans jugement. La liste et les deux flèches permettent de choisir une autre affaire.
+
+1. **Audience** — Lis l’affirmation, l’accusation et la défense. Clique sur la présidence pour un aparté du chat.
+2. **Pièces et témoins** — Lis les deux observations et ouvre les références si tu veux vérifier leur portée. Chaque question déroule la réponse d’un témoin fictif.
+3. **Délibéré** — Retiens une pièce ou les deux. Choisis entre *Étayée*, *À nuancer*, *Non établie* et *Contredite*. Tu peux ajouter 600 caractères de raisonnement. Valide avec **Rendre mon verdict**.
+4. **Jugement** — Compare ta conclusion à celle de l’Atlas. Relis les objections, découvre une reformulation et imagine la prochaine expérience. **Faire appel** rouvre le délibéré. Le verdict précédent reste au registre jusqu’à la validation de son remplacement.
+
+Les trente références et leurs synthèses proviennent des **Frontières de la connaissance**. Elles s’appuient sur les résumés ou les textes disponibles. Les plaidoiries, les répliques et les jugements sont des créations pédagogiques de l’Atlas. Ils n’engagent ni les auteurs ni le réseau. On juge la portée d’une phrase au vu du dossier. Le commentaire libre ne reçoit aucune note.
+
+**Registre** permet de reprendre une affaire et de **Copier mon bilan**. La copie inclut les motivations des verdicts validés et les références. Les brouillons en sont exclus. Chaque affaire est enregistrée dans le stockage local du navigateur sous `hodace.tribunal.1.dcN` où N désigne le numéro du doctorat. Si le stockage est indisponible, copie ton bilan avant de quitter. **Effacer cette affaire** supprime après confirmation le brouillon et le verdict de ce seul dossier.
+
+Les liens `#tribunal-DC9-pieces`, `#tribunal-DC9-delibere` et `#tribunal-DC9-jugement` ne contiennent aucune réponse. Sans verdict local, le dernier ouvre le délibéré. Tab permet d’atteindre les commandes, Entrée ou Espace d’activer un bouton. Retour retrouve une étape. Les animations respectent la préférence de réduction des mouvements.
+
 
 ## Les accidents de la recherche · alpha-0.18.0.0
 
