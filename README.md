@@ -15,7 +15,7 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 
 | Rubrique | Accès |
 | --- | --- |
-| Explorer | Les 15 doctorats, Découverte, Carte européenne, Machine à voyager dans le temps, Ma vie de doctorant, Galaxie scientifique, Constellation humaine, Chemins de la connaissance |
+| Explorer | Les 15 doctorats, Découverte, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Constellation humaine, Chemins de la connaissance |
 | S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
@@ -23,6 +23,17 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## La une de demain · alpha-0.16.0.0
+
+Dans **Explorer → La une de demain**, feuillette [La Gazette des langues](https://ugadavid.github.io/phd/#une-DC7). Les quinze éditions de 2035 sont des fictions inspirées des questions des quinze doctorats. Les personnages, événements et applications décrits sont imaginaires. Le journal ne rapporte aucun résultat réel de ces projets.
+
+- **Le kiosque** présente [les quinze unes](https://ugadavid.github.io/phd/#une-kiosque). Choisis un numéro, utilise la liste des villes et thématiques ou passe au précédent et au suivant avec les flèches du journal. **Surprends-moi !** propose un autre numéro au hasard.
+- Clique sur le chat ou sur **Le titre refusé du chat** pour lire sa proposition écartée par la rédaction. Un deuxième clic la replie.
+- **Retour en 2027** met le scénario en regard de la question, de la méthode et de l’objectif décrits dans la fiche de l’Atlas. Consulte par exemple [le dossier du DC7](https://ugadavid.github.io/phd/#une-DC7-sources). Depuis chaque fiche ou depuis la machine à voyager dans le temps, **La une de 2035** ouvre le numéro correspondant.
+- **Copier la une** reprend le texte du reportage, la mention de fiction, la question de départ et le lien public. Si le presse-papiers est indisponible, le texte s’affiche pour une copie manuelle. **Imprimer** prépare le journal seul, sans les commandes ni le titre refusé. Pour tenir sur une page, choisir A4 portrait avec des marges de 1 cm.
+- Tab parcourt les commandes, Entrée ou Espace les active. **Retour** retrouve la vue précédente. Le lien du numéro ou du dossier ne contient aucune réponse personnelle.
+
 
 ## La fabrique d’expériences · alpha-0.15.0.0
 
