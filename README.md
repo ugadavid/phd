@@ -15,7 +15,7 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 
 | Rubrique | Accès |
 | --- | --- |
-| Explorer | Les 15 doctorats, Découverte, Carte européenne, Galaxie scientifique, Chemins de la connaissance |
+| Explorer | Les 15 doctorats, Découverte, Carte européenne, Galaxie scientifique, Constellation humaine, Chemins de la connaissance |
 | S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, Mon ADN scientifique |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
@@ -23,6 +23,21 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## La constellation humaine · alpha-0.9.0.0
+
+[Rencontrer les équipes](https://ugadavid.github.io/phd/#constellation) depuis **Explorer → Constellation humaine** ou avec le bouton **Équipe** d’une fiche. L’entrée générale commence par DC7 à Barcelone.
+
+- Choisis un doctorat. Les étoiles indiquent la direction (or), la codirection (bleu) et l’accueil en séjour (turquoise). Le centre ouvre la fiche du projet. Tab puis Entrée permettent de parcourir les personnes au clavier.
+- Sélectionne un nom pour découvrir son rôle, le travail prévu, une question à lui poser et, lorsqu’une page a pu être identifiée, un lien institutionnel. Les questions sont des suggestions de l’Atlas. Les liens externes renvoient à un profil, une équipe ou un projet.
+- Essaie [Alice Henderson dans DC7](https://ugadavid.github.io/phd/#constellation-DC7-18), puis suis-la vers DC11. Retour retrouve la rencontre précédente. Rencontre surprise choisit une autre personne. La pause arrête la montgolfière. La réduction des animations du système est respectée.
+- L’annuaire accepte les accents facultatifs et combine rôle, établissement, nom, thème, code DC et ville. La recherche reste dans la mémoire de l’onglet. L’adresse de la rencontre contient uniquement les identifiants publics du doctorat et de la personne.
+
+### Sources et méthode
+
+Les 15 fiches de [l’appel HODACE](https://www.hodace-msca-dn.eu/call-applications) ont été relues le 29 décembre 2026. Les rubriques de supervision et de mobilité (première page et suite des séjours) donnent 60 rôles pour 45 personnes. Une même étoile représente les deux rôles de Cristiana Cervini dans DC12. Les variantes Andrei C. Miu (DC4) et Andrei Miu (DC12) sont rapprochées à Babeș-Bolyai. Le réseau décrit l’encadrement annoncé, sans identifier les candidats ni anticiper le recrutement.
+
+Les passerelles humaines suivent une personne nommée dans plusieurs fiches. Les affinités scientifiques proposent jusqu’à trois autres équipes en comptant les thèmes et méthodes qu’elles partagent avec le projet dans la galaxie. Une proximité thématique ne prouve aucune collaboration. Les références à vérifier utilisent la correspondance exacte de signatures abrégées du catalogue, avec un risque d’homonymie. Le bouton PDF utilise le lecteur local existant. Les filtres et la navigation dans cette vue ne nécessitent ni PDF ni réponses d’orientation.
 
 ## Mon ADN scientifique · alpha-0.8.0.0
 
