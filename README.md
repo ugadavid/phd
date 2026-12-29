@@ -15,7 +15,7 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 
 | Rubrique | Accès |
 | --- | --- |
-| Explorer | Les 15 doctorats, Découverte, Dans la tête d’un apprenant, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Les frontières de la connaissance, Constellation humaine, Chemins de la connaissance |
+| Explorer | Les 15 doctorats, Découverte, Dans la tête d’un apprenant, Laboratoire des illusions linguistiques, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Les frontières de la connaissance, Constellation humaine, Chemins de la connaissance |
 | S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, Le tribunal scientifique, Les accidents de la recherche, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
@@ -23,6 +23,25 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## Laboratoire des illusions linguistiques
+
+Dans **Explorer → Laboratoire des illusions linguistiques** ([accès direct](https://ugadavid.github.io/phd/#illusions)), commence par « Changer le décor ». Choisis ensuite une carte ou « Surprends-moi ! », qui privilégie les épreuves sans bilan. Lis la consigne puis lance la série. Chaque débriefing explique le phénomène, donne une référence et propose des pistes vers les doctorats de l’Atlas. Ces jeux originaux sont des démonstrations pédagogiques indépendantes des protocoles HODACE.
+
+| Épreuve | Ce que tu fais |
+| --- | --- |
+| [Les encres rebelles](https://ugadavid.github.io/phd/#illusions-1) | Choisis la couleur de l’encre pour 16 mots. |
+| [Le mot d’avant](https://ugadavid.github.io/phd/#illusions-2) | Décide si la seconde forme de chacune des 24 paires est un mot français. |
+| [Trois langues, deux touches](https://ugadavid.github.io/phd/#illusions-3) | Repère la couleur de 24 mots en français, espagnol et anglais. |
+| [La valise des mots](https://ugadavid.github.io/phd/#illusions-4) | Reconstitue six séries de trois à cinq mots, avec ou sans calcul intercalé. |
+| [Sur le bout de la langue](https://ugadavid.github.io/phd/#illusions-5) | Cherche six mots en silence, demande une amorce si tu veux, puis compare avec la solution. |
+| [La voyelle caméléon](https://ugadavid.github.io/phd/#illusions-6) | Classe 14 sons synthétiques. Épreuve facultative, sans micro. Règle le volume très bas avant de lancer les sons ou les deux repères. |
+
+Utilise la souris, le tactile ou les touches **F** et **J** quand elles sont indiquées. Pour les trois premières épreuves, les deux essais guidés ne comptent pas. Conserve le même mode de réponse. Les médianes portent sur les réponses correctes de 150 à 5 000 ms incluses. Les erreurs et les temps écartés sont comptés séparément. Le labo suspend le calcul des écarts si tu changes de mode ou si l’un des deux groupes contient moins de trois temps retenus. Les seuils sont des choix de conception. Les séries courtes, les mots tirés au sort et le matériel limitent l’interprétation. Aucun diagnostic ou classement de niveau.
+
+**Pause**, **Échap** ou la perte de focus de la fenêtre interrompent la série. L’essai en cours est rejoué à la reprise. La série en pause reste dans l’onglet jusqu’au rechargement. Seule une série terminée remplace le dernier bilan de l’épreuve dans le stockage local du navigateur. Les réponses et les temps ne sont pas transmis. Un message signale les problèmes de stockage.
+
+Dans [Mon carnet](https://ugadavid.github.io/phd/#illusions-carnet), consulte ou efface un résultat après confirmation. « Copier mon bilan complet » rassemble les séries terminées, les essais et les références. « Copier mon bilan » se limite à l’épreuve affichée. Si le presse-papiers est indisponible, sélectionne et copie le texte proposé. Le lien vers un bilan ne contient aucune réponse et ouvre la préparation si le bilan manque sur cet appareil.
 
 ## Dans la tête d’un apprenant · alpha-0.20.0.0
 
