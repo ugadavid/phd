@@ -9,13 +9,13 @@ Les conditions en vigueur sont celles des établissements et de l’appel offici
 
 ## Utilisation
 
-Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (branche `main`, dossier racine) ou directement dans un navigateur. La recherche locale interroge les fiches françaises et le vocabulaire indexé par page des documents anglais. Les documents originaux restent hébergés par HODACE. Les favoris sont propres à chaque navigateur et à chaque adresse du site. Aucun service d’analyse d’audience n’est intégré.
+Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (branche `main`, dossier racine) ou directement dans un navigateur. La recherche locale interroge les fiches françaises et le vocabulaire indexé par page des documents anglais. Les documents originaux restent hébergés par HODACE. Les favoris sont propres à chaque navigateur et à chaque adresse du site. Un pixel de fréquentation est chargé une fois par page. Voir la rubrique Fréquentation.
 
 ## Se repérer dans l’Atlas · alpha-0.7.1.0
 
 | Rubrique | Accès |
 | --- | --- |
-| Explorer | Les 15 doctorats, Découverte, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Les frontières de la connaissance, Constellation humaine, Chemins de la connaissance |
+| Explorer | Les 15 doctorats, Découverte, Dans la tête d’un apprenant, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Les frontières de la connaissance, Constellation humaine, Chemins de la connaissance |
 | S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, Le tribunal scientifique, Les accidents de la recherche, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
@@ -23,6 +23,28 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## Dans la tête d’un apprenant · alpha-0.20.0.0
+
+Dans **Explorer → Dans la tête d’un apprenant**, [ouvre la scène du quai](https://ugadavid.github.io/phd/#cerveau-1). La phrase anglaise est découpée en cinq groupes de mots. Quel détail manque pour retrouver ton train ?
+
+1. Choisis **Figer l’essai A** puis baisse le bruit jusqu’au silence. Compare les deux versions sous « Qu’est-ce qui a changé ? ». Un essai figé concerne uniquement la scène choisie. **Revenir à A** reprend ses réglages et **Retirer A** enlève la comparaison. **Réinitialiser** rétablit les curseurs de départ sans supprimer A.
+2. Clique sur un numéro de la coupe ou sur **Percevoir**, **Comprendre**, **Retenir** et **Répondre**. Le jeu présente successivement les groupes perçus en anglais, leur sens en français, les détails gardés en mémoire et une reformulation en anglais. Les points de suspension marquent les absences. **Copier mon bilan** reprend les réglages et les quatre étapes, y compris A si tu l’as figé.
+3. Confie **VIDER LE CACHE** au chat. Les deux dernières étapes se vident. **ROLLBACK** recalcule la mémoire et la réponse avec les réglages courants. Ces commandes n’effacent aucune donnée du navigateur. Les scènes et leurs réglages suivent l’historique de l’onglet. Les liens ne portent que le numéro de la scène.
+4. Essaie les autres situations avec le menu ou **Surprends-moi !**. Retour retrouve une scène déjà visitée. Tab atteint les commandes, les flèches déplacent un curseur. Pause suspend les animations. La préférence système de réduction des mouvements est respectée.
+
+| Scène | À essayer | Fiches et manips associées |
+| --- | --- | --- |
+| [Sur le quai](https://ugadavid.github.io/phd/#cerveau-1) | Isoler l’effet du bruit | DC2, DC7, DC11 |
+| [Au café](https://ugadavid.github.io/phd/#cerveau-2) | Comparer vocabulaire connu et ressemblance entre langues | DC4, DC6, DC13 |
+| [Face au jury](https://ugadavid.github.io/phd/#cerveau-3) | Réduire l’anxiété à l’oral et comparer compréhension et réponse | DC5, DC12, DC15 |
+| [En cabine](https://ugadavid.github.io/phd/#cerveau-4) | Observer ce qui reste après l’écoute en jouant sur la fatigue | DC1, DC3, DC14 |
+| [En visioconférence](https://ugadavid.github.io/phd/#cerveau-5) | Modifier la familiarité avec l’accent puis le débit | DC8, DC9, DC10 |
+
+**Écouter** lit la phrase originale sur demande si le navigateur dispose d’une voix anglaise locale. Seul le débit agit sur cette lecture. Les sept curseurs modifient la simulation écrite. Le jeu n’ajoute aucun bruit et n’utilise aucun microphone.
+
+La coupe est une métaphore graphique. Les seuils de disparition et les phrases sont inventés pour le jeu. Les nombres comptent des groupes de mots dans une situation fictive. Ils ne mesurent aucune aptitude personnelle et n’indiquent aucune localisation anatomique. La rubrique **Explorer côté recherche** distingue les règles du jeu, les sept références commentées et les liens thématiques vers les doctorats. Les articles n’étalonnent pas la simulation.
+
 
 ## Le tribunal scientifique · alpha-0.19.0.0
 
