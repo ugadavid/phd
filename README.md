@@ -16,13 +16,28 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 | Rubrique | Accès |
 | --- | --- |
 | Explorer | Les 15 doctorats, Découverte, Carte européenne, Machine à voyager dans le temps, Ma vie de doctorant, Galaxie scientifique, Constellation humaine, Chemins de la connaissance |
-| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, Le détective scientifique, Mon ADN scientifique, Le seizième doctorat |
+| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, Le détective scientifique, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
 
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## L’arbre des connaissances · alpha-0.14.0.0
+
+Dans **S’orienter → [L’arbre des connaissances](https://ugadavid.github.io/phd/#arbre)**, explore l’ensemble du verger ou choisis un doctorat. Depuis une fiche doctorale, **Mes connaissances** ouvre l’arbre correspondant. Les branches pâles ne font pas partie du parcours choisi.
+
+1. Choisis les racines communes ou une des six branches. Les trois fondamentaux et les vingt-quatre autres gestes ont chacun un petit défi. Ouvre son titre, essaie de répondre, puis compare ton raisonnement à la piste proposée. Tu peux aussi retrouver les autres projets concernés. Au clavier, utilise Tab puis Entrée ou Espace.
+2. Choisis **À découvrir**, **En cours** (une fleur) ou **Acquis** (un fruit). Un nouveau clic sur le même niveau l’annule. Une feuille sans réponse reste **À situer**. Le chat sur la balançoire a quelques conseils très personnels.
+3. **Prochain défi** ouvre le premier geste restant. **Surprends-moi !** tire un défi parmi les gestes sans fruit ou dans toute la sélection si la récolte est complète.
+4. Dans **[Mon parcours](https://ugadavid.github.io/phd/#arbre-parcours)**, les racines précèdent les branches. Dans chaque groupe, les exercices en cours passent en premier, suivis des pistes du profil à confirmer, des gestes à découvrir puis de ceux qui restent à situer. En cas d’égalité, priorité aux gestes partagés par le plus de projets, puis à l’ordre des feuilles. Les acquis restent révisables dans **Ma récolte**.
+5. Ouvre un parcours, par exemple [celui du DC7](https://ugadavid.github.io/phd/#arbre-DC7-parcours), pour un défi final et des liens vers la simulation, l’enquête, la fiche et la bibliographie. Les liens ne contiennent aucun niveau personnel.
+
+Les rapprochements entre gestes et projets s’appuient sur les méthodes des 15 fiches. Ce sont des propositions pédagogiques indépendantes. Les compteurs indiquent les acquis que tu déclares parmi les gestes retenus. Ils ne mesurent ni un niveau certifié ni une probabilité d’admission. Le questionnaire de l’onglet ou le bilan collé dans Mon ADN scientifique peut signaler des feuilles à confirmer selon les compétences et domaines indiqués. L’exemple fictif est ignoré. Aucune réponse du questionnaire ne valide automatiquement un acquis.
+
+Les niveaux sont partagés entre les parcours et enregistrés dans le stockage local du navigateur pour cette adresse. Un avertissement signale un échec de sauvegarde. **Copier mon bilan** reprend les niveaux et les exercices de la sélection en cours, sans envoi automatique. Si la copie est bloquée, le texte est prêt à sélectionner. **Comment pousse mon arbre ? → Effacer mes niveaux** retire les choix de l’arbre pour les 15 doctorats après confirmation, en préservant les autres rubriques.
+
 
 ## Le détective scientifique · alpha-0.13.0.0
 
