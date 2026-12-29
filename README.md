@@ -15,7 +15,7 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 
 | Rubrique | Accès |
 | --- | --- |
-| Explorer | Les 15 doctorats, Découverte, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Constellation humaine, Chemins de la connaissance |
+| Explorer | Les 15 doctorats, Découverte, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Les frontières de la connaissance, Constellation humaine, Chemins de la connaissance |
 | S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
@@ -23,6 +23,18 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## Les frontières de la connaissance · alpha-0.17.0.0
+
+Dans **Explorer → [Les frontières de la connaissance](https://ugadavid.github.io/phd/#frontieres)**, chaque doctorat inspire une question ouverte, une scène fictive et deux pistes parfois complémentaires. Ce sont des formulations pédagogiques indépendantes. Elles ne représentent ni les positions des équipes ni les résultats des projets HODACE.
+
+1. Choisis un débat dans la liste ou avec les flèches. **Surprends-moi !** privilégie les débats sans avis après lecture. Clique sur le paysage pour consulter le guide à moustaches.
+2. Indique ton intuition si tu le souhaites, puis ouvre **Les études**. Chaque notice résume une publication à partir du résumé ou du texte disponible. Les liens externes ouvrent les notices ou articles originaux. L’accès intégral peut être restreint. Les 30 références sont une sélection thématique au 29 décembre 2026. Certaines études portent sur des populations, des langues ou des tâches différentes du projet. Les deux notices ne constituent ni une revue systématique ni un vote pour chaque piste.
+3. Examine la limite des travaux et l’expérience imaginée par l’Atlas. Tu peux retenir une piste, combiner les deux ou réserver ton avis. Reviens à la fiche, à la fabrique ou à la Gazette pour le même DC.
+4. **[Mon carnet](https://ugadavid.github.io/phd/#frontieres-carnet)** compare uniquement les paires complètes pour compter les changements. **Copier mon bilan** réunit questions, pistes, réponses, limites et liens. Si la copie automatique échoue, utilise Ctrl+C ou ⌘C sur le texte sélectionné.
+
+Les deux choix par débat restent modifiables et effaçables dans ce navigateur (clé locale `hodace.frontieres.1`). Sans stockage, copie le bilan avant de quitter. Aucun choix dans les liens tels que [DC7](https://ugadavid.github.io/phd/#frontieres-DC7) et [études du DC10](https://ugadavid.github.io/phd/#frontieres-DC10-etudes). Tab puis Entrée ou Espace permettent de naviguer. L’animation respecte la préférence de réduction des mouvements.
+
 
 ## La une de demain · alpha-0.16.0.0
 
