@@ -16,13 +16,27 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 | Rubrique | Accès |
 | --- | --- |
 | Explorer | Les 15 doctorats, Découverte, Carte européenne, Machine à voyager dans le temps, Ma vie de doctorant, Galaxie scientifique, Constellation humaine, Chemins de la connaissance |
-| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, Le détective scientifique, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
+| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
 
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## La fabrique d’expériences · alpha-0.15.0.0
+
+Dans **S’orienter → [La fabrique d’expériences](https://ugadavid.github.io/phd/#fabrique)**, pars du DC7 ou sélectionne un des 15 thèmes. **Créer une expérience** rejoint le thème concerné depuis la fiche, le débriefing du laboratoire ou un parcours individuel dans l’arbre. Les questions et les protocoles sont des variations pédagogiques inventées pour l’Atlas. Aucune valeur ne décrit une étude réelle.
+
+1. **Protocole.** Choisis un public, un effectif total (12 à 120 personnes fictives), une activité témoin A ou une attente sans activité, une variante B, une répartition, un délai, un instrument et une hypothèse. Les groupes sont de même taille. Clique sur le chat pour lire son avis. **Surprends-moi !** change de thème. **Réglages initiaux** réinitialise le formulaire du thème en cours.
+2. **Lancer la simulation** crée un nouveau tirage. Chaque personne reçoit une note avant et après sur 100. Le gain est la différence entre ces deux notes. L’écart compare le gain moyen de B à celui de A, avant arrondi. Sur le graphique, la position horizontale indique le gain individuel et le trait foncé marque la moyenne du groupe. La dispersion verticale sert à distinguer les points. Déplie les lignes pour retrouver les scores.
+3. **La combine du chat** écarte visuellement le tiers des participants de B ayant le moins progressé et recalcule les moyennes. Compare le résultat biaisé au tirage complet. **Rétablir tout le monde** annule le tri. L’export CSV (UTF-8, séparateur point-virgule), le bilan, le carnet et l’interprétation conservent toujours les groupes complets.
+4. **Interprétation.** Choisis une conclusion et confronte-la à ton hypothèse. La marge de 2 points est une convention de jeu. Aucun test de significativité n’est effectué. Les conseils dépendent de tes choix. **Ouvrir le capot de la simulation** présente les effets programmés, le bruit et les limites de l’exercice.
+5. Pour comparer à réglages identiques, utilise **Nouveau tirage** ou **Refaire un tirage**. Pour isoler une modification, choisis **Modifier le protocole**, change par exemple le délai, puis **Même échantillon**. Ce bouton reprend les personnes et les variations aléatoires du dernier essai compatible (même thème, population et effectif). Changer la répartition peut changer les groupes. Une nouvelle hypothèse seule ne modifie aucun score.
+6. **[Mes essais](https://ugadavid.github.io/phd/#fabrique-carnet)** donne accès aux 20 derniers tirages dans ce navigateur. **Résultats** retrouve le tirage choisi. **Reprendre** remet ses paramètres dans le formulaire. **Copier mon bilan** copie les réglages, les moyennes, ta lecture et les conseils. Si le presse-papiers est bloqué, le texte est proposé pour la copie manuelle.
+
+Tab atteint les contrôles, les flèches changent une liste, Entrée ou Espace active un bouton. **Retour** retrouve les étapes de l’Atlas. Le lien public identifie le thème sans tes paramètres. Aucun résultat n’est envoyé automatiquement. Si le stockage échoue, un avertissement invite à garder une copie du bilan. **Effacer mes essais** supprime uniquement les réglages et les simulations de la fabrique après confirmation.
+
 
 ## L’arbre des connaissances · alpha-0.14.0.0
 
