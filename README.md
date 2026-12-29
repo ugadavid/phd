@@ -15,7 +15,7 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 
 | Rubrique | Accès |
 | --- | --- |
-| Explorer | Les 15 doctorats, Découverte, Dans la tête d’un apprenant, Laboratoire des illusions linguistiques, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Les frontières de la connaissance, Constellation humaine, Chemins de la connaissance |
+| Explorer | Les 15 doctorats, Découverte, Dans la tête d’un apprenant, Laboratoire des illusions linguistiques, L’évolution d’une langue, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Les frontières de la connaissance, Constellation humaine, Chemins de la connaissance |
 | S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, Le tribunal scientifique, Les accidents de la recherche, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
@@ -23,6 +23,21 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## L’évolution d’une langue · alpha-0.22.0.0
+
+Dans **Explorer → [L’évolution d’une langue](https://ugadavid.github.io/phd/#evolution)**, mille habitants parlent le néri en 500. Décide du peuplement de Cime et de Rive, puis choisis une suite par siècle. En 2000, ouvre une malle de six messages à déchiffrer. La carte, la langue et les événements sont fictifs.
+
+- **La vallée** montre les trois villages. Sélectionne un lieu sur la carte pour lire sa phrase avec la traduction. Compare quatre phrases dans les trois parlers. Dès 1500, les graphies imprimées apparaissent sous les transcriptions des sons. Pause suspend les animations. Le paysage respecte la préférence de réduction des mouvements.
+- **[Les douze mots](https://ugadavid.github.io/phd/#evolution-lexique)** retrace chaque changement et les éditions du dictionnaire pour le mot choisi. Une date ramène à la carte. Pour revoir les siècles vécus, utilise les boutons de la frise, son curseur ou les flèches du clavier quand il est sélectionné.
+- **[Les vols du chat](https://ugadavid.github.io/phd/#evolution-vols)** compare les mêmes décisions avec et sans cinq transports de mots, en 800, 1100, 1400, 1700 et 2000. Le compteur indique combien de formes orales diffèrent à la date affichée. Certains emprunts ont pu disparaître. Basculer entre les deux histoires recalcule tout le parcours et demande confirmation avant d’effacer les réponses du défi.
+- **[Le défi de 2000](https://ugadavid.github.io/phd/#evolution-defi)** propose trois traductions par message avec le lexique de départ. Le corrigé devient disponible après les six réponses. On peut refaire le défi en gardant la vallée.
+
+Revenir à une date passée conserve la suite. Refaire le même choix permet de la parcourir. Un choix différent remplace cette partie de l’histoire et efface les réponses du défi après confirmation. **Recommencer** réinitialise toute la simulation après confirmation.
+
+Une seule partie reste dans le stockage local du navigateur. Les liens ne contiennent ni décisions ni réponses. Au rechargement, on retrouve la dernière époque atteinte si le stockage est disponible. **Copier mon voyage** rassemble toutes les décisions, le lexique de la dernière époque atteinte, les écarts entre les deux histoires et les réponses éventuelles. Si la copie automatique échoue, copie le texte sélectionné avec Ctrl+C ou ⌘C.
+
+Les changements de sons, emprunts et choix grammaticaux suivent des règles écrites pour le jeu. Le peuplement sert au récit. Il ne prédit pas les changements linguistiques. La simulation ne mesure pas l’intercompréhension réelle. Les explications intégrées donnent accès aux DC6 et DC12 et à une [lecture sur la reconstruction linguistique](https://ecampusontario.pressbooks.pub/essentialsoflinguistics2/chapter/14-8-reconstructing-the-past/).
 
 ## Laboratoire des illusions linguistiques
 
