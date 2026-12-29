@@ -44,3 +44,21 @@ Le calcul s’effectue dans le navigateur. Les chemins traversent un à trois pr
 La sélection présente jusqu’à quatre itinéraires. Les questions préparées disposent d’un chemin de départ. Le calcul favorise ensuite les chemins courts et les types de liens variés. Le tracé est schématique. Les rapprochements et les questions de lecture ne constituent ni des résultats scientifiques ni des preuves de collaboration.
 
 Les liens utilisent la forme `#chemins-départ-arrivée-itinéraire-étape`, avec des indices à partir de zéro. Conserver l’ordre des entrées de la galaxie et des itinéraires pour maintenir les liens partagés. Avec le catalogue de cette version, les 595 paires distinctes sont reliées.
+
+## Le laboratoire virtuel · alpha-0.7.0.0
+
+[Entrer dans le labo](https://ugadavid.github.io/phd/#labo). Les quinze ateliers constituent des simulations pédagogiques originales inspirées des méthodes des fiches. Les dialogues, signaux, scènes et jeux de données sont fictifs. L’Atlas ne recueille aucune mesure clinique et ne prédit pas les chances d’admission.
+
+1. Choisir un atelier, utiliser « Surprends-moi » ou ouvrir « Essayer au labo » depuis une fiche. Les manips qui restent à terminer sont proposées en priorité par le tirage.
+2. Effectuer la manip. La zone « Mes observations » indique ce qui reste à faire. Tab parcourt les commandes, les flèches règlent les curseurs. Les étapes déjà atteintes restent accessibles.
+3. Passer à l’analyse, choisir une décision de méthode et lire le débrief. La fiche de synthèse, le renvoi au PDF local et la bibliographie permettent de comparer la simulation au vrai sujet.
+4. Donner éventuellement son avis. [Mon carnet](https://ugadavid.github.io/phd/#labo-carnet) regroupe les manips terminées par envie de poursuivre. « Copier mon bilan » copie les observations, les choix et les avis à la demande. Si le presse-papiers est indisponible, une zone de copie manuelle apparaît.
+
+### Démonstrations
+
+- [DC5 · Le silence entre les sons](https://ugadavid.github.io/phd/#labo-DC5). Changer le seuil de détection sur la même enveloppe synthétique. À 200 ms, trois pauses totalisent 950 ms. À 400 ms, une seule pause de 410 ms subsiste.
+- [DC6 · Les faux amis du café](https://ugadavid.github.io/phd/#labo-DC6). Choisir le sens de trois mots italiens en espagnol, avec ou sans phrase. La distance calculée porte sur les graphies.
+- [DC7 · Deux voyelles, deux histoires](https://ugadavid.github.io/phd/#labo-DC7). Sur demande, le navigateur utilise une voix anglaise locale via Web Speech. Chaque mot dispose aussi d’une transcription phonétique.
+- [DC14 · Les yeux et le stylo](https://ugadavid.github.io/phd/#labo-DC14). Déplacer le curseur ou lancer la scène de cinq secondes. Marquer l’instant où la note change pendant une fixation simulée.
+
+Le labo fonctionne dans le navigateur sans accès au micro ou à la caméra. Le stockage local conserve les essais et les avis sur cet appareil dans ce profil de navigateur. En cas d’indisponibilité, un avertissement signale que le travail reste dans la page en cours. Modifier une manip rouvre son analyse et conserve l’avis. « Recommencer » au débrief remplace l’essai et son avis après confirmation. Les liens publics vers les ateliers ne contiennent aucune réponse. La lecture des passages sources requiert les PDF locaux.
