@@ -16,13 +16,34 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 | Rubrique | Accès |
 | --- | --- |
 | Explorer | Les 15 doctorats, Découverte, Carte européenne, Galaxie scientifique, Constellation humaine, Chemins de la connaissance |
-| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, Mon ADN scientifique |
+| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
 
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## Le seizième doctorat · alpha-0.10.0.0
+
+[Composer un projet personnel](https://ugadavid.github.io/phd/#seizieme) depuis **S’orienter → Le seizième doctorat** ou depuis le portrait personnel de **Mon ADN scientifique**. Cette expérience indépendante est fictive et hors appel. Le réseau HODACE propose toujours quinze doctorats.
+
+1. **Composer** — essaie le brouillon A, qui combine la prononciation (DC7), l’anglais avec des adultes sourds ou malentendants (DC11) et le corpus multimodal (DC9). Les listes proposent les quinze sources pour chacun des trois choix. Le sujet fournit une hypothèse, un protocole et un critère. Le public et la méthode apportent des adaptations, une piste de croisement et des questions de faisabilité. Certaines combinaisons nécessitent de revoir la tâche, la langue ou l’équipement.
+2. **Personnaliser** — précise ton idée, ce que tu souhaites réaliser toi-même et ton parcours. Tu peux remplacer le titre, la question, l’hypothèse, le protocole et le critère. Les formulations personnelles restent prioritaires quand tu changes de source. Vide le champ pour rétablir la suggestion. Les textes proposés sont rédigés à l’avance et assemblés localement.
+3. **Vérifier** — ouvre les fiches d’origine et les notices du catalogue dans l’aperçu. Jusqu’à trois titres par source sont proposés parmi les références identifiées, en privilégiant les lectures sélectionnées, les DOI puis les années récentes. Une simple mention probable est exclue. Les références communes sont dédoublonnées. Si un projet n’a aucun titre exploitable, l’atelier l’indique. Les lectures ne valident pas à elles seules la nouvelle hypothèse. Décoche une référence pour l’écarter du texte.
+4. **Relire et copier** — vérifie le texte complet, y compris les éléments personnels, avant de le copier ou de télécharger le même contenu au format Markdown. En cas de refus du presse-papiers, utilise la sélection proposée et Ctrl+C ou ⌘C.
+
+### Partir de mon ADN
+
+Le bouton prévisualise un trio, à appliquer au brouillon choisi. L’éventuel bilan collé dans Mon ADN remplace l’orientation en cours pour cette proposition. L’exemple fictif et les scènes à l’aveugle avant révélation sont exclus. L’ajout des acquis au parcours nécessite de cocher la case correspondante.
+
+Pour chaque choix, la règle exploratoire part du score d’orientation disponible (sinon zéro). Elle ajoute jusqu’à 40 points pour l’affinité avec l’axe actif correspondant, 20 pour « Je signe ! » ou −25 pour « Peu pour moi », 10 pour une première place dans le bilan à l’aveugle et 5 par lecture identifiée, dans la limite de 10. Les sources sont retenues dans l’ordre sujet, public et méthode, avec priorité à une fiche distincte ayant un total positif. Les ex æquo suivent l’ordre du classement d’orientation. Ces points servent seulement à proposer une combinaison. Ils ne mesurent ni sa validité scientifique ni les chances de recrutement. « Surprends-moi » pioche parmi quinze exemples et ne modifie aucun questionnaire.
+
+### Brouillons et confidentialité
+
+Les trois brouillons A, B et C sont indépendants. L’atelier enregistre chaque modification dans le stockage local du navigateur et vérifie la relecture. Le bouton × rétablit l’exemple du brouillon choisi après confirmation. Retour et Suivant parcourent les étapes et les brouillons sans annuler les modifications. Au clavier, utilise Tab puis les flèches dans les listes. La pause arrête la montgolfière. Les préférences de réduction des animations sont respectées.
+
+Les textes personnels restent dans ce profil de navigateur et peuvent être lus par toute personne qui y a accès. Aucun envoi automatique ni insertion dans l’adresse. Le lien ouvre l’atelier sans transmettre le contenu du projet. Si le stockage est bloqué ou avant d’effacer les données du site, conserve une copie du texte. Un fichier Markdown est une copie de lecture, sans réimport automatique.
 
 ## La constellation humaine · alpha-0.9.0.0
 
