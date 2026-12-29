@@ -16,13 +16,30 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 | Rubrique | Accès |
 | --- | --- |
 | Explorer | Les 15 doctorats, Découverte, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Les frontières de la connaissance, Constellation humaine, Chemins de la connaissance |
-| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
+| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, Les accidents de la recherche, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
 
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## Les accidents de la recherche · alpha-0.18.0.0
+
+Dans **S’orienter → [Les accidents de la recherche](https://ugadavid.github.io/phd/#accidents-DC7)**, prends une décision par mois pendant trois années fictives. Les quinze doctorats partagent une trame de 36 événements. Le thème, les objections scientifiques et le paysage du bureau dépendent de ton choix. Les règles, les montants, le calendrier et les verdicts sont des inventions du jeu.
+
+1. Sélectionne un DC. Les trois options annoncent leurs effets directs avant plafonnement des jauges entre 0 et 100. Le budget fictif commence à 2 400 €. Une dépense qui le dépasserait est désactivée. Le chat partage une note différente chaque mois.
+2. Surveille la progression du manuscrit, la rigueur, l’énergie et le moral. Dix décisions ont des conséquences différées qui apparaissent à l’ouverture du mois concerné. Avant le mois 36, une énergie ou un moral à zéro déclenche une pause dans le jeu (−7 de manuscrit, +24 d’énergie, +16 de moral).
+3. Pour soutenir dans le jeu, termine avec au moins 90 de manuscrit, 65 de rigueur, 10 d’énergie et 15 de moral. Les autres issues indiquent les seuils manquants.
+4. **Mon journal** retrace les effets de tes décisions. **Copier mon bilan** fonctionne aussi en cours de partie, avec une sélection manuelle de secours. **Annuler mon choix** revient d’un mois. **Retour** navigue entre les écrans. **Recommencer** demande confirmation pour le seul DC sélectionné. Tab puis Entrée ou Espace activent les commandes. Les animations respectent la réduction des mouvements.
+
+Une partie par doctorat est conservée dans ce navigateur, sous la clé locale `hodace.accidents.1.dcN` où N est le numéro du doctorat. Seuls les choix y sont enregistrés. En cas d’indisponibilité du stockage, copie le bilan avant de quitter. [Le lien du journal](https://ugadavid.github.io/phd/#accidents-DC7-journal) ne contient aucune décision.
+
+## Fréquentation · intégration permanente
+
+Conserver l’unique image invisible de **Y a quelqu’un ?** en fin de document, hors du rendu dynamique et des gestionnaires de navigation. Un chargement du document demande le pixel à `passage.skys.fr` avec la clé fixe de l’Atlas. Le navigateur transmet au serveur les informations habituelles de connexion. L’intégration n’ajoute ni cookie ni identifiant de visiteur. La politique `no-referrer` empêche l’envoi de l’adresse de provenance. Aucun choix, PDF, contenu du journal ou paramètre de navigation n’est ajouté à la requête.
+
+À chaque évolution, intercepter le pixel en test pour éviter de compter les essais. Vérifier un seul appel au chargement, l’absence d’en-tête Referer et de place occupée, aucun nouvel appel en changeant d’écran ou de doctorat, un appel supplémentaire sur rechargement complet et le fonctionnement du site si la requête est bloquée.
 
 ## Les frontières de la connaissance · alpha-0.17.0.0
 
