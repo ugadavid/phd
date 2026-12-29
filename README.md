@@ -16,13 +16,27 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 | Rubrique | Accès |
 | --- | --- |
 | Explorer | Les 15 doctorats, Découverte, Carte européenne, Machine à voyager dans le temps, Ma vie de doctorant, Galaxie scientifique, Constellation humaine, Chemins de la connaissance |
-| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, Mon ADN scientifique, Le seizième doctorat |
+| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, Le détective scientifique, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
 
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## Le détective scientifique · alpha-0.13.0.0
+
+Dans **S’orienter → Le détective scientifique**, ouvre [l’affaire nº 001](https://ugadavid.github.io/phd/#detective-001) ou consulte [les 15 affaires](https://ugadavid.github.io/phd/#detective-archives). Depuis une fiche doctorale ou le débriefing du laboratoire, **Enquêter** mène à l’affaire du même thème. La numérotation des dossiers suit son propre ordre.
+
+1. Lis la question de l’enquête, puis ouvre les trois pièces dans l’ordre de ton choix. Dans le carnet de la première affaire, déplie les trois paires de prises pour examiner les mots transcrits et les scores. Il n’y a pas d’audio à écouter.
+2. **Retenir cette pièce** marque l’élément décisif. Tu peux modifier ce choix dans **Mon rapport**. Clique sur le chat ou sur son bouton pour obtenir trois indices progressifs, sans perte de points. **Retour** retrouve les pièces consultées.
+3. Une fois les trois pièces ouvertes, sélectionne la preuve, le diagnostic et la vérification à effectuer. Chaque réponse attendue vaut un point. **Remettre mon rapport** classe l’affaire quel que soit le score et ouvre la correction commentée. La fiche du doctorat et sa simulation au laboratoire sont accessibles depuis le débriefing.
+4. **Surprends-moi** privilégie les dossiers encore ouverts. **Copier mon bilan** reprend uniquement les affaires classées, les réponses, les indices utilisés sous forme de décompte et les explications. Si le presse-papiers est indisponible, sélectionne le texte proposé.
+
+Les 15 scénarios, 45 pièces et 45 indices sont des créations pédagogiques. Les témoignages et résultats ne décrivent aucune étude réelle ni la conduite des équipes HODACE. Le score concerne uniquement l’exercice. Le chat utilise des répliques écrites à l’avance.
+
+**Reprise et confidentialité.** Les pièces consultées, les indices et les choix sont conservés dans le stockage local du navigateur pour cette adresse. Le lien désigne le dossier sans partager les réponses. Si le stockage est bloqué, un avertissement signale que la progression reste en mémoire dans l’onglet. Dans le débriefing, **Rejouer cette affaire → Confirmer et rejouer** efface uniquement le dossier choisi. Aucun envoi automatique.
+
 
 ## Ma vie de doctorant · alpha-0.12.0.0
 
