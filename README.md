@@ -15,7 +15,7 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 
 | Rubrique | Accès |
 | --- | --- |
-| Explorer | Les 15 doctorats, Découverte, Dans la tête d’un apprenant, Laboratoire des illusions linguistiques, L’évolution d’une langue, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Les frontières de la connaissance, Constellation humaine, Chemins de la connaissance |
+| Explorer | Les 15 doctorats, Découverte, Dans la tête d’un apprenant, Laboratoire des illusions linguistiques, L’évolution d’une langue, Les ponts inattendus, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Les frontières de la connaissance, Constellation humaine, Chemins de la connaissance |
 | S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, Le tribunal scientifique, Les accidents de la recherche, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
@@ -23,6 +23,18 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## Les ponts inattendus · alpha-0.23.0.0
+
+Dans **Explorer → [Les ponts inattendus](https://ugadavid.github.io/phd/#ponts)**, sélectionne un doctorat sur chaque rive. Le pont d’ouverture relie le DC6 au DC9. Le bouton central inverse les rives et conserve le même pont. Pour retrouver un duo précis, son adresse indique les deux numéros, par exemple [DC7 × DC11](https://ugadavid.github.io/phd/#ponts-7-11).
+
+Chaque pont présente une question commune, un atelier, une observation, une difficulté d’interprétation et des précautions pour chaque projet. **Ces 105 scénarios sont fictifs.** Les encadrés dépliables reprennent les questions et méthodes des fiches de l’Atlas. Le lien entre DC9 et DC10 sur les corpus est signalé séparément de l’expérience proposée.
+
+- **Surprends-moi !** privilégie les ponts encore inexplorés depuis le chargement de la page. Pour garder un seul doctorat et changer son partenaire, utilise le tirage proposé sous sa fiche.
+- **[Les 105 ponts](https://ugadavid.github.io/phd/#ponts-catalogue)** permet de rechercher par thème, ville ou code. Essaie « voix », « DC6 DC9 » ou le filtre [autour du DC6](https://ugadavid.github.io/phd/#ponts-catalogue-6). Chaque fiche doctorale propose aussi « Ses 14 ponts ».
+- **Vérifier le devis SQL** ouvre la matrice du Pr. Miaou. Compare les trois requêtes illustrées. Les opérations sont simulées dans le navigateur. Les cases bleues ouvrent un duo. Utilise Tab pour atteindre la matrice, les flèches pour changer de case et Entrée pour ouvrir le pont. Retour dans le bandeau de l’Atlas permet de retrouver le devis. Pause suspend les animations. Le paysage respecte la préférence de réduction des mouvements.
+- **Garder ce pont** ajoute une étoile. Tu peux la retirer depuis le pont ou le catalogue. **[Mes ponts](https://ugadavid.github.io/phd/#ponts-favoris)** conserve cette sélection dans le stockage local du navigateur, indépendamment des favoris des doctorats. Un message prévient si la sauvegarde échoue.
+- **Copier ce pont** prépare le scénario et son lien. Dans Mes ponts, la copie inclut tous les duos favoris, même ceux que le filtre masque. En cas de blocage du presse-papiers, utilise Ctrl+C ou ⌘C sur le texte proposé. Aucun envoi automatique.
 
 ## L’évolution d’une langue · alpha-0.22.0.0
 
