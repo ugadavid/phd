@@ -15,7 +15,7 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 
 | Rubrique | Accès |
 | --- | --- |
-| Explorer | Les 15 doctorats, Découverte, Carte européenne, Machine à voyager dans le temps, Galaxie scientifique, Constellation humaine, Chemins de la connaissance |
+| Explorer | Les 15 doctorats, Découverte, Carte européenne, Machine à voyager dans le temps, Ma vie de doctorant, Galaxie scientifique, Constellation humaine, Chemins de la connaissance |
 | S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
@@ -23,6 +23,21 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## Ma vie de doctorant · alpha-0.12.0.0
+
+Dans **Explorer → Ma vie de doctorant**, découvre le quotidien dans les sept villes d’accueil des quinze doctorats. Les fiches et le volet **Ton fil de recherche** de la machine à voyager dans le temps ouvrent aussi le guide de la ville de rattachement.
+
+- **[Ma journée](https://ugadavid.github.io/phd/#vie)** met en scène quatre moments imaginaires dans chaque ville. Choisis une heure pour changer le paysage, lire la scène et rejoindre une ressource locale. Clique sur le chat à la fenêtre pour connaître son avis. **Surprends-moi** change de ville et choisit un moment au hasard.
+- **[Comparer](https://ugadavid.github.io/phd/#vie-barcelone-duo-forli-0)** met deux villes côte à côte. Change les deux listes pour comparer les langues et les doctorats, le logement, les déplacements sans voiture, l’accessibilité, une table végétarienne ou proposant des options végétales et une sortie culturelle. Les liens mènent aux établissements, aux opérateurs et aux lieux cités.
+- **[Mon budget](https://ugadavid.github.io/phd/#vie-barcelone-budget-forli-0)** conserve un scénario par ville. Saisis les montants mensuels en euros. Un champ vide est inconnu. Saisis 0 si le poste est déjà compris ailleurs. Avec les cinq postes de dépenses, l’Atlas peut comparer les coûts. Ajoute les deux revenus nets pour comparer les restes mensuels, y compris les déficits.
+
+**Utiliser les repères** renseigne le loyer et l’alimentation encore vides. Les valeurs sont des exemples universitaires, pas des offres de location. L’Atlas prend le milieu de la fourchette, applique 52/12 aux budgets hebdomadaires et arrondit à l’euro. À Venise, le scénario initial utilise le centre historique. À Cluj-Napoca, le loyer concerne un deux-pièces et le prix d’un repas en lei ne permet pas de déduire un panier mensuel. Pense à comparer des logements équivalents, à vérifier les charges et à convertir en euros les prix locaux.
+
+Les sources sont accessibles depuis chaque rubrique. Les prix, les horaires et les conditions d’accès sont à reconfirmer. La [FAQ HODACE](https://www.hodace-msca-dn.eu/call-applications/faq-applicants) explique le financement. Les contributions MSCA ne préremplissent jamais le revenu net. Repères consultés le 29 décembre 2026.
+
+**Confidentialité.** Les montants sont enregistrés dans le stockage de session de l’onglet, si disponible. **Effacer ce budget → Confirmer** retire les six montants d’une seule ville. Le bouton **Copier le lien** partage uniquement les deux villes, la vue et le moment de la journée. Les montants restent hors de l’adresse et de l’historique de navigation de l’Atlas.
+
 
 ## La machine à voyager dans le temps · alpha-0.11.0.0
 
