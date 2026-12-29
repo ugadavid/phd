@@ -16,13 +16,26 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 | Rubrique | Accès |
 | --- | --- |
 | Explorer | Les 15 doctorats, Découverte, Carte européenne, Galaxie scientifique, Chemins de la connaissance |
-| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel |
+| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, Mon ADN scientifique |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
 
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## Mon ADN scientifique · alpha-0.8.0.0
+
+[Ouvrir le portrait](https://ugadavid.github.io/phd/#adn) depuis **S’orienter → Mon ADN scientifique**. Des raccourcis figurent aussi dans les résultats du questionnaire, le bilan du jeu et le carnet du laboratoire.
+
+- Choisis un segment numéroté de l’hélice ou son bouton. **Envies** et **Parcours** reprennent les choix du questionnaire. **À l’aveugle** respecte le secret des quatre sujets jusqu’au bilan du jeu dans cet onglet. **Lectures** compte une référence sélectionnée au plus une fois par projet et exclut les associations incertaines. **Labo** retient les avis explicites des manips terminées. Une absence d’avis reste indéterminée.
+- **Voir un exemple** ouvre un portrait fictif à part, sans modifier tes réponses. **Coller un bilan** accepte un bilan complet du questionnaire avec compétences, domaines, pondérations et 15 scores compatibles. Les scores et les rangs sont recalculés pour vérification. Seuls les choix scientifiques, le parcours et les poids alimentent temporairement la partie orientation. Le retrait ou le rechargement rétablit le questionnaire courant.
+- **Ce que tu ignores encore de toi** donne des pistes à vérifier. Le fil conducteur recherche une notion ou une méthode commune aux projets qui ressortent du questionnaire (jusqu’à trois ex æquo en tête), du jeu (sauf égalité générale), des avis « Je signe ! » ou des références sélectionnées. Il privilégie le plus grand nombre de projets reliés, puis la notion ou méthode la moins répandue. Les pages indiquées renvoient à l’index de la galaxie.
+- Lorsqu’au moins deux groupes d’envies sont renseignés et que les envies contribuent au score, la simulation fait varier un seul poids à la fois, jusqu’à 5 ou jusqu’à 1 s’il vaut déjà 5. Chaque essai repart des pondérations initiales. Le tableau des quinze projets conserve le classement du questionnaire. Ouvre une ligne pour examiner les indices et rejoindre la fiche.
+- Les cartes proposent des rapprochements descriptifs. Un écart de 20 points entre envies et acquis, avec le plus élevé à 50 % ou plus, peut faire apparaître une piste. Une manip appréciée au-delà du cinquième rang ou peu appréciée parmi les trois premiers rangs (hors égalités de cinq projets ou plus) peut en faire apparaître une autre. Ces seuils sont des choix éditoriaux. Le portrait ne mesure ni les chances d’admission ni l’aptitude à la recherche.
+- **Copier mon bilan** copie les quinze fiches résumées, les réglages, les rapprochements et les simulations. Une prévisualisation est disponible en bas du portrait. En cas de refus du presse-papiers, utilise la sélection manuelle. Le calcul se fait localement, sans nouvel enregistrement des réponses ni lecture des notes ou des PDF. Les règles de sauvegarde propres à chaque module restent inchangées.
+
+Tab et Entrée permettent de tout parcourir. Pause arrête l’animation. Les préférences système de réduction des animations sont respectées au démarrage. La forme de la double hélice est une illustration et ne représente aucune mesure biologique.
 
 ## Le doctorat à l’aveugle · alpha-0.4.1.0
 
