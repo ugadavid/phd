@@ -15,7 +15,7 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 
 | Rubrique | Accès |
 | --- | --- |
-| Explorer | Les 15 doctorats, Découverte, Carte européenne, Galaxie scientifique, Constellation humaine, Chemins de la connaissance |
+| Explorer | Les 15 doctorats, Découverte, Carte européenne, Machine à voyager dans le temps, Galaxie scientifique, Constellation humaine, Chemins de la connaissance |
 | S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
@@ -23,6 +23,23 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## La machine à voyager dans le temps · alpha-0.11.0.0
+
+Dans **Explorer → Machine à voyager dans le temps**, choisis l’un des [15 voyages de 36 mois](https://ugadavid.github.io/phd/#temps). Tu peux aussi partir d’une fiche avec **Mes 36 mois** ou de la carte européenne.
+
+- **Lecture** fait défiler les mois à trois vitesses. La lecture se suspend quand tu quittes l’onglet. Pour te déplacer à ton rythme, clique sur un mois ou déplace le curseur avec les flèches, Début et Fin.
+- **Prochain séjour** passe au début de la prochaine mobilité. **Surprends-moi** t’emmène en séjour dans un autre doctorat. Les raccourcis du **Carnet imaginaire** mènent de la formation à l’après-thèse.
+- **Qui pourrais-tu croiser ?** conserve la date civile quand tu rejoins un autre projet dans la même ville. Essaie [DC7 à Grenoble en juillet 2029](https://ugadavid.github.io/phd/#temps-DC7-M23-9), passe à DC9 et observe le compteur passer de M23 à M21. **Retour** retrouve le voyage précédent.
+- **Copier le lien** reprend uniquement le doctorat, le mois et l’hypothèse de départ. Le calcul se fait dans le navigateur. Les PDF locaux, les annotations et les réponses aux questionnaires restent privés.
+
+### Comment lire les deux calendriers
+
+L’[appel et les fiches HODACE](https://www.hodace-msca-dn.eu/call-applications) indiquent 36 mois de financement. L’Atlas projette les séjours des fiches en prenant M1 comme premier mois de contrat. Le choix de septembre ou novembre 2027 s’applique à tous les départs incertains. Pour DC3, DC9 et DC14, la page 5 fixe le début au 1er novembre 2027 et la fin au 31 octobre 2030. La soutenance peut avoir lieu après M36.
+
+Le [programme de formation](https://www.hodace-msca-dn.eu/hodace-doctoral-network/hodace-doctoral-training-programme) suit son propre calendrier de 48 mois, identifié par R dans **Les rendez-vous du réseau**. Les deux origines temporelles sont distinctes.
+
+Une ville de rattachement ou une période de mobilité ne garantit aucune rencontre. Les scènes du carnet, les essais, les soumissions et les paysages sont imaginés. Trois incertitudes sont signalées sur place. Pour DC5, les trois mois à AIBACOM sans dates restent hors frise. Pour DC11, M35 conserve les deux lieux mentionnés. Pour DC12, le campus de Forlì reste à confirmer. Sources de cette rubrique consultées le 29 décembre 2026.
 
 ## Le seizième doctorat · alpha-0.10.0.0
 
