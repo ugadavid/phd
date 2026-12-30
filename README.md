@@ -16,7 +16,7 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 | Rubrique | Accès |
 | --- | --- |
 | Explorer | Les 15 doctorats, Découverte, Dans la tête d’un apprenant, Laboratoire des illusions linguistiques, L’évolution d’une langue, Les ponts inattendus, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Les frontières de la connaissance, Constellation humaine, Chemins de la connaissance |
-| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, Le tribunal scientifique, Les accidents de la recherche, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
+| S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, Le tribunal scientifique, Reviewer 2, Les accidents de la recherche, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
 | Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
 
@@ -91,6 +91,16 @@ Dans **Explorer → Dans la tête d’un apprenant**, [ouvre la scène du quai](
 
 La coupe est une métaphore graphique. Les seuils de disparition et les phrases sont inventés pour le jeu. Les nombres comptent des groupes de mots dans une situation fictive. Ils ne mesurent aucune aptitude personnelle et n’indiquent aucune localisation anatomique. La rubrique **Explorer côté recherche** distingue les règles du jeu, les sept références commentées et les liens thématiques vers les doctorats. Les articles n’étalonnent pas la simulation.
 
+
+## Reviewer 2 · alpha-0.24.0.0
+
+Dans **S’orienter → [Reviewer 2](https://ugadavid.github.io/phd/#reviewer2)**, tu défends un manuscrit devant trois évaluateurs. Les quinze articles, chiffres, rapports, réponses et décisions de cette revue imaginaire sont **entièrement fictifs**. Chaque thème est inspiré du doctorat correspondant. Le jeu ne lit aucun PDF et ne soumet rien à une revue.
+
+- Commence avec [le DC9](https://ugadavid.github.io/phd/#reviewer2-DC9), choisis dans la liste ou ouvre l’atelier depuis une fiche. **Surprends-moi !** privilégie les dossiers encore vierges. **Pause** suspend les animations. Sous le dessin, tu peux examiner le carnet SQL du Pr. Miaou.
+- Lis le résumé et la conclusion. Clique sur **Soumettre à la revue**, lis les trois rapports et choisis une réponse par rapport. Tu peux aussi utiliser Tab, Entrée et Espace. Vérifie ta lettre et modifie tes choix avant l’envoi fictif.
+- La rédaction commente chaque réponse et propose une reformulation. Dans ce jeu, trois réponses convaincantes donnent une acceptation. Une réponse à préciser entraîne au minimum une révision mineure. Une objection maintenue entraîne une révision majeure, plusieurs un refus en l’état. Le barème est propre à l’atelier.
+- **Réviser mes réponses** conserve les réponses convaincantes, qui restent modifiables. Tu peux consulter les échanges précédents avant de répondre et comparer les versions après le verdict. **Copier mon bilan** reprend tous les échanges envoyés de cet article.
+- [Mes articles](https://ugadavid.github.io/phd/#reviewer2-carnet) permet de reprendre un brouillon, de copier toutes les décisions ou de recommencer un dossier après confirmation. Les brouillons et les décisions restent dans le stockage local du navigateur. Les liens ne contiennent aucun choix. En cas de stockage indisponible, copie ton bilan avant de fermer la page. Si la copie automatique échoue, utilise Ctrl+C ou ⌘C sur le texte sélectionné.
 
 ## Le tribunal scientifique · alpha-0.19.0.0
 
