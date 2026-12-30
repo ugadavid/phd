@@ -1,6 +1,6 @@
-# Catalogue de l’Atlas · alpha-0.28.0.0
+# Catalogue de l’Atlas · alpha-0.29.0.0
 
-**270 usages** dans 40 destinations, dont **17 [interventions du Pr. Miaou](#miaou)** dans 16 destinations.
+**282 usages** dans 41 destinations, dont **18 [interventions du Pr. Miaou](#miaou)** dans 17 destinations.
 
 [Ouvrir l’Atlas](https://ugadavid.github.io/phd/) · [Menu et adresses](FONCTIONNALITES.md) · [Passerelles des fiches](#passerelles) · [Guide](README.md)
 
@@ -12,7 +12,7 @@
 | S’orienter | 11 | 103 | 7 |
 | Bibliothèque | 4 | 26 | 1 |
 | Ma sélection | 4 | 10 | 0 |
-| Hors menu | 7 | 44 | 2 |
+| Hors menu | 8 | 56 | 3 |
 
 ### Comment compter ?
 
@@ -30,7 +30,7 @@ Les variantes, formats d’un même export, dessins, répliques automatiques, op
 
 **Ma sélection** · [Mes favoris](#favoris) (1) · [Comparer](#comparaison) (6) · [Mes lectures](#lectures) (1) · [Mon carnet du labo](#carnet) (2)
 
-**Hors menu** · [Fiche d’un doctorat](#fiche) (3) · [Lecteur augmenté](#lecteur) (12) · [Navigation et réglages communs](#navigation) (6) · [Aide](#aide) (1) · [Candidater](#candidature) (2) · [Les Coulisses](#coulisses) (10) · [Profils et partage](#profils) (10)
+**Hors menu** · [Fiche d’un doctorat](#fiche) (3) · [Lecteur augmenté](#lecteur) (12) · [Navigation et réglages communs](#navigation) (6) · [Aide](#aide) (1) · [Candidater](#candidature) (2) · [Les Coulisses](#coulisses) (10) · [Profils et partage](#profils) (10) · [Le troisième écran](#apercu) (12)
 
 ## Miaou
 
@@ -55,6 +55,7 @@ Les interventions du professeur, regroupées pour les amateurs de SQL et de mous
 | [L’Encyclopédie de l’Atlas](#encyclopedie) | Démêler les doublons du bibliothécaire en comptant les identifiants distincts |
 | [Les Coulisses](#coulisses) | Consulter le journal SQL du régisseur |
 | [Profils et partage](#profils) | Découvrir la tournée du facteur et ses adresses distinctes |
+| [Le troisième écran](#apercu) | Recevoir le ticket du chat et de ses trois écrans |
 
 ## Passerelles
 
@@ -981,7 +982,7 @@ Revoir tes essais et copier ton bilan.
 Consulter la synthèse depuis les cartes, les modules et les liens DC.
 
 - **Vues** · #DC1 à #DC15, 18 passerelles par fiche et 19 pour DC6 et DC12 · Néri uniquement pour DC6 et DC12
-- **Accès** · [Les 15 doctorats](#accueil) · [Découverte](#decouverte) · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [L’évolution d’une langue](#neri) · [Les ponts inattendus](#ponts) · [Carte européenne](#carte) · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Ma vie de doctorant](#vie) · [Galaxie scientifique](#galaxie) · [Les frontières de la connaissance](#frontieres) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [Laboratoire virtuel](#labo) · [La fabrique d’expériences](#fabrique) · [Le détective scientifique](#enquetes) · [Le tribunal scientifique](#tribunal) · [Reviewer 2](#reviewer) · [Les accidents de la recherche](#accidents) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Bibliographie](#biblio) · [Mes PDF](#pdf) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Lecteur augmenté](#lecteur) · `#DC9`
+- **Accès** · [Les 15 doctorats](#accueil) · [Découverte](#decouverte) · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [L’évolution d’une langue](#neri) · [Les ponts inattendus](#ponts) · [Carte européenne](#carte) · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Ma vie de doctorant](#vie) · [Galaxie scientifique](#galaxie) · [Les frontières de la connaissance](#frontieres) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [Laboratoire virtuel](#labo) · [La fabrique d’expériences](#fabrique) · [Le détective scientifique](#enquetes) · [Le tribunal scientifique](#tribunal) · [Reviewer 2](#reviewer) · [Les accidents de la recherche](#accidents) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Bibliographie](#biblio) · [Mes PDF](#pdf) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Lecteur augmenté](#lecteur) · [Le troisième écran](#apercu) · `#DC9`
 - **Vers** · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Les frontières de la connaissance](#frontieres) · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [Les ponts inattendus](#ponts) · [L’évolution d’une langue](#neri) · [Le tribunal scientifique](#tribunal) · [Reviewer 2](#reviewer) · [Les accidents de la recherche](#accidents) · [Ma vie de doctorant](#vie) · [Le détective scientifique](#enquetes) · [L’arbre des connaissances](#arbre) · [La fabrique d’expériences](#fabrique) · [Constellation humaine](#equipes) · [Laboratoire virtuel](#labo) · [Bibliographie](#biblio) · [Carte européenne](#carte) · [Galaxie scientifique](#galaxie) · [Lecteur augmenté](#lecteur) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Candidater](#candidature)
 - **Prérequis** · — · **Facultatifs** · [Lecteur augmenté](#lecteur) · [Mes favoris](#favoris) · [Comparer](#comparaison)
 - **Données** · Projet courant et position dans le parcours
@@ -1062,8 +1063,8 @@ Bandeau, parcours et commandes partagées.
 Consulter le guide intégré.
 
 - **Vues** · Présentation, Raccourcis, Version et Outils
-- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Navigation et réglages communs](#navigation) · [Les Coulisses](#coulisses) · [Profils et partage](#profils)
-- **Vers** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Les Coulisses](#coulisses) · [Profils et partage](#profils)
+- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Navigation et réglages communs](#navigation) · [Les Coulisses](#coulisses) · [Profils et partage](#profils) · [Le troisième écran](#apercu)
+- **Vers** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Les Coulisses](#coulisses) · [Profils et partage](#profils) · [Le troisième écran](#apercu)
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Aucune saisie nécessaire
 - **Clavier** · F1 hors fenêtre modale · Repères fonctionnels du dépôt
@@ -1105,8 +1106,8 @@ Préparer un dossier et retrouver les liens officiels.
 Préparer le menu et les accès de ta présentation.
 
 - **Vues** · Modules, aperçu du menu, fiches DC et sources du portrait
-- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Aide](#aide) · [Profils et partage](#profils) · `#coulisses`
-- **Vers** · [Les 15 doctorats](#accueil) · [Aide](#aide) · [Profils et partage](#profils)
+- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Aide](#aide) · [Profils et partage](#profils) · [Le troisième écran](#apercu) · `#coulisses`
+- **Vers** · [Les 15 doctorats](#accueil) · [Aide](#aide) · [Profils et partage](#profils) · [Le troisième écran](#apercu)
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Réglages actifs et précédents dans localStorage sous hodace.coulisses.v1. Projet non appliqué en mémoire.
 - **Clavier** · F1 puis Outils, Tab et Entrée · F1 → Outils → Les Coulisses
@@ -1135,8 +1136,8 @@ Préparer le menu et les accès de ta présentation.
 Préparer un Atlas sur mesure à envoyer.
 
 - **Vues** · Sept modèles, profils nommés, liens et fichiers JSON
-- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Aide](#aide) · [Les Coulisses](#coulisses) · `#profils`
-- **Vers** · [Les Coulisses](#coulisses) · [Aide](#aide) · [Les 15 doctorats](#accueil)
+- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Aide](#aide) · [Les Coulisses](#coulisses) · [Le troisième écran](#apercu) · `#profils`
+- **Vers** · [Les Coulisses](#coulisses) · [Aide](#aide) · [Les 15 doctorats](#accueil) · [Le troisième écran](#apercu)
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Nom local dans le JSON. Accès et départ dans le lien. Visite temporaire isolée.
 - **Clavier** · Tab et Entrée, sélection du lien si copie manuelle · Profils et partage dans les Coulisses
@@ -1155,5 +1156,37 @@ Préparer un Atlas sur mesure à envoyer.
 | `profils.copier` | Essayer et copier un lien de présentation sans données de travail | `prCopy` |
 | `profils.defaut` | Appliquer le profil comme menu de ce navigateur | `prApply` |
 | `profils.facteur` | 🐾 Découvrir la tournée du facteur et ses adresses distinctes | `prJoke` |
+
+[Retour au sommaire](#sommaire)
+
+## apercu
+
+**Le troisième écran** · Hors menu · outil · alpha-0.29.0.0
+
+Prévisualiser la présentation et vérifier ses dépendances.
+
+- **Vues** · Ordinateur, mobile, prérequis et simulation de coupure
+- **Accès** · [Aide](#aide) · [Les Coulisses](#coulisses) · [Profils et partage](#profils) · `#apercu`
+- **Vers** · [Les Coulisses](#coulisses) · [Profils et partage](#profils) · [Aide](#aide) · [Fiche d’un doctorat](#fiche)
+- **Prérequis** · — · **Facultatifs** · —
+- **Données** · Essais en mémoire dans un cadre isolé. Seuls les réglages repris rejoignent le brouillon.
+- **Clavier** · Tab et Entrée, Échap pour fermer depuis les commandes · Prévisualiser depuis les Coulisses ou les profils
+- **Pilote** · [`pvOpen`](_src/modules/coulisses/apercu.js) · **Action** · `pvHome` · **Icône** · `pvScreen`
+- **Essai** · Couper la bibliographie puis la rétablir en discret
+
+| Identifiant | Usage | Repères du code |
+|---|---|---|
+| `apercu.cadre` | Ouvrir une copie interactive de la sélection en mémoire | `pvDocument` |
+| `apercu.taille` | Passer du grand écran au mobile sans perdre son étape | `pvFit` |
+| `apercu.zoom` | Ajuster le cadre ou consulter à taille réelle | `pvZoomButton` |
+| `apercu.depart` | Tester un écran, une adresse fermée ou une fiche de doctorat | `pvStart` |
+| `apercu.retour` | Revenir dans la visite ou avancer sans changer la page principale | `pvReport` |
+| `apercu.passerelles` | Examiner la disponibilité des passerelles sur chaque fiche | `pvBridgeList` |
+| `apercu.dependances` | Distinguer les prérequis obligatoires et les liens facultatifs | `pvRelations` |
+| `apercu.coupure` | Simuler une désactivation et mesurer les écarts avec le menu actif | `pvDelta` |
+| `apercu.reparer` | Réparer en discret, rétablir ou désactiver les outils suspendus | `pvChange` |
+| `apercu.annuler` | Annuler les essais successifs ou fermer sans modifier la sélection | `pvUndo` |
+| `apercu.reprendre` | Reporter les réglages dans le brouillon de départ | `pvTake` |
+| `apercu.ecrans` | 🐾 Recevoir le ticket du chat et de ses trois écrans | `pvJoke` |
 
 [Retour au sommaire](#sommaire)

@@ -6,8 +6,7 @@ from navigation import PIXEL, ROOT, require
 
 def run(browser, width):
     ctx = browser.new_context(viewport={"width": width, "height": 860},
-                              reduced_motion="reduce" if width < 600 else "no-preference",
-                              service_workers="block")
+                              reduced_motion="reduce" if width < 600 else "no-preference")
     page = ctx.new_page()
     page.set_default_timeout(4000)
     errors, calls = [], []
@@ -24,13 +23,13 @@ def run(browser, width):
     base = (ROOT / "index.html").as_uri()
     page.goto(base + "#encyclopedie")
     ev, click = page.evaluate, page.click
-    require(ev("enBooks.length===40 && enTotal()===270 && enCats().length===17"), "Catalogue")
+    require(ev("enBooks.length===41 && enTotal()===282 && enCats().length===18"), "Catalogue")
     require(ev("""enBooks.every(m=>enNotes[m.id]?.length===8)
         && enCats().every(([m])=>enQuips[m.id])
         && enTours.length===7 && enTours.every(t=>t[3].split(' ').every(k=>enBy.has(k)))
         && enFlows.every(([a,z])=>enBy.has(a)&&enBy.has(z))
         && enGems.every(id=>enBooks.some(m=>m.fonctions.some(f=>f.id===id)))"""), "Renvois")
-    require(page.locator(".enCard").count() == 40, "Rayons")
+    require(page.locator(".enCard").count() == 41, "Rayons")
     require(ev("document.documentElement.scrollWidth<=innerWidth"), "Largeur du guide")
     if width > 600:
         click(".enMotion")
@@ -70,9 +69,9 @@ def run(browser, width):
     click(".enCrumbs [data-act=enShelf]")
     require(page.input_value("#enQuery") == "SQL", "Retour aux résultats")
     click(".enIllustration")
-    require(page.locator("#enBody .enLine").count() == 17, "Chat")
+    require(page.locator("#enBody .enLine").count() == 18, "Chat")
     click("[data-act=enDistinct]")
-    require("270 usages distincts" in page.inner_text(".enQuery"), "Jointure")
+    require("282 usages distincts" in page.inner_text(".enQuery"), "Jointure")
     click(".enNav [data-key=temps]")
     require(page.url.endswith("/chronologie"), "Chronologie")
     click(".enPane [data-key=temps]")
@@ -108,12 +107,14 @@ def run(browser, width):
         enGo({id:m.id},true);
         const button=$('.enHeading button');
         button.click();
-        const opened=m.id==='navigation'?!!guideOpen():
+        const opened=m.id==='apercu'?!!document.querySelector('#pvDesk[open] iframe'):
+            m.id==='navigation'?!!guideOpen():
             m.id==='encyclopedie'?!enState.id:
             m.action==='bxTab'?bs.tab===m.valeur:
             m.id==='fiche'?current===9:
             m.id==='lecteur'?nowLayer()==='biblio':
             modal.open||atlas!=='encyclopedie';
+        if(m.id==='apercu')pvClose();
         guideClose();return opened?[]:[m.id]
     })""")
     require(not broken, ("Ouverture", broken))
@@ -124,9 +125,9 @@ def run(browser, width):
         require(ev(slug), url)
     require(len(calls) == 4 and all(k == PIXEL and not {"cookie", "referer"}.intersection(h)
                                      for k, h in calls), "Pixel")
-    require(not errors and not ctx.cookies(), errors)
+    require(not errors and not ctx.service_workers and not ctx.cookies(), errors)
     ctx.close()
-    print(f"{width} px · 40 × 7 chapitres, deux recherches, DBA, verdict, Retour, aide, SQL et pixel OK", flush=True)
+    print(f"{width} px · 41 × 7 chapitres, deux recherches, DBA, verdict, Retour, aide, SQL et pixel OK", flush=True)
 
 
 if __name__ == "__main__":

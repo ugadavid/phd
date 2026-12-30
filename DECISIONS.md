@@ -49,3 +49,7 @@ La présentation intégrale reste le défaut. On modifie les entrées du menu et
 ## Profils et partage · ATL-006
 
 Le lien de visite prime sur le réglage local, qui prime sur le défaut public intégral. Un paramètre inconnu, répété ou invalide ouvre une visite intégrale avec avertissement. Les visiteurs peuvent ajuster temporairement leur menu. Le lien expose seulement les accès et le départ. Le JSON contient aussi le nom. Les modèles publics évoluent par commit, les profils nommés restent locaux. Pour une sélection personnalisée, un futur module absent est initialement désactivé. Voir [ATL-006](missions/ATL-006.md). Aucun changement à distance des réglages des autres visiteurs.
+
+## Prévisualisation et dépendances · ATL-007
+
+La fenêtre exécute la présentation vierge dans un cadre isolé. Le compteur, les profils nommés, les fichiers et les données de travail restent en dehors. Les deux tailles testent la mise en page. Les essais ne créent aucune étape dans l’historique principal. Ne jamais valider automatiquement un profil ou un menu depuis cette fenêtre. Un complément facultatif indisponible ne doit pas suspendre le module. Une coupure conserve le réglage des dépendants sauf désactivation explicitement demandée. Voir [ATL-007](missions/ATL-007.md).

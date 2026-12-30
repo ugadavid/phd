@@ -1,6 +1,6 @@
 # Carte technique de l’Atlas
 
-**Repère ATL-006 · alpha-0.28.0.0**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
+**Repère ATL-007 · alpha-0.29.0.0**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
 
 **Attention à l’ordre des données.** Au démarrage, chaque fiche reçoit son numéro depuis sa position dans le tableau `docs`. Des tableaux parallèles attribuent les universités, les séjours et les scénarios. Trier les données sources pour modifier l’affichage pourrait associer une note, un PDF ou une expérience au mauvais doctorat. Trier une copie destinée à la vue et vérifier la correspondance des quinze identifiants.
 
@@ -19,6 +19,14 @@
 | [Commun](_src/commun/) | Accueil, illustrations communes, aide, menu, routage, historique, passerelles et styles partagés. |
 | [Modules](_src/modules/) | Dossiers par domaine. Plusieurs destinations peuvent partager un même domaine. |
 | [PDF.js](_src/pdfjs/) | Moteur déjà embarqué et licence. Conserver les charges encodées intactes. |
+
+### Prévisualisation et dépendances
+
+[Cadre](_src/modules/coulisses/cadre.js) relève au démarrage la structure vide, la feuille de style et le script courant avant les premières lectures. L’image de fréquentation arrive après le script et reste exclue. Ne pas recopier le DOM après rendu. Une seule fenêtre `srcdoc` en bac à sable avec scripts, sans accès à l’origine du parent, reçoit un lien de visite reconstruit avec les identifiants validés. Elle n’embarque ni la carte de stockage du parent ni son URL. Les commandes de régie sont bloquées pour empêcher la récursion.
+
+[Interface](_src/modules/coulisses/apercu.js) vérifie la fenêtre émettrice des messages, relit la taille du menu calculé et affiche l’étape. Les boutons de parcours utilisent `stepTo` et `replay` sans ajouter de navigation à l’historique de l’hôte. Un changement de largeur conserve la fenêtre. Un changement de scénario la remplace. La fermeture détruit fenêtre, observateur et minuterie. [Style](_src/modules/coulisses/apercu.css) et [illustration](_src/modules/coulisses/moniteurs.js) suivent les deux formats.
+
+[Analyse](_src/modules/coulisses/dependances.js) dérive du catalogue les prérequis, les liens facultatifs, les écarts et les passerelles applicables au DC. Les outils suspendus gardent leur réglage. Le lecteur suit automatiquement Mes PDF. Les réparations sont locales au dialogue, avec une pile d’annulation. Le transfert réutilise le brouillon des Coulisses ou du profil. Aucune écriture directe du menu actif. Tester tout nouveau prérequis et vérifier les deux variantes de liens fermés.
 
 ### Profils et partage
 
@@ -72,7 +80,7 @@ Chercher les symboles ci-dessous avec la recherche dans le fichier. Éviter de c
 Le [catalogue source](_src/donnees/catalogue.json) associé à `const catalogueAtlas=` reste embarqué dans le fichier autonome. Il n’y a aucun téléchargement de données à l’ouverture. Le lien du guide externe se trouve dans `help`. Les identifiants de destination restent stables quand un libellé évolue. Un usage appartient à une seule destination, sous la forme `destination.usage`.
 
 - **groupes** · L’ordre du tableau fixe celui des rubriques. Les couleurs et icônes sont conservées.
-- **destinations** · L’ordre à l’intérieur de chaque groupe fixe celui de ses accès. `hors-menu` exclut les sept destinations transversales de la projection. Le couple `action` et `valeur` distingue les vues. Le fragment indique un exemple d’adresse et peut être vide ou partagé.
+- **destinations** · L’ordre à l’intérieur de chaque groupe fixe celui de ses accès. `hors-menu` exclut les huit destinations transversales de la projection. Le couple `action` et `valeur` distingue les vues. Le fragment indique un exemple d’adresse et peut être vide ou partagé.
 - **fonctions** · Chaque ligne décrit un objectif. `indices` donne les chaînes à chercher dans le code ou dans le balisage. `chat` signale une action impliquant le personnage. Le pilote de la destination situe le traitement principal, parfois partagé.
 - **liens** · Les entrées inverses sont calculées à partir des liaisons déclarées. `passerelles` consigne l’ordre, l’action et les exceptions par DC dans `bridges`. Un tableau `dc` vide vise tous les doctorats.
 - **requis** et **facultatifs** · Les dépendances désignent les données ou services associés à un outil. Elles sont distinctes de ses liens de navigation et des bibliothèques communes. Un cycle de prérequis fait échouer le contrôle.

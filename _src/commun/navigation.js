@@ -1,4 +1,5 @@
 function route(){
+ if(location.hash==='#apercu'){setAtlas('coulisses');pvOpen('pvCheck');return}
  if(location.hash==='#profils'){setAtlas('profils');return}
  if(location.hash==='#coulisses'){setAtlas('coulisses');return}
  const closed=coRouteBlock();if(closed)return coFallback(closed);
@@ -18,4 +19,4 @@ if(a==='compare')compareView();
 if(a==='fav'||a==='cmp'){let arr=a==='fav'?fav:compare;
 if(arr.includes(id))arr.splice(arr.indexOf(id),1);else if(a==='cmp'&&arr.length>=3){if(modal.open){let n=document.createElement('p');n.role='alert';n.textContent='Trois projets déjà sélectionnés. Retire un projet du comparateur.';$('.bartop').after(n);modal.scrollTop=0;setTimeout(()=>n.remove(),3500)}else tell('Trois projets déjà sélectionnés. Retire un projet pour le remplacer.');return}else arr.push(id);
 if(a==='fav')persist(key,fav);render();if(current)detail(current,true);else document.querySelector('.card [data-act="'+a+'"][data-id="'+id+'"]')?.focus({preventScroll:true})}}
-document.onkeydown=e=>{if(modal.open){if(modal.classList.contains('bib9')&&(e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(!$('#bQuery')){rememberHere();bChange({tab:0,item:'',writer:''});finishWalk()}$('#bQuery').focus();$('#bQuery').select()}return}if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(atlas){rememberHere();exitAtlas();mode="home";render();finishWalk()}q.focus();q.select()}if(e.key==='Escape'&&document.activeElement===q){rememberHere();q.value='';render();finishWalk()}if(e.key==='F1'){e.preventDefault();rememberHere();help();finishWalk()}};
+document.onkeydown=e=>{if(pv){if(e.key==='F1')e.preventDefault();return}if(modal.open){if(modal.classList.contains('bib9')&&(e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(!$('#bQuery')){rememberHere();bChange({tab:0,item:'',writer:''});finishWalk()}$('#bQuery').focus();$('#bQuery').select()}return}if((e.ctrlKey||e.metaKey)&&e.key.toLowerCase()==='k'){e.preventDefault();if(atlas){rememberHere();exitAtlas();mode="home";render();finishWalk()}q.focus();q.select()}if(e.key==='Escape'&&document.activeElement===q){rememberHere();q.value='';render();finishWalk()}if(e.key==='F1'){e.preventDefault();rememberHere();help();finishWalk()}};

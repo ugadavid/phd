@@ -46,7 +46,7 @@ function coSide(){
  <div class="coAlert ${blocked.length?'coWarn':''}">${blocked.length?'<b>En attente d’un prérequis</b>'+blocked.map(m=>`<p>${m.titre} est suspendu. Réactive ${coMissing(m,s).map(coTitle).join(', ')} pour le retrouver.</p>`).join(''):'✓ Tous les prérequis sont satisfaits.'}</div></div>
  <details class="coPanel coHelp"><summary>Comment régler les accès ?</summary>
  <p><b>Visible</b> · Dans le menu et accessible par lien.</p><p><b>Discret</b> · Hors menu et raccourcis d’accueil. Accessible par lien, guide et autres outils.</p><p><b>Désactivé</b> · Accès fermé, données conservées.</p>
- <p>Les cases « Sur les fiches » règlent les passerelles des doctorats. Les six outils communs restent hors du menu. Le lecteur suit Mes PDF.</p><p>« Garder 7 entrées » prépare la visite universitaire. « Atlas intégral » réactive les accès. Les deux conservent les choix de sources ADN. Vérifie l’aperçu puis clique sur Appliquer. Pour sortir, clique sur le logo HODACE.</p></details>`
+ <p>Les cases « Sur les fiches » règlent les passerelles des doctorats. Les huit outils communs restent hors du menu. Le lecteur suit Mes PDF.</p><p>« Garder 7 entrées » prépare la visite universitaire. « Atlas intégral » réactive les accès. Les deux conservent les choix de sources ADN. Vérifie l’aperçu puis clique sur Appliquer. Pour sortir, clique sur le logo HODACE.</p></details>`
 }
 function coBar(){
  const n=coDelta(coDraft,prEditing?prDraft:coActive),different=coLast&&coDelta(coLast,coActive);
@@ -64,8 +64,8 @@ function coRender(focus=''){
  <div class="coTools">${coButton('Seven',icon('enPlay')+' Garder 7 entrées','','coPrimary','title="Préparer les sept étapes universitaires"')}${coButton('Reset','Atlas intégral','','coSecondary')}</div></div>
  ${coButton('Cat',coScene(),'','coArt','aria-label="Demander le journal SQL au régisseur" title="Le journal de bord du Pr. Miaou"')}
  ${coButton('Motion',icon(coStill?'enPlay':'enPause'),'','coMotion','aria-label="Animer le décor" '+coPressed(!coStill))}</section>
- <div class="prEntry">${prBtn('Home',icon('prMail')+' Profils et partage','','coSecondary')}
- <span>${prEditing?'Ajuste les accès puis reprends le profil sans modifier le menu actif.':'Sept modèles ou ta propre sélection, à tester et à envoyer.'}</span>
+ <div class="prEntry">${b('pvCheck',icon('pvScreen')+' Prévisualiser','coSecondary')}${prBtn('Home',icon('prMail')+' Profils et partage','','coSecondary')}
+ <span>${prEditing?'Ajuste les accès puis reprends le profil sans modifier le menu actif.':'Teste les accès avant de partager.'}</span>
  ${prBtn('Draft',prEditing?'Reprendre le profil':'Partager cette sélection','','coPrimary')}</div>
  ${coCat?`<aside class="coJoke"><b>Pr. Miaou · Régisseur</b> « J’ai bien attribué les droits à tout le monde. »<code>GRANT SELECT ON croquettes TO PUBLIC</code>« Ils sont quatorze à lire le menu. Qui a accordé le DELETE ? » ${coButton('Cat','Fermer')}</aside>`:''}
  ${coWarning?'<p role="alert" class="coAlert coWarn">'+coWarning+'</p>':''}

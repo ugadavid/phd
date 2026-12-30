@@ -1,6 +1,10 @@
 # Historique de l’Atlas
 
-## 30 décembre 2026 · ATL-006 · alpha-0.28.0.0
+## 30 décembre 2026 · ATL-007 · alpha-0.29.0.0
+
+[Le troisième écran](missions/ATL-007.md) ajoute douze usages. Visite isolée en deux tailles, transitions et historique indépendant, passerelles par DC, six prérequis à explorer, coupures réversibles et retour au brouillon. Mise à jour du guide, de l’aide et du catalogue.
+
+## 30 décembre 2026 · [ATL-006](https://github.com/ugadavid/phd/commit/9db92923383deb81d1b40dc7a6e94610f761553a) · alpha-0.28.0.0
 
 [Profils et partage](missions/ATL-006.md) ajoute sept modèles et dix usages. Départ par écran ou par doctorat, essais en visite isolée, adresse courte ou sur mesure, profils locaux, échanges JSON et menu par défaut. Les données de travail restent à part. Le Pr. Miaou prend la tournée du courrier.
 

@@ -90,6 +90,7 @@ function finishWalk(push=true){
  if(move){steps.length=at+1;at++}
  steps[at]=next;
  let state={hodaceWalk:{n:at,key:walk}};
+ if(pvInside){paintWalk();pvReport();return}
  if(move)history.pushState(state,'',address(next));
  else if(!history.state?.hodaceWalk||history.state.hodaceWalk.n!==at||location.href!==address(next).href)history.replaceState(state,'',address(next));
  keepWalk();paintWalk()
@@ -106,7 +107,9 @@ function paintWalk(){
 }
 function stepTo(n){
  if(!steps[n]||n===at)return;
- rememberHere();keepWalk();history.go(n-at)
+ rememberHere();
+ if(pvInside){at=n;replay(steps[at]);paintWalk();pvReport();return}
+ keepWalk();history.go(n-at)
 }
 function restorePanel(f){
  let d=f.dock;if(!d||!reader)return;
@@ -190,6 +193,7 @@ function browseClick(e){
  if(!el||el.closest('.walkmenu'))return;
  if(el.tagName==='A'&&(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0))return;
  let a=el.dataset.act;
+ if(['pvHome','pvCheck','pvProfile'].includes(a))return pvOpen(a);
  if(a&&/^pr[A-Z]/.test(a))return prAction(a,el);
  if(a&&/^co[A-Z]/.test(a))return coAction(a,el);
  if(a?.startsWith('vt'))return vtAction(a,el);

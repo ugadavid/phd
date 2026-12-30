@@ -3513,7 +3513,8 @@
       "liens": [
         "encyclopedie",
         "coulisses",
-        "profils"
+        "profils",
+        "apercu"
       ],
       "essai": "Appuyer sur F1 puis retrouver le catalogue dans Outils",
       "fonctions": [
@@ -3588,7 +3589,8 @@
       "liens": [
         "accueil",
         "aide",
-        "profils"
+        "profils",
+        "apercu"
       ],
       "essai": "Rendre Reviewer 2 discret, vérifier DC9 et revenir au réglage précédent",
       "fonctions": [
@@ -3695,7 +3697,8 @@
       "liens": [
         "coulisses",
         "aide",
-        "accueil"
+        "accueil",
+        "apercu"
       ],
       "essai": "Choisir le modèle universitaire et tester le lien sur DC9",
       "fonctions": [
@@ -3781,6 +3784,130 @@
         }
       ],
       "aide": "Profils et partage dans les Coulisses",
+      "nature": "outil"
+    },
+    {
+      "id": "apercu",
+      "titre": "Le troisième écran",
+      "groupe": "hors-menu",
+      "icone": "pvScreen",
+      "resume": "Prévisualiser la présentation et vérifier ses dépendances",
+      "action": "pvHome",
+      "valeur": null,
+      "fragment": "#apercu",
+      "repere": "alpha-0.29.0.0",
+      "pilote": "pvOpen",
+      "variantes": "Ordinateur, mobile, prérequis et simulation de coupure",
+      "clavier": "Tab et Entrée, Échap pour fermer depuis les commandes",
+      "donnees": "Essais en mémoire dans un cadre isolé. Seuls les réglages repris rejoignent le brouillon.",
+      "requis": [],
+      "facultatifs": [],
+      "liens": [
+        "coulisses",
+        "profils",
+        "aide",
+        "fiche"
+      ],
+      "essai": "Couper la bibliographie puis la rétablir en discret",
+      "fonctions": [
+        {
+          "id": "apercu.cadre",
+          "usage": "Ouvrir une copie interactive de la sélection en mémoire",
+          "indices": [
+            "pvDocument"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apercu.taille",
+          "usage": "Passer du grand écran au mobile sans perdre son étape",
+          "indices": [
+            "pvFit"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apercu.zoom",
+          "usage": "Ajuster le cadre ou consulter à taille réelle",
+          "indices": [
+            "pvZoomButton"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apercu.depart",
+          "usage": "Tester un écran, une adresse fermée ou une fiche de doctorat",
+          "indices": [
+            "pvStart"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apercu.retour",
+          "usage": "Revenir dans la visite ou avancer sans changer la page principale",
+          "indices": [
+            "pvReport"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apercu.passerelles",
+          "usage": "Examiner la disponibilité des passerelles sur chaque fiche",
+          "indices": [
+            "pvBridgeList"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apercu.dependances",
+          "usage": "Distinguer les prérequis obligatoires et les liens facultatifs",
+          "indices": [
+            "pvRelations"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apercu.coupure",
+          "usage": "Simuler une désactivation et mesurer les écarts avec le menu actif",
+          "indices": [
+            "pvDelta"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apercu.reparer",
+          "usage": "Réparer en discret, rétablir ou désactiver les outils suspendus",
+          "indices": [
+            "pvChange"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apercu.annuler",
+          "usage": "Annuler les essais successifs ou fermer sans modifier la sélection",
+          "indices": [
+            "pvUndo"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apercu.reprendre",
+          "usage": "Reporter les réglages dans le brouillon de départ",
+          "indices": [
+            "pvTake"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apercu.ecrans",
+          "usage": "Recevoir le ticket du chat et de ses trois écrans",
+          "indices": [
+            "pvJoke"
+          ],
+          "chat": true
+        }
+      ],
+      "aide": "Prévisualiser depuis les Coulisses ou les profils",
       "nature": "outil"
     }
   ]

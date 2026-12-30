@@ -24,7 +24,7 @@ function prCard(){
  <div class="prStats"><b>${n} au menu</b><span>${quiet} discret${quiet>1?'s':''}</span><span>${coMenu.length-n-quiet} désactivé${coMenu.length-n-quiet>1?'s':''}</span></div>
  <div class="prIndex">${coGroups.map(g=>row(g).length?`<div><b style="color:${g.encre}">${icon(g.icone)}${g.titre}</b><span>${row(g).join(' · ')}</span></div>`:'').join('')}</div>
  ${coConflicts(prDraft).length?'<p class="coAlert coWarn">En attente d’un prérequis · '+coConflicts(prDraft).map(x=>x.titre).join(', ')+'</p>':''}
- <div class="prActions">${prBtn('Edit',icon('coKnobs')+' Modifier les accès','','coSecondary')}
+ <div class="prActions">${b('pvProfile',icon('pvScreen')+' Prévisualiser','coSecondary')}${prBtn('Edit',icon('coKnobs')+' Modifier les accès','','coSecondary')}
  ${i>=0||!m?prBtn('Name',i>=0?'Renommer / enregistrer':'Enregistrer sous…') :''}
  ${i>=0?prBtn('Delete','Supprimer','','prRed'):''}</div>
  ${prEditor?`<form id="prForm"><label for="prName">Nom du profil</label><div><input required maxlength="60" id="prName" value="${esc(prPending??prTitle)}" placeholder="Ex. Séminaire de janvier" autocomplete="off"><button type="submit" class="coPrimary">Enregistrer</button>${prBtn('Cancel','Annuler','','','type="button"')}</div></form>`:''}

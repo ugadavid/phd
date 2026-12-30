@@ -9,10 +9,10 @@ Les conditions en vigueur sont celles des établissements et de l’appel offici
 
 ## Reprendre ou maintenir le projet
 
-**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-006](missions/ATL-006.md), l’Atlas passe en alpha-0.28.0.0. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
+**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-007](missions/ATL-007.md), l’Atlas passe en alpha-0.29.0.0. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
 
 - [Sources et assemblage](ARCHITECTURE.md#assemblage) pour les contributeurs. Le fichier `index.html` reste autonome. Dans le catalogue, cliquer sur le pilote pour retrouver le fichier qui gère une destination.
-- [Les 270 usages de l’Atlas](CATALOGUE.md) et [les 17 interventions du Pr. Miaou](CATALOGUE.md#miaou).
+- [Les 282 usages de l’Atlas](CATALOGUE.md) et [les 18 interventions du Pr. Miaou](CATALOGUE.md#miaou).
 
 - [Inventaire des 33 accès](FONCTIONNALITES.md) et [carte du code et des données](ARCHITECTURE.md).
 - [Consignes de contribution](AGENTS.md), [décisions](DECISIONS.md) et [tests reproductibles](TESTS.md).
@@ -37,6 +37,18 @@ Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
 
+## Le troisième écran · alpha-0.29.0.0
+
+Pour [essayer la présentation actuelle](https://ugadavid.github.io/phd/#apercu), ouvre **F1 → Outils → Prévisualiser**. Pour examiner une sélection avant de la valider, choisis **Prévisualiser** directement dans les Coulisses ou dans un profil. Le profil démarre sur la page choisie dans **Ouvrir sur**. Dans les Coulisses, l’onglet **Fiches DC** permet de partir de la fiche en cours.
+
+1. Navigue dans le cadre. Essaie **DC9** dans la liste des pages puis ouvre **Reviewer 2** si ton menu le permet. Bascule de **Ordinateur** à **Mobile**. Les flèches du bandeau bleu permettent de revenir à la fiche et de repartir. **100 %** permet de lire à taille réelle en faisant défiler le cadre. **Ajuster** remet l’ensemble de la page à l’échelle.
+2. Sur un petit écran, utilise **Dépendances** puis **Revoir l’aperçu**. Sur un grand écran, la colonne se trouve à droite. Sous les trois moniteurs, examine les prérequis, les compléments facultatifs et les passerelles de la dernière fiche visitée. Clique sur le chat pour lire son ticket SQL.
+3. Depuis le menu intégral, choisis **Bibliographie → Simuler la coupure**. Les citations et les lectures sont suspendues. Le menu passe de 33 à 30 entrées. Ouvre « Réseau de citations » dans la liste des pages pour essayer une ancienne adresse. **Rétablir en discret** rend les deux accès disponibles sans rajouter la bibliographie au menu. Il reste 32 entrées. Pour revenir à 33, annule cette réparation et choisis **Rendre visible**.
+4. Si tu veux garder la coupure, tu peux aussi désactiver explicitement les outils suspendus. Réactiver le prérequis ne les réactivera plus. **Annuler l’essai** remonte les changements un par un. La croix ferme l’aperçu en abandonnant les simulations.
+5. **Reprendre** transfère les réglages au brouillon. Utilise ensuite **Appliquer** dans les Coulisses ou enregistre la variante dans les profils. Le menu précédent reste récupérable depuis les Coulisses après application.
+
+Le cadre part d’une visite vierge. Modifier les accès ou choisir une page dans la liste relance la visite. La bascule entre les deux tailles conserve l’étape. Les liens externes, la régie et les imports personnels sont réservés à l’Atlas hors du cadre. Un cadre aux dimensions d’un téléphone ne reproduit pas tout le matériel ni le système d’un appareil réel.
+
 ## Profils et partage · alpha-0.28.0.0
 
 Pour un premier envoi, copie [la présentation universitaire](https://ugadavid.github.io/phd/?profil=universite). Pour ouvrir directement une fiche, essaie par exemple [DC9 dans cette présentation](https://ugadavid.github.io/phd/?profil=universite#DC9).
@@ -60,7 +72,7 @@ Ouvre **Aide → Outils → Les Coulisses** (F1 hors fenêtre modale) ou [entre 
 5. Dans **ADN**, quatre cases autorisent séparément la reprise locale des réponses au questionnaire, de l’aventure à l’aveugle, des lectures et du carnet du labo par le portrait. Même un outil fermé peut fournir ses données. Les exemples et les bilans que tu colles restent disponibles.
 6. **Appliquer** enregistre sur ce navigateur. **Annuler** écarte les changements en attente. **Réglage précédent** rappelle la dernière configuration remplacée, à confirmer avec **Appliquer**. **Atlas intégral** rétablit les accès. Les deux raccourcis de présentation conservent les cases ADN.
 
-Le tableau affiche les 33 entrées possibles, dont 32 réglables et l’accueil permanent. Les sept outils communs restent hors du menu. Le lecteur suit Mes PDF. Les compteurs du guide reflètent les destinations actives. Une configuration locale ne rend rien confidentiel. Les réponses et favoris déjà présents peuvent rester visibles. Utilise **Essayer le lien** pour lancer une présentation vierge.
+Le tableau affiche les 33 entrées possibles, dont 32 réglables et l’accueil permanent. Les huit outils communs restent hors du menu. Le lecteur suit Mes PDF. Les compteurs du guide reflètent les destinations actives. Une configuration locale ne rend rien confidentiel. Les réponses et favoris déjà présents peuvent rester visibles. Utilise **Essayer le lien** pour lancer une présentation vierge.
 
 En cas d’erreur d’écriture, le réglage actif est conservé. Si un autre onglet a changé la configuration, recharge la page avant de continuer. Un fichier local ouvert directement et le site Pages peuvent avoir des stockages distincts. Le chat au casque tient son propre journal SQL fictif.
 
