@@ -1,17 +1,25 @@
 // Les démonstrations n’appellent jamais les actions des ateliers.
-const enBooks=catalogueAtlas.destinations,enBy=new Map(enBooks.map(m=>[m.id,m]));
+let enBooks,enBy,enTours,enFlows,enGems;
+function coIndex(){
+ enBooks=coCatalog.filter(m=>coEnabled(m.id)).map(m=>({...m,liens:m.liens.filter(k=>coEnabled(k)),facultatifs:m.facultatifs.filter(k=>coEnabled(k))}));
+ enBy=new Map(enBooks.map(m=>[m.id,m]));
+ enTours=enAllTours.map(([k,t,d,v])=>[k,t,d,v.split(' ').filter(id=>enBy.has(id)).join(' ')]).filter(t=>t[3]);
+ enFlows=enAllFlows.filter(([a,z])=>enBy.has(a)&&enBy.has(z));
+ enGems=enAllGems.filter(key=>coShown(key.split('.')[0]))
+}
 const enGroups=[...catalogueAtlas.groupes,{id:'hors-menu',titre:'Outils communs',encre:'#535970',fond:'#e9edf4'}];
 const enGroup=m=>enGroups.find(g=>g.id===m.groupe);
 const enViews={fiches:['enBook','Les fiches'],parcours:['trail','Parcours'],carte:['enNodes','Connexions'],temps:['enClock','Chronologie'],miaou:['enCat','Le coin du chat']};
 const enTabs={apercu:'En bref',demo:'Démo',guide:'Mode d’emploi',science:'Science et calculs',carte:'Connexions',donnees:'Mes données',histoire:'Histoire'};
 const enFeatured=['reviewer','adn','chemins','illusions','orientation','labo'];
 const enHelpUrl='https://github.com/ugadavid/phd/blob/main/';
-const enInitial=()=>({view:'fiches',id:'',tab:'apercu',group:'',profile:'',query:'',center:'adn',focus:'',step:0,solved:false});
+const enInitial=()=>({view:'fiches',id:'',tab:'apercu',group:'',profile:'',query:'',center:coEnabled('adn')?'adn':'accueil',focus:'',step:0,solved:false});
 let enState=enInitial(),enPause=false,enTimer=0,enCorrect=false,enLast='';
 const enFrame=()=>({...enState});
 const enCaption=s=>'Encyclopédie · '+(s?.id?enBy.get(s.id)?.titre:enViews[s?.view]?.[1]||'Les fiches');
 function enRestore(s){
  enState={...enInitial(),...s};
+ if(!enBy.has(enState.center))enState.center=enInitial().center;
  if(!Object.hasOwn(enViews,enState.view)||!Object.hasOwn(enTabs,enState.tab)||enState.id&&!enBy.has(enState.id)||!enBy.has(enState.center))enState=enInitial()
 }
 function enHash(){
@@ -200,9 +208,10 @@ function enRender(){
  const {id,view,center}=enState;
  host.innerHTML=`<div class="enWrap ${enPause?'enPaused':''}">${id?enDetail(enBy.get(id)):enHero()+'<div id="enBody" tabindex="-1">'+(view==='carte'?enGraph(enBy.get(center)):view==='parcours'?enPaths():view==='temps'?enTimeline():view==='miaou'?enAudit():enShelves())+'</div>'}</div>`
 }
-const enGems='decouverte.decor apprenant.cache neri.vols ponts.devis temps.depart gazette.titre galaxie.intersection chemins.inversion labo.pauses fabrique.combine arbre.niveaux reviewer.revision adn.exemple frontieres.carnet'.split(' ');
+const enAllGems='decouverte.decor apprenant.cache neri.vols ponts.devis temps.depart gazette.titre galaxie.intersection chemins.inversion labo.pauses fabrique.combine arbre.niveaux reviewer.revision adn.exemple frontieres.carnet'.split(' ');
 function enSurprise(){
  const pool=enGems.filter(key=>![enState.id,enLast].includes(key.split('.')[0]));
+ if(!pool.length){const alt=enBooks.filter(m=>m.id!==enState.id&&coShown(m.id));return enGo({id:alt[Math.floor(Math.random()*alt.length)].id,tab:'demo',focus:''})}
  const focus=pool[Math.floor(Math.random()*pool.length)];
  enLast=focus.split('.')[0];
  enGo({id:enLast,tab:'demo',focus})

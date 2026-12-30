@@ -2551,7 +2551,8 @@
         "lecteur",
         "navigation",
         "aide",
-        "candidature"
+        "candidature",
+        "coulisses"
       ],
       "essai": "Chercher Reviewer 2 puis faire varier la décision fictive et revenir aux résultats",
       "fonctions": [
@@ -3509,7 +3510,8 @@
       "requis": [],
       "facultatifs": [],
       "liens": [
-        "encyclopedie"
+        "encyclopedie",
+        "coulisses"
       ],
       "essai": "Appuyer sur F1 puis retrouver le catalogue dans Outils",
       "fonctions": [
@@ -3563,6 +3565,112 @@
         }
       ],
       "aide": "Repères fonctionnels du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "coulisses",
+      "titre": "Les Coulisses",
+      "groupe": "hors-menu",
+      "icone": "coKnobs",
+      "resume": "Préparer le menu et les accès de ta présentation",
+      "action": "coHome",
+      "valeur": null,
+      "fragment": "#coulisses",
+      "repere": "alpha-0.27.0.0",
+      "pilote": "coRender",
+      "variantes": "Modules, aperçu du menu, fiches DC et sources du portrait",
+      "clavier": "F1 puis Outils, Tab et Entrée",
+      "donnees": "Réglages actifs et précédents dans localStorage sous hodace.coulisses.v1. Projet non appliqué en mémoire.",
+      "requis": [],
+      "facultatifs": [],
+      "liens": [
+        "accueil",
+        "aide"
+      ],
+      "essai": "Rendre Reviewer 2 discret, vérifier DC9 et revenir au réglage précédent",
+      "fonctions": [
+        {
+          "id": "coulisses.filtrer",
+          "usage": "Retrouver un module par usage, rubrique ou état",
+          "indices": [
+            "coRows"
+          ],
+          "chat": false
+        },
+        {
+          "id": "coulisses.acces",
+          "usage": "Choisir entre visible, discret et désactivé",
+          "indices": [
+            "coSet"
+          ],
+          "chat": false
+        },
+        {
+          "id": "coulisses.fiches",
+          "usage": "Régler les passerelles des fiches de doctorat",
+          "indices": [
+            "coInDetail"
+          ],
+          "chat": false
+        },
+        {
+          "id": "coulisses.apercu",
+          "usage": "Inspecter le menu et les accès de chaque DC",
+          "indices": [
+            "coSide"
+          ],
+          "chat": false
+        },
+        {
+          "id": "coulisses.prealable",
+          "usage": "Repérer les modules suspendus par un prérequis",
+          "indices": [
+            "coConflicts"
+          ],
+          "chat": false
+        },
+        {
+          "id": "coulisses.sources",
+          "usage": "Choisir les sources locales du portrait ADN",
+          "indices": [
+            "coUse"
+          ],
+          "chat": false
+        },
+        {
+          "id": "coulisses.sept",
+          "usage": "Préparer les sept entrées universitaires",
+          "indices": [
+            "coSeven"
+          ],
+          "chat": false
+        },
+        {
+          "id": "coulisses.appliquer",
+          "usage": "Appliquer ou annuler une présentation locale",
+          "indices": [
+            "coCommit"
+          ],
+          "chat": false
+        },
+        {
+          "id": "coulisses.retour",
+          "usage": "Retrouver le réglage précédent ou l’Atlas intégral",
+          "indices": [
+            "coRestore"
+          ],
+          "chat": false
+        },
+        {
+          "id": "coulisses.regie",
+          "usage": "Consulter le journal SQL du régisseur",
+          "indices": [
+            "coJoke"
+          ],
+          "chat": true
+        }
+      ],
+      "aide": "F1 → Outils → Les Coulisses",
       "nature": "outil"
     }
   ]

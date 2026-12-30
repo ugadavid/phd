@@ -24,13 +24,13 @@ def run(browser, width):
     base = (ROOT / "index.html").as_uri()
     page.goto(base + "#encyclopedie")
     ev, click = page.evaluate, page.click
-    require(ev("enBooks.length===38 && enTotal()===250 && enCats().length===15"), "Catalogue")
+    require(ev("enBooks.length===39 && enTotal()===260 && enCats().length===16"), "Catalogue")
     require(ev("""enBooks.every(m=>enNotes[m.id]?.length===8)
         && enCats().every(([m])=>enQuips[m.id])
         && enTours.length===7 && enTours.every(t=>t[3].split(' ').every(k=>enBy.has(k)))
         && enFlows.every(([a,z])=>enBy.has(a)&&enBy.has(z))
         && enGems.every(id=>enBooks.some(m=>m.fonctions.some(f=>f.id===id)))"""), "Renvois")
-    require(page.locator(".enCard").count() == 38, "Rayons")
+    require(page.locator(".enCard").count() == 39, "Rayons")
     require(ev("document.documentElement.scrollWidth<=innerWidth"), "Largeur du guide")
     if width > 600:
         click(".enMotion")
@@ -70,9 +70,9 @@ def run(browser, width):
     click(".enCrumbs [data-act=enShelf]")
     require(page.input_value("#enQuery") == "SQL", "Retour aux résultats")
     click(".enIllustration")
-    require(page.locator("#enBody .enLine").count() == 15, "Chat")
+    require(page.locator("#enBody .enLine").count() == 16, "Chat")
     click("[data-act=enDistinct]")
-    require("250 usages distincts" in page.inner_text(".enQuery"), "Jointure")
+    require("260 usages distincts" in page.inner_text(".enQuery"), "Jointure")
     click(".enNav [data-key=temps]")
     require(page.url.endswith("/chronologie"), "Chronologie")
     click(".enPane [data-key=temps]")
@@ -126,7 +126,7 @@ def run(browser, width):
                                      for k, h in calls), "Pixel")
     require(not errors and not ctx.cookies(), errors)
     ctx.close()
-    print(f"{width} px · 38 × 7 chapitres, deux recherches, DBA, verdict, Retour, aide, SQL et pixel OK", flush=True)
+    print(f"{width} px · 39 × 7 chapitres, deux recherches, DBA, verdict, Retour, aide, SQL et pixel OK", flush=True)
 
 
 if __name__ == "__main__":

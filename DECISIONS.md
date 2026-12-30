@@ -40,6 +40,12 @@ Le fichier autonome de plus de deux millions d’octets compliquait les modifica
 
 Pour éviter de répéter les demandes d’accord, le GO d’une mission Atlas autorise sa mise en ligne après essais réussis. Dans tous les cas, conserver les livrables par commit et push, y compris un rapport négatif. En cas d’échec, isoler le travail sur une branche séparée. Les critères précis figurent dans [AGENTS.md](AGENTS.md). Vérifier le commit et, lorsqu’il y a publication, le déploiement et le résultat en ligne.
 
+## Régie locale · ATL-005
+
+La présentation intégrale reste le défaut. On modifie les entrées du menu et les passerelles dans son propre navigateur. Les prérequis fermés suspendent leurs dépendants. Les choix de réutilisation par le portrait ADN sont indépendants de la disponibilité des écrans. La régie reste joignable par l’aide et `#coulisses`. Ni mot de passe ni droit de publication dans la page. Pour présenter sans ses données, utiliser un profil de navigateur vierge.
+
+**Contrôle** · Tester le DC9 en mode discret puis désactivé et vérifier le rétablissement de la lettre de Reviewer 2. Voir [ATL-005](missions/ATL-005.md).
+
 ## Ce qui reste ouvert
 
-Les profils, l’Encyclopédie et les Coulisses sont proposés dans [ROADMAP.md](ROADMAP.md). Masquer une entrée n’empêche aujourd’hui ni un lien de fiche ni un accès direct. Lors de l’audit de DC9, le retrait local du bouton Reviewer 2 du menu laissait le bouton de la fiche utilisable. Ne pas confondre visibilité éditoriale et confidentialité. Aucune configuration d’administration partagée n’a été publiée.
+Les profils nommés, les liens de partage et l’éventuel défaut publié sont à étudier dans [ROADMAP.md](ROADMAP.md). Aucun changement à distance des réglages des autres visiteurs.

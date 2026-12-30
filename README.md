@@ -9,10 +9,10 @@ Les conditions en vigueur sont celles des établissements et de l’appel offici
 
 ## Reprendre ou maintenir le projet
 
-**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-004](missions/ATL-004.md), l’Atlas passe en alpha-0.26.0.0. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
+**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-005](missions/ATL-005.md), l’Atlas passe en alpha-0.27.0.0. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
 
 - [Sources et assemblage](ARCHITECTURE.md#assemblage) pour les contributeurs. Le fichier `index.html` reste autonome. Dans le catalogue, cliquer sur le pilote pour retrouver le fichier qui gère une destination.
-- [Les 250 usages de l’Atlas](CATALOGUE.md) et [les 15 interventions du Pr. Miaou](CATALOGUE.md#miaou).
+- [Les 260 usages de l’Atlas](CATALOGUE.md) et [les 16 interventions du Pr. Miaou](CATALOGUE.md#miaou).
 
 - [Inventaire des 33 accès](FONCTIONNALITES.md) et [carte du code et des données](ARCHITECTURE.md).
 - [Consignes de contribution](AGENTS.md), [décisions](DECISIONS.md) et [tests reproductibles](TESTS.md).
@@ -36,6 +36,21 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## Les Coulisses · alpha-0.27.0.0
+
+Ouvre **Aide → Outils → Les Coulisses** (F1 hors fenêtre modale) ou [entre directement dans la régie](https://ugadavid.github.io/phd/#coulisses). Le lien ouvre les réglages de ton navigateur. Aucune modification ne s’impose aux autres visiteurs.
+
+1. Pour une présentation courte, choisis **Garder 7 entrées**. Relis le menu proposé et l’aperçu des fiches DC. Il reste les 15 doctorats, Découverte, la carte, la galaxie, la bibliographie, le comparateur et le labo. Le logo HODACE retrouve l’accueil.
+2. Pour régler un module, cherche son nom ou un usage. **Visible** le place au menu. **Discret** l’en retire ainsi que des raccourcis d’accueil, en conservant les liens, le guide et les passerelles. **Désactivé** ferme aussi ces accès. Les anciens liens et le parcours proposent de revenir à l’accueil ou aux Coulisses.
+3. **Sur les fiches** règle les passerelles depuis les fiches des doctorats. Essaie Reviewer 2 en mode Discret, vérifie DC9 dans l’aperçu, puis enlève la coche pour voir la différence. Les boutons natifs comme la candidature restent distincts des passerelles.
+4. Si tu désactives la bibliographie, le réseau de citations et les lectures sont suspendus. Leur réglage est conservé. Rétablis le prérequis pour les retrouver. Les effets apparaissent dans le décompte avant application.
+5. Dans **ADN**, quatre cases autorisent séparément la reprise locale des réponses au questionnaire, de l’aventure à l’aveugle, des lectures et du carnet du labo par le portrait. Même un outil fermé peut fournir ses données. Les exemples et les bilans que tu colles restent disponibles.
+6. **Appliquer** enregistre sur ce navigateur. **Annuler** écarte les changements en attente. **Réglage précédent** rappelle la dernière configuration remplacée, à confirmer avec **Appliquer**. **Atlas intégral** rétablit les accès. Les deux raccourcis de présentation conservent les cases ADN.
+
+Le tableau affiche les 33 entrées possibles, dont 32 réglables et l’accueil permanent. Les six outils communs restent hors du menu. Le lecteur suit Mes PDF. Les compteurs du guide reflètent les destinations actives. Une configuration locale ne rend rien confidentiel. Les réponses et favoris déjà présents peuvent rester visibles. Utilise un profil de navigateur vierge pour une démonstration sans données personnelles.
+
+En cas d’erreur d’écriture, le réglage actif est conservé. Si un autre onglet a changé la configuration, recharge la page avant de continuer. Un fichier local ouvert directement et le site Pages peuvent avoir des stockages distincts. Le chat au casque tient son propre journal SQL fictif.
 
 ## L’Encyclopédie de l’Atlas · alpha-0.26.0.0
 

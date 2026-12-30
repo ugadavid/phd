@@ -21,11 +21,13 @@ function frame(){
 }
 function caption(f){
  if(!f)return '';
+ if(coFrameBlock(f))return 'Module désactivé';
  if(f.pane===filmTitle)return filmTitle+' · '+(filmScenes[f.filmPos?.[0]]?.[1]||'Visite');
  if(f.pane==='lecture')return 'DC'+f.id+' · p. '+f.page+(f.target>=0?' · § '+(f.target+1):'')+({lex:' · Lexique',book:' · Carnet',find:' · Recherche',edit:' · Annotation'}[f.dock?.type]||'');
  if(f.pane===bName)return bCaption(f.bState);if(f.pane===blindName)return f.round!==bd.stamp?'À l’aveugle':f.stage===20?'À l’aveugle · Bilan':'À l’aveugle · '+numDay(f.stage);if(f.pane==='Orientation')return 'Orientation · '+qsteps[f.stage??0];if(f.pane==='fiche')return 'Synthèse · DC'+f.id;
  if(f.pane==='biblio')return 'Mes PDF'+(f.id?' · DC'+f.id:'');
  if(f.pane)return f.pane;
+ if(f.atlas==='coulisses')return 'Les Coulisses';
  if(f.atlas==='encyclopedie')return enCaption(f.enState);
  if(f.atlas==='reviewer')return 'Reviewer 2 · DC'+f.reviewerState[0]+' · '+rvSteps[f.reviewerState[1]];
  if(f.atlas==='ponts')return ['Pont · DC'+f.pontState[1]+' × DC'+f.pontState[2],'Les 105 ponts','Mes ponts'][f.pontState[0]];
@@ -127,6 +129,7 @@ function hideLayer(){
 function replay(f){
  rewinding=true;
  try{
+ const closed=coFrameBlock(f);if(closed)return coFallback(closed);
  hideLayer();
  ({atlas,focusId,town,onlyFav,topic,kind,zoom,axisFilter,intersect,mode,view}=f);
  if(f.enState)enRestore(f.enState);
@@ -171,7 +174,7 @@ function replay(f){
  else if(f.pane==='HODACE 2027')apply();
  if(modal.open&&f.pane!=='lecture')modal.scrollTop=f.my;
  paintWalk();
- if(atlas&&atlas!=='encyclopedie'&&atlas!=='reviewer'&&atlas!=='ponts'&&atlas!=='neri'&&atlas!=='illusions'&&atlas!=='brain'&&atlas!=='court'&&atlas!=='accidents'&&atlas!=='frontiers'&&atlas!=='press'&&atlas!=='factory'&&atlas!=='tree'&&atlas!=='detective'&&atlas!=='life'&&atlas!=='time'&&atlas!=='xvi'&&atlas!=='people'&&atlas!=='dna'&&atlas!=='trails'&&atlas!=='lab'){$('.viewport').scrollTo(f.vx,f.vy);$('.inspector').scrollTop=f.sy;if($('.times'))$('.times').scrollLeft=f.tx}
+ if(atlas&&atlas!=='coulisses'&&atlas!=='encyclopedie'&&atlas!=='reviewer'&&atlas!=='ponts'&&atlas!=='neri'&&atlas!=='illusions'&&atlas!=='brain'&&atlas!=='court'&&atlas!=='accidents'&&atlas!=='frontiers'&&atlas!=='press'&&atlas!=='factory'&&atlas!=='tree'&&atlas!=='detective'&&atlas!=='life'&&atlas!=='time'&&atlas!=='xvi'&&atlas!=='people'&&atlas!=='dna'&&atlas!=='trails'&&atlas!=='lab'){$('.viewport').scrollTo(f.vx,f.vy);$('.inspector').scrollTop=f.sy;if($('.times'))$('.times').scrollLeft=f.tx}
  window.scrollTo(f.x,f.y)
  }finally{rewinding=false}
 }
@@ -186,6 +189,7 @@ function browseClick(e){
  if(!el||el.closest('.walkmenu'))return;
  if(el.tagName==='A'&&(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0))return;
  let a=el.dataset.act;
+ if(a&&/^co[A-Z]/.test(a))return coAction(a,el);
  if(a?.startsWith('vt'))return vtAction(a,el);
  if(vtFlying)vtStop();
  if(a&&/^en[A-Z]/.test(a))return enAction(a,el);

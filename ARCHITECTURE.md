@@ -1,6 +1,6 @@
 # Carte technique de l’Atlas
 
-**Repère ATL-004 · alpha-0.26.0.0**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
+**Repère ATL-005 · alpha-0.27.0.0**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
 
 **Attention à l’ordre des données.** Au démarrage, chaque fiche reçoit son numéro depuis sa position dans le tableau `docs`. Des tableaux parallèles attribuent les universités, les séjours et les scénarios. Trier les données sources pour modifier l’affichage pourrait associer une note, un PDF ou une expérience au mauvais doctorat. Trier une copie destinée à la vue et vérifier la correspondance des quinze identifiants.
 
@@ -19,6 +19,12 @@
 | [Commun](_src/commun/) | Accueil, illustrations communes, aide, menu, routage, historique, passerelles et styles partagés. |
 | [Modules](_src/modules/) | Dossiers par domaine. Plusieurs destinations peuvent partager un même domaine. |
 | [PDF.js](_src/pdfjs/) | Moteur déjà embarqué et licence. Conserver les charges encodées intactes. |
+
+### Coulisses
+
+Le [moteur des réglages](_src/modules/coulisses/reglages.js) lit une seule clé `hodace.coulisses.v1` dans localStorage. L’objet contient `active` et `last` avec les modes différents de Visible, les passerelles masquées et les sources ADN écartées. `coDraft` reste en mémoire. `coCommit` vérifie la valeur précédente et relit son écriture avant d’activer le projet. Un autre onglet doit être rechargé pour adopter le changement. Les choix d’ateliers ne font pas partie de cette clé.
+
+[Tableau et aperçu](_src/modules/coulisses/tableau.js) dérivent du même catalogue que le menu et `bridges`. [Scène](_src/modules/coulisses/scene.js) et [styles](_src/modules/coulisses/style.css) restent embarqués. `coEnabled` suit les prérequis sans réécrire les choix. `coRefresh` actualise les commandes secondaires, le menu et l’index du guide. `coGuard` filtre les clics, `coRouteBlock` vérifie les adresses et `coFrameBlock` les retours. Les onglets de bibliographie et le carnet du labo ont des cas spécifiques. Lors d’un ajout, vérifier les alias d’action dans `coActions`, les clés de vues dans `coAtlas`, les chemins hors menu et l’essai sur configuration réduite. Les filtres locaux sont des réglages de présentation.
 
 ### Encyclopédie
 
@@ -46,7 +52,7 @@ La séparation est physique. Les fragments restent dans la portée commune du m�
 
 Chercher les symboles ci-dessous avec la recherche dans le fichier. Éviter de copier l’intégralité d’une ligne qui contient des données compactées. Les numéros de ligne changent à chaque évolution. La valeur de `version` est proche de `const docs=`.
 
-1. **Démarrage** · La fin du script appelle `buildGuide()`, `render()`, `startWalk()` et `bootLibrary()`. La bibliothèque locale arrive de manière asynchrone. Une restauration de la lecture peut nécessiter un second passage.
+1. **Démarrage** · La fin du script appelle `coRefresh()` qui construit le menu, puis `render()`, `startWalk()` et `bootLibrary()`. La bibliothèque locale arrive de manière asynchrone. Une restauration de la lecture peut nécessiter un second passage.
 2. **Menu** · `guideGroups` adapte les quatre groupes issus de `catalogueAtlas` en tuples. Une entrée contient une action, une icône, un titre, une indication et parfois une valeur. `buildGuide` produit le menu et `refreshGuide` ajuste l’état actif et les compteurs. `compactGuide` surveille le seuil de 930 px.
 3. **Clic** · `startWalk` affecte `browseClick` à `document.onclick`. Les attributs `data-act`, `data-id` et `data-val` orientent l’action. Des préfixes tels que `rv` ou `pn` aboutissent à des gestionnaires spécialisés. `originalClick` répartit les actions communes. Des écouteurs complémentaires gèrent les changements de sélection et les touches.
 4. **Rendu** · `render` affiche les cartes. `detail` ouvre une fiche et `bridges` produit ses raccourcis. `show` et `modal` portent les fenêtres. Les vues principales spécialisées passent par `setAtlas`, `host` et `renderAtlas`. En quittant une expérience, vérifier aussi les animations, minuteries et voix à arrêter.

@@ -36,7 +36,7 @@ def read_catalogue():
     items = {d["id"]: d for d in data["destinations"]}
     check(len(items) == len(data["destinations"]), "Identifiants de destination")
     check([sum(d["groupe"] == g for d in items.values()) for g in groups]
-          == [14, 11, 4, 4, 5], "Répartition des destinations")
+          == [14, 11, 4, 4, 6], "Répartition des destinations")
     ids, actions = set(), set()
     for key, m in items.items():
         check(re.fullmatch("[a-z][a-z0-9-]*", key) and m["groupe"] in groups, key)

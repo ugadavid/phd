@@ -1,6 +1,6 @@
-# Catalogue de l’Atlas · alpha-0.26.0.0
+# Catalogue de l’Atlas · alpha-0.27.0.0
 
-**250 usages** dans 38 destinations, dont **15 [interventions du Pr. Miaou](#miaou)** dans 14 destinations.
+**260 usages** dans 39 destinations, dont **16 [interventions du Pr. Miaou](#miaou)** dans 15 destinations.
 
 [Ouvrir l’Atlas](https://ugadavid.github.io/phd/) · [Menu et adresses](FONCTIONNALITES.md) · [Passerelles des fiches](#passerelles) · [Guide](README.md)
 
@@ -12,7 +12,7 @@
 | S’orienter | 11 | 103 | 7 |
 | Bibliothèque | 4 | 26 | 1 |
 | Ma sélection | 4 | 10 | 0 |
-| Hors menu | 5 | 24 | 0 |
+| Hors menu | 6 | 34 | 1 |
 
 ### Comment compter ?
 
@@ -30,7 +30,7 @@ Les variantes, formats d’un même export, dessins, répliques automatiques, op
 
 **Ma sélection** · [Mes favoris](#favoris) (1) · [Comparer](#comparaison) (6) · [Mes lectures](#lectures) (1) · [Mon carnet du labo](#carnet) (2)
 
-**Hors menu** · [Fiche d’un doctorat](#fiche) (3) · [Lecteur augmenté](#lecteur) (12) · [Navigation et réglages communs](#navigation) (6) · [Aide](#aide) (1) · [Candidater](#candidature) (2)
+**Hors menu** · [Fiche d’un doctorat](#fiche) (3) · [Lecteur augmenté](#lecteur) (12) · [Navigation et réglages communs](#navigation) (6) · [Aide](#aide) (1) · [Candidater](#candidature) (2) · [Les Coulisses](#coulisses) (10)
 
 ## Miaou
 
@@ -53,6 +53,7 @@ Les interventions du professeur, regroupées pour les amateurs de SQL et de mous
 | [Les accidents de la recherche](#accidents) | Ouvrir la note administrative du chat pour le mois |
 | [L’arbre des connaissances](#arbre) | Demander conseil au chat sur sa balançoire |
 | [L’Encyclopédie de l’Atlas](#encyclopedie) | Démêler les doublons du bibliothécaire en comptant les identifiants distincts |
+| [Les Coulisses](#coulisses) | Consulter le journal SQL du régisseur |
 
 ## Passerelles
 
@@ -93,7 +94,7 @@ La version situe l’outil dans l’histoire du site. Les repères du code aiden
 Chercher et filtrer les fiches.
 
 - **Vues** · Grille ou liste, trois filtres cumulables
-- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation)
+- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · [Les Coulisses](#coulisses)
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Lecteur augmenté](#lecteur)
 - **Prérequis** · — · **Facultatifs** · [Mes favoris](#favoris) · [Comparer](#comparaison)
 - **Données** · Préférence grille ou liste locale, recherche et filtres de la vue
@@ -784,7 +785,7 @@ Trouver un outil et en essayer une démonstration.
 
 - **Vues** · Rayons, parcours, connexions, chronologie, cabinet du chat et fiches
 - **Accès** · Menu · [Aide](#aide) · `#encyclopedie`
-- **Vers** · [Les 15 doctorats](#accueil) · [Découverte](#decouverte) · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [L’évolution d’une langue](#neri) · [Les ponts inattendus](#ponts) · [Carte européenne](#carte) · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Ma vie de doctorant](#vie) · [Galaxie scientifique](#galaxie) · [Les frontières de la connaissance](#frontieres) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [Laboratoire virtuel](#labo) · [La fabrique d’expériences](#fabrique) · [Le détective scientifique](#enquetes) · [Le tribunal scientifique](#tribunal) · [Reviewer 2](#reviewer) · [Les accidents de la recherche](#accidents) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [Bibliographie](#biblio) · [Réseau de citations](#citations) · [Mes PDF](#pdf) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Mes lectures](#lectures) · [Mon carnet du labo](#carnet) · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · [Aide](#aide) · [Candidater](#candidature)
+- **Vers** · [Les 15 doctorats](#accueil) · [Découverte](#decouverte) · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [L’évolution d’une langue](#neri) · [Les ponts inattendus](#ponts) · [Carte européenne](#carte) · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Ma vie de doctorant](#vie) · [Galaxie scientifique](#galaxie) · [Les frontières de la connaissance](#frontieres) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [Laboratoire virtuel](#labo) · [La fabrique d’expériences](#fabrique) · [Le détective scientifique](#enquetes) · [Le tribunal scientifique](#tribunal) · [Reviewer 2](#reviewer) · [Les accidents de la recherche](#accidents) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [Bibliographie](#biblio) · [Réseau de citations](#citations) · [Mes PDF](#pdf) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Mes lectures](#lectures) · [Mon carnet du labo](#carnet) · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · [Aide](#aide) · [Candidater](#candidature) · [Les Coulisses](#coulisses)
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Recherche en mémoire dans la page. Étapes publiques dans le parcours de l’onglet. Démonstrations fictives sans écriture dans les outils.
 - **Clavier** · Tab et Entrée, Échap pour effacer une recherche · Aide F1 et guide du dépôt
@@ -1060,8 +1061,8 @@ Bandeau, parcours et commandes partagées.
 Consulter le guide intégré.
 
 - **Vues** · Présentation, Raccourcis, Version et Outils
-- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Navigation et réglages communs](#navigation)
-- **Vers** · [L’Encyclopédie de l’Atlas](#encyclopedie)
+- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Navigation et réglages communs](#navigation) · [Les Coulisses](#coulisses)
+- **Vers** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Les Coulisses](#coulisses)
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Aucune saisie nécessaire
 - **Clavier** · F1 hors fenêtre modale · Repères fonctionnels du dépôt
@@ -1093,5 +1094,35 @@ Préparer un dossier et retrouver les liens officiels.
 |---|---|---|
 | `candidature.dossier` | Préparer le dossier avec les conditions, le calendrier, le financement et les pièces | `apply` |
 | `candidature.appel` | Rejoindre l’appel ou le formulaire officiel | `hodace-doctoral-network-application-form` |
+
+[Retour au sommaire](#sommaire)
+
+## coulisses
+
+**Les Coulisses** · Hors menu · outil · alpha-0.27.0.0
+
+Préparer le menu et les accès de ta présentation.
+
+- **Vues** · Modules, aperçu du menu, fiches DC et sources du portrait
+- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Aide](#aide) · `#coulisses`
+- **Vers** · [Les 15 doctorats](#accueil) · [Aide](#aide)
+- **Prérequis** · — · **Facultatifs** · —
+- **Données** · Réglages actifs et précédents dans localStorage sous hodace.coulisses.v1. Projet non appliqué en mémoire.
+- **Clavier** · F1 puis Outils, Tab et Entrée · F1 → Outils → Les Coulisses
+- **Pilote** · [`coRender`](_src/modules/coulisses/tableau.js) · **Action** · `coHome` · **Icône** · `coKnobs`
+- **Essai** · Rendre Reviewer 2 discret, vérifier DC9 et revenir au réglage précédent
+
+| Identifiant | Usage | Repères du code |
+|---|---|---|
+| `coulisses.filtrer` | Retrouver un module par usage, rubrique ou état | `coRows` |
+| `coulisses.acces` | Choisir entre visible, discret et désactivé | `coSet` |
+| `coulisses.fiches` | Régler les passerelles des fiches de doctorat | `coInDetail` |
+| `coulisses.apercu` | Inspecter le menu et les accès de chaque DC | `coSide` |
+| `coulisses.prealable` | Repérer les modules suspendus par un prérequis | `coConflicts` |
+| `coulisses.sources` | Choisir les sources locales du portrait ADN | `coUse` |
+| `coulisses.sept` | Préparer les sept entrées universitaires | `coSeven` |
+| `coulisses.appliquer` | Appliquer ou annuler une présentation locale | `coCommit` |
+| `coulisses.retour` | Retrouver le réglage précédent ou l’Atlas intégral | `coRestore` |
+| `coulisses.regie` | 🐾 Consulter le journal SQL du régisseur | `coJoke` |
 
 [Retour au sommaire](#sommaire)

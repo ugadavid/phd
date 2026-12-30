@@ -1,6 +1,7 @@
 // Compléments éditoriaux du catalogue. Les scènes sont des exemples, sans lecture des choix du visiteur.
 // Clé, durée indicative, niveau (1 à 3), besoins, intérêt scientifique, règle, trois temps de démonstration.
 const enNotes={
+ coulisses:[3,1,'administration présentation désactiver cacher module menu accès filtrer régie','Comment adapter les outils à un public sans effacer les essais ?','Le mode discret retire une entrée du menu. La désactivation ferme aussi ses accès et suspend les modules qui en dépendent. Les réglages restent locaux.','Cherche Reviewer 2 et choisis Discret.','Vérifie les accès du DC9 dans l’aperçu.','Applique et ouvre le DC9. Le rapport est encore accessible depuis la fiche.'],
  accueil:[2,1,'chercher sujet oral pays ville moteur filtres','Comment faire émerger une question commune à plusieurs équipes ?','Les termes se cumulent. Un mot peut venir de la synthèse ou de l’index public par page. Seul un PDF local ouvre le passage complet.','Tape « prononciation » dans la recherche de l’accueil.','Réduis les résultats à un pays grâce au filtre.','Passe en liste et compare les sujets qui restent.'],
  decouverte:[6,1,'visite guidée audio narration accessibilité animation voix ambiance','Comment passer de la carte du réseau au quotidien d’un projet ?','La visite enchaîne 22 scènes sur une horloge commune. Changer de décor conserve la position. La voix dépend du navigateur.','Ouvre le sommaire de la visite avec S.','Choisis un portrait et fais une pause avec Espace.','Presse T pour passer au Planétarium sans perdre la scène.'],
  apprenant:[4,1,'oral mémoire attention écoute réponse charge cognitive','À quel moment une phrase entendue devient-elle difficile à restituer ?','Les curseurs agissent sur les seuils d’un modèle fictif. La représentation ne mesure aucune activité cérébrale.','Observe le trajet de la phrase jusqu’à la réponse.','Fais varier un seul réglage et compare les étapes.','Vide le cache simulé puis rétablis la réponse avec ROLLBACK.'],
@@ -40,7 +41,7 @@ const enNotes={
  aide:[1,1,'accessibilité aide clavier version outils raccourcis','Où vérifier la version utilisée pour reproduire une observation ?','Le numéro affiché dans l’aide identifie l’édition de l’application. Les versions des fiches de ce guide sont des repères historiques.','Ferme la fenêtre de lecture éventuelle.','Appuie sur F1 ou choisis le bouton d’aide.','Retrouve la version puis les documents dans Outils.'],
  candidature:[3,1,'postuler admission appel dossier pièces candidature formulaire officiel','Comment séparer les exigences de l’appel et les préférences personnelles ?','La liste de préparation ne valide aucune inscription. Vérifie les dates et les pièces sur le site officiel avant d’envoyer ton dossier.','Consulte les conditions communes dans Candidater.','Repère les pièces et vérifie les critères propres au poste.','Rejoins le formulaire officiel lorsque le dossier est prêt.']
 };
-const enTours=[
+const enAllTours=[
  ['candidat','Candidat','Choisir en partant du travail réel','aveugle orientation labo comparaison candidature'],
  ['chercheur','Enseignant-chercheur','Mettre une hypothèse à l’épreuve','frontieres biblio fabrique reviewer'],
  ['pedagogie','Responsable pédagogique','Préparer un atelier collectif','decouverte illusions enquetes tribunal'],
@@ -50,11 +51,12 @@ const enTours=[
  ['dba','DBA de garde','Surveiller les jointures du professeur','ponts reviewer fabrique encyclopedie']
 ];
 // Seulement les échanges vérifiés. Les autres liens sont des accès ou des dépendances déclarées.
-const enFlows=[
+const enAllFlows=[
  ['orientation','adn','Affinités du questionnaire'],['aveugle','adn','Votes après révélation'],['lectures','adn','Références retenues'],['labo','adn','Avis sur les essais terminés'],
  ['adn','seizieme','Indices pour suggérer un trio'],['orientation','comparaison','Scores et alertes'],['labo','carnet','Essais et avis'],['orientation','arbre','Pistes à confirmer'],['biblio','lectures','Notices épinglées'],['pdf','lecteur','Document choisi'],['favoris','carte','Filtre des favoris'],['favoris','galaxie','Filtre des favoris']
 ];
 const enQuips={
+ coulisses:'J’ai réglé tous les projecteurs sur moi. La régie appelle ça un problème de distribution.',
  apprenant:'J’ai vidé le cache. Heureusement, j’avais écrit ROLLBACK sur ma patte.',
  illusions:'Je vois un B. Ou treize croquettes. Je réclame une seconde mesure.',
  neri:'Mes bagages étaient légers. Les emprunts, eux, ont fait le tour de la vallée.',

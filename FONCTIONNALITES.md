@@ -1,8 +1,8 @@
-# Repères fonctionnels · alpha-0.26.0.0
+# Repères fonctionnels · alpha-0.27.0.0
 
 Voir aussi le [catalogue des usages](CATALOGUE.md), ses [passerelles](CATALOGUE.md#passerelles) et [le Pr. Miaou](CATALOGUE.md#miaou). Les 33 entrées correspondent aux boutons du menu. Certaines ouvrent des vues du même outil. Chaque ligne indique le résultat du clic depuis un profil vide. Les fragments sont des exemples observés, pas des identifiants de fonctionnalités. La colonne « Action » distingue les variantes d’un même bouton par leur valeur.
 
-Le guide interactif regroupe 38 fiches et 250 usages. [ATL-004](missions/ATL-004.md) détaille les essais. L’Encyclopédie est elle-même comptée une fois dans cet inventaire.
+Au départ, le guide regroupe 39 fiches et 260 usages. [ATL-005](missions/ATL-005.md) ajoute les Coulisses dans les outils communs, via F1 ou `#coulisses`. Les tableaux décrivent le réglage intégral. L’Encyclopédie est elle-même comptée une fois dans cet inventaire.
 
 ## Explorer
 

@@ -1,12 +1,14 @@
 // L’adaptateur conserve les paramètres, l’ordre et la présentation des menus.
-const guideGroups=catalogueAtlas.groupes.map(g=>[
+let guideGroups;
+const coMenus=()=>catalogueAtlas.groupes.map(g=>[
  g.titre,g.icone,g.encre,g.fond,
- catalogueAtlas.destinations.filter(d=>d.groupe===g.id).map(d=>
+ catalogueAtlas.destinations.filter(d=>d.groupe===g.id&&coShown(d.id)).map(d=>
   [d.action,d.icone,d.titre,d.resume,...(d.valeur===null?[]:[d.valeur])])
-]);
+]).filter(g=>g[4].length);
 const guide=$('#nav'), compactGuide=matchMedia('(max-width: 930px)');
 const balloonMark='<svg class="ico" viewBox="0 0 28 30" aria-hidden="true" fill="none" style="stroke:none;width:24px;height:26px"><path fill="#f5894c" d="M11 22C9 19 4 15 4 11a10 10 0 0 1 20 0c0 4-5 8-7 11Z"/><path fill="#fff5da" d="M12 22C8 13 7 4 14 1c7 3 6 12 2 21Z"/><path fill="#de6232" d="M13.5 22Q11 9 14 1q3 8 .5 21Z"/><path stroke="#375575" stroke-width="1.2" d="M10 21h8m-7 0 1 5m5-5-1 5"/><path fill="#805134" d="M11 25h6l-1 4h-4z"/></svg>';
 function buildGuide(){
+ guideGroups=coMenus();
  const compact=compactGuide.matches;
  guide.innerHTML=(compact?'<button class="gdTrigger" aria-controls="gdList" aria-expanded="false">'+icon('bars')+icon('x')+'Menu</button>':'')+
  '<div id="gdList"'+(compact?' hidden':'')+'>'+guideGroups.map(([label,mark,ink,tint,entries],i)=>{
@@ -19,7 +21,7 @@ function buildGuide(){
  refreshGuide()
 }
 function refreshGuide(){
- const active=({encyclopedie:'enHome',reviewer:'rvHome',ponts:'pnHome',neri:'nrHome',illusions:'ilHome',brain:'cxHome',court:'jtHome',accidents:'acHome',frontiers:'frHome',press:'uneHome',factory:'fxHome',tree:'kgHome',detective:'iqHome',life:'mvHome',time:'vtHome',xvi:'sxHome',people:'hcHome',dna:'dnaHome',map:'map',sky:'sky',trails:'trEnter',lab:labId===-1?'labBook':'labHome'})[atlas]||mode;
+ const active=({encyclopedie:'enHome',reviewer:'rvHome',ponts:'pnHome',neri:'nrHome',illusions:'ilHome',brain:'cxHome',court:'jtHome',accidents:'acHome',frontiers:'frHome',press:'uneHome',factory:'fxHome',tree:'kgHome',detective:'iqHome',life:'mvHome',time:'vtHome',xvi:'sxHome',people:'hcHome',dna:'dnaHome',map:'map',sky:'sky',trails:'trEnter',lab:labId===-1?'labBook':'labHome'})[atlas]||(atlas?'':mode);
  const counts={favs:fav.length,compare:compare.length,manage:savedDocs.size,labBook:labDone().length};
  for(const item of guide.querySelectorAll('.gdLink')){
   const {act,val}=item.dataset, count=val==='3'?stackB.size:counts[act],badge=item.lastElementChild;

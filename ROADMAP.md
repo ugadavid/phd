@@ -1,6 +1,6 @@
 # Feuille de route de l’Atlas
 
-**30 décembre 2026 · référence alpha-0.26.0.0**. ATL-001, ATL-002, [ATL-003](missions/ATL-003.md) et [ATL-004](missions/ATL-004.md) sont réalisées. Les cinq missions suivantes restent des propositions. Chaque GO Atlas inclut désormais le déploiement après essais réussis selon [AGENTS.md](AGENTS.md).
+**30 décembre 2026 · référence alpha-0.27.0.0**. ATL-001, ATL-002, [ATL-003](missions/ATL-003.md), [ATL-004](missions/ATL-004.md) et [ATL-005](missions/ATL-005.md) sont réalisées. Les quatre missions suivantes restent des propositions. Chaque GO Atlas inclut désormais le déploiement après essais réussis selon [AGENTS.md](AGENTS.md).
 
 ## Les neuf missions
 
@@ -20,11 +20,11 @@
 
 Le [catalogue ATL-002](CATALOGUE.md) recense les usages et produit les [tables du menu](FONCTIONNALITES.md). Pour chaque entrée, relever identifiant stable, titre, famille, icône, résumé, responsable dans le code, action et paramètres, adresses et variantes, points d’entrée, dépendances requises ou facultatives, données lues et écrites, durée de conservation, réglages, aide, exemples, version et tests. Séparer contenu public, simulation, données de visite et réglages éditoriaux.
 
-Le catalogue pilote le menu, la documentation technique, l’Encyclopédie et des contrôles. Il pourrait ensuite alimenter les Coulisses et l’aide contextuelle. Vérifier notamment `bxTab` avec les valeurs 2 et 3, les deux usages de `#bibliographie`, et les 18 ou 19 boutons de chaque fiche. Le profil de présentation concerne également les chemins qui n’ont pas d’URL propre.
+Le catalogue pilote le menu, la documentation technique, l’Encyclopédie, les Coulisses et des contrôles. Vérifier notamment `bxTab` avec les valeurs 2 et 3, les deux usages de `#bibliographie`, et les 18 ou 19 boutons de chaque fiche. Le profil de présentation concerne également les chemins qui n’ont pas d’URL propre.
 
 ## L’Encyclopédie de l’Atlas
 
-Un compagnon interactif dans la charte du site, avec le Pr. Miaou bibliothécaire, lunettes, escabeau et dossiers. Le [guide livré](missions/ATL-004.md) présente 38 fiches et 250 usages.
+Un compagnon interactif dans la charte du site, avec le Pr. Miaou bibliothécaire, lunettes, escabeau et dossiers. Le [guide livré](missions/ATL-004.md) comptait à sa sortie 38 fiches et 250 usages.
 
 - **Fiche type** · Rubrique, version de référence, public, objectif, durée et difficulté indicatives, nature des contenus, sauvegarde et place de la mascotte. Onglets pour la présentation, la démonstration animée, le mode d’emploi, l’intérêt scientifique, les calculs, les connexions, les données personnelles et l’historique. Bouton d’accès direct et notes humoristiques du professeur.
 - **Exemple** · Reviewer 2, évaluation par les pairs. Quinze manuscrits fictifs, 45 rapports et 135 réponses possibles. Montrer comment une objection se traduit dans la lettre, la décision et une révision. Une durée de cinq à dix minutes par article reste à mesurer.
@@ -35,15 +35,15 @@ Un compagnon interactif dans la charte du site, avec le Pr. Miaou bibliothécair
 
 ## Les Coulisses de l’Atlas
 
-Tableau de bord indépendant. Montrer la version publiée, le profil actif, les totaux de fonctions disponibles, visibles, masquées ou expérimentales, les conflits et un aperçu du menu tel que le verra le visiteur. Prévoir une restauration simple du dernier état satisfaisant.
+[Régie locale livrée](missions/ATL-005.md). F1 → Outils ou `#coulisses`. Compteurs, recherche par usage, menu, passerelles, accès directs, Retour, repli sur prérequis manquant, sources ADN, sélection de sept entrées et restauration du réglage précédent. Le catalogue actuel ne distingue pas de statut expérimental.
 
-| État proposé | Effet attendu |
+| État | Effet attendu |
 |---|---|
 | Visible | Accès normal sur les surfaces choisies. |
 | Discret | Hors du menu général, avec des accès intentionnels depuis certaines fiches ou par lien direct. |
 | Désactivé | Aucun accès interne involontaire. Définir un écran de repli explicite pour les anciennes URL et l’historique. Conserver les données. |
 
-Contrôles distincts envisagés pour activation, présence dans le menu et présence sur les fiches. Examiner également l’aide, les suggestions, les carnets, les recherches, les raccourcis clavier, les tirages au sort et Retour. Exemple de recette, retirer Reviewer 2 du menu, le garder accessible depuis DC9, puis le désactiver et vérifier la fiche, l’accès direct, la navigation et la réactivation. Pour l’ADN, distinguer la faculté d’ouvrir un module de l’autorisation d’exploiter ses résultats.
+Contrôles distincts livrés pour activation, présence dans le menu et présence sur les fiches. Examiner également l’aide, les suggestions, les carnets, les recherches, les raccourcis clavier, les tirages au sort et Retour. Exemple de recette, retirer Reviewer 2 du menu, le garder accessible depuis DC9, puis le désactiver et vérifier la fiche, l’accès direct, la navigation et la réactivation. Pour l’ADN, distinguer la faculté d’ouvrir un module de l’autorisation d’exploiter ses résultats.
 
 **Réglages éditoriaux à étudier** · Animations complètes, discrètes ou arrêtées, ambiance Atlas ou Planétarium, mascotte bavarde, discrète ou absente, humour complice ou sobre, explications synthétiques ou détaillées, outils expérimentaux et boutons de copie. Respecter les préférences d’accessibilité. Conserver le clin d’œil des trois positions « Activée » de la montgolfière sans neutraliser l’arrêt des animations.
 
@@ -59,7 +59,7 @@ Contrôles distincts envisagés pour activation, présence dans le menu et prés
 | Atlas intégral | Toutes les fonctions livrées |
 | Atelier | Fonctions en développement et contrôles de conception, selon l’accès retenu |
 
-**Diffusion envisagée** · Commencer par un réglage local, des profils nommés partageables et un fichier de configuration publié par Git. Exemples futurs, `?profil=universite`, `?profil=recherche` et `?profil=integral`. Aucune de ces adresses n’active aujourd’hui un profil. Définir la priorité entre lien, choix local et défaut publié, le comportement face à un nom inconnu et les contrôles des imports. Prévoir un aperçu avec des données d’exemple, sans exposer le profil réel du présentateur.
+**Diffusion envisagée** · Après le réglage local, étudier des profils nommés partageables et un fichier de configuration publié par Git. Exemples futurs, `?profil=universite`, `?profil=recherche` et `?profil=integral`. Aucune de ces adresses n’active aujourd’hui un profil. Définir la priorité entre lien, choix local et défaut publié, le comportement face à un nom inconnu et les contrôles des imports. Prévoir un aperçu avec des données d’exemple, sans exposer le profil réel du présentateur.
 
 Une API PHP hébergée séparément reste une option si une administration commune en temps réel devient nécessaire. Une URL non annoncée ou un contenu masqué sur le site public reste accessible. Décider séparément de l’hébergement et de l’authentification de toute commande privilégiée. Ne jamais embarquer de jeton d’écriture dans le navigateur public.
 
@@ -79,4 +79,4 @@ Final facultatif, ouvrir la prévisualisation des Coulisses et passer à l’Atl
 
 - **Narration documentaire de Découverte** · Produire et contrôler une voix pour les 22 scènes, avec sous-titres ou texte accessible, synchronisation, pause et reprise. Retrouver le brief de production avant d’enregistrer. L’Atlas actuel utilise la voix locale disponible.
 - **Athéna, bibliothécaire intelligente** · Piste distincte autour de questions documentaires, de réponses vérifiables à la page et d’une évaluation sur 50 questions. Maintenir une séparation entre les ressources publiques et une bibliothèque locale personnelle. L’Encyclopédie explique les fonctionnalités. Athéna aiderait à explorer les documents.
-- **À arbitrer** · Emplacement et public des Coulisses, visibilité initiale des futures fonctions, traitement des dépendances en mode présentation. Les exemples ci-dessus restent modifiables avant mise en œuvre.
+- **À arbitrer** · Portée des futurs profils partagés, visibilité initiale des futures fonctions, traitement des dépendances en mode présentation. Les exemples ci-dessus restent modifiables avant mise en œuvre.

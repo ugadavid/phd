@@ -12,13 +12,13 @@ function dnaProfile(){
  a.picks=[[3,4],[5,6],[1],[2,3]];a.track[6]='2';a.track[7]='1';return a
 }
 function dnaData(example=dnaDemo){
- const ans=example?dnaProfile():dnaPasted||answers;
- const blindSeen=!example&&bd.shown&&!bd.marks.includes(null);
+ const ans=example?dnaProfile():dnaPasted||(coUse("orientation")?answers:blankProfile());
+ const blindSeen=!example&&coUse('aveugle')&&bd.shown&&!bd.marks.includes(null);
  const blindData=blindSeen?tally(bd):null;
- const refs=example?books.filter(r=>r.dc.includes(15)&&r.t).slice(0,2):books.filter(r=>stackB.has(r.id));
+ const refs=example?books.filter(r=>r.dc.includes(15)&&r.t).slice(0,2):coUse('lectures')?books.filter(r=>stackB.has(r.id)):[];
  const sorted=ranking(ans);
  const rows=sorted.map(x=>{
-  const id=x.d.id,run=example?({1:{phase:2,vote:2},15:{phase:2,vote:0}})[id]:labBook[id];
+  const id=x.d.id,run=example?({1:{phase:2,vote:2},15:{phase:2,vote:0}})[id]:coUse('carnet')?labBook[id]:null;
   const ballot=blindData?.n?blindData.rows.find(r=>r.d.id===id):null;
   // Une mention probable ne crée pas un lien avec un doctorat.
   const cited=refs.filter(r=>r.s.some(s=>s[0]===id&&!s[3]));
@@ -29,7 +29,7 @@ function dnaData(example=dnaDemo){
  const wishes=ans.picks.slice(0,3).flatMap((p,k)=>p.map(i=>pickNames[k][i]));
  const cv=ans.picks[3].map(i=>assets[i]).concat(domains.flatMap((v,i)=>+ans.track[i]?[v+' ('+stages[ans.track[i]]+')']:[]));
  const opinions=rows.filter(x=>x.opinion),finished=rows.filter(x=>x.done).length;
- const countBlind=example?0:bd.marks.filter(m=>m!==null).length;
+ const countBlind=example||!coUse('aveugle')?0:bd.marks.filter(m=>m!==null).length;
  const status=[wishes.length?dnaN(wishes.length,'choix','choix'):'À renseigner',cv.length?dnaN(cv.length,'acquis','acquis'):'À renseigner',
   example?'Hors exemple':blindData?dnaN(blindData.n,'vote'):countBlind+' / 20 scènes',dnaN(refs.length,'référence'),dnaN(opinions.length,'avis','avis')];
  const ready=[!!wishes.length,!!cv.length,!!blindData?.n,!!refs.length,!!opinions.length];
@@ -287,7 +287,7 @@ function dnaRender(){
   <article><div class="trKicker">Un indice discret</div><h3>Ce que tu mets de côté</h3><p>Choisis une référence dans la bibliothèque pour retrouver les projets qui la citent.</p>${b('openB','Chercher une lecture →')}</article>`;
  host.innerHTML=`<div class="dnaShell${dnaDemo?' isDemo':''}">
  <section class="dnaHero"><div class="dnaTop"><div class="dnaIntro"><div class="trKicker">${demo}</div><h1 tabindex="-1">${dnaDemo?'Un ADN fictif':'Mon ADN scientifique'}</h1>
- <p>${lead}</p>${dnaPasted&&!dnaDemo?'<p><b>Orientation issue du bilan collé dans cet onglet.</b></p>':''}<div class="dnaRow">${modes}${dnaDemo?'':sxBtn('Home',icon('sxPen')+' Le seizième doctorat')}</div></div>${dnaHelix()}</div>
+ <p>${lead}</p>${!dnaDemo&&coActive.mute.length?`<p>Sources locales écartées dans les Coulisses · ${coActive.mute.map(coTitle).join(", ")}</p>`:""}${dnaPasted&&!dnaDemo?'<p><b>Orientation issue du bilan collé dans cet onglet.</b></p>':''}<div class="dnaRow">${modes}${dnaDemo?'':sxBtn('Home',icon('sxPen')+' Le seizième doctorat')}</div></div>${dnaHelix()}</div>
  <div id="dnaStatus" role="status"></div>
  <div id="dnaPaste" hidden><label for="dnaText">Colle le bilan complet du questionnaire d’orientation</label>
  <p>Le calcul utilise uniquement tes envies, tes acquis et tes réglages. Le texte reste ici. Le portrait reprend ton questionnaire en cours dès que tu retires le bilan ou recharges la page.</p>
