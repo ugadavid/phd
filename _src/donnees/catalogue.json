@@ -1,0 +1,3418 @@
+{
+  "schema": 1,
+  "groupes": [
+    {
+      "id": "explorer",
+      "titre": "Explorer",
+      "icone": "map",
+      "encre": "#175d95",
+      "fond": "#e7f2fc"
+    },
+    {
+      "id": "orienter",
+      "titre": "S’orienter",
+      "icone": "needle",
+      "encre": "#09675f",
+      "fond": "#e3f5ef"
+    },
+    {
+      "id": "bibliotheque",
+      "titre": "Bibliothèque",
+      "icone": "shelves",
+      "encre": "#99471c",
+      "fond": "#ffefe3"
+    },
+    {
+      "id": "selection",
+      "titre": "Ma sélection",
+      "icone": "save",
+      "encre": "#624794",
+      "fond": "#f1edfc"
+    }
+  ],
+  "destinations": [
+    {
+      "id": "accueil",
+      "titre": "Les 15 doctorats",
+      "groupe": "explorer",
+      "icone": "grid",
+      "resume": "Chercher et filtrer les fiches",
+      "action": "home",
+      "valeur": null,
+      "fragment": "",
+      "repere": "alpha-0.1.0.0",
+      "pilote": "render",
+      "variantes": "Grille ou liste, trois filtres cumulables",
+      "clavier": "Ctrl ou ⌘ + K, Échap",
+      "donnees": "Préférence grille ou liste locale, recherche et filtres de la vue",
+      "requis": [],
+      "facultatifs": [
+        "favoris",
+        "comparaison"
+      ],
+      "liens": [
+        "fiche",
+        "favoris",
+        "comparaison",
+        "lecteur"
+      ],
+      "essai": "Chercher DC9, passer en liste et réinitialiser",
+      "fonctions": [
+        {
+          "id": "accueil.recherche",
+          "usage": "Rechercher dans les synthèses et le vocabulaire indexé par page",
+          "indices": [
+            "terms",
+            "hits",
+            "clear"
+          ],
+          "chat": false
+        },
+        {
+          "id": "accueil.filtres",
+          "usage": "Combiner axe, pays et université puis réinitialiser",
+          "indices": [
+            "axis",
+            "country",
+            "uni",
+            "reset"
+          ],
+          "chat": false
+        },
+        {
+          "id": "accueil.vue",
+          "usage": "Alterner entre grille et liste et retrouver sa préférence",
+          "indices": [
+            "grid",
+            "list"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "decouverte",
+      "titre": "Découverte",
+      "groupe": "explorer",
+      "icone": "balloon",
+      "resume": "Suivre la visite guidée en 22 scènes",
+      "action": "film",
+      "valeur": null,
+      "fragment": "#decouverte",
+      "repere": "alpha-0.5.0.0",
+      "pilote": "filmOpen",
+      "variantes": "22 scènes, #decouverte-2, ?ambiance=atlas ou planetarium",
+      "clavier": "Espace, ← →, T, S, F, M",
+      "donnees": "Ambiance mémorisée localement, scène dans le parcours",
+      "requis": [],
+      "facultatifs": [
+        "carte",
+        "galaxie"
+      ],
+      "liens": [
+        "fiche"
+      ],
+      "essai": "Changer de décor sans redémarrer la scène",
+      "fonctions": [
+        {
+          "id": "decouverte.lecture",
+          "usage": "Lire, suspendre et rejouer la visite de six minutes",
+          "indices": [
+            "filmPlay",
+            "filmGo"
+          ],
+          "chat": false
+        },
+        {
+          "id": "decouverte.chapitres",
+          "usage": "Atteindre une scène via le sommaire, les flèches ou la frise",
+          "indices": [
+            "fhRange",
+            "filmPanel"
+          ],
+          "chat": false
+        },
+        {
+          "id": "decouverte.vitesse",
+          "usage": "Adapter la vitesse de défilement",
+          "indices": [
+            "fhSpeed"
+          ],
+          "chat": false
+        },
+        {
+          "id": "decouverte.decor",
+          "usage": "Choisir Atlas ou Planétarium",
+          "indices": [
+            "filmLook"
+          ],
+          "chat": false
+        },
+        {
+          "id": "decouverte.voix",
+          "usage": "Activer la narration française locale si disponible",
+          "indices": [
+            "filmSpeak"
+          ],
+          "chat": false
+        },
+        {
+          "id": "decouverte.plein-ecran",
+          "usage": "Passer en plein écran",
+          "indices": [
+            "filmExpand"
+          ],
+          "chat": false
+        },
+        {
+          "id": "decouverte.exploration",
+          "usage": "Explorer les lieux, notions ou équipes et reprendre au même instant",
+          "indices": [
+            "filmShut",
+            "filmPanel"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Repères fonctionnels du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "apprenant",
+      "titre": "Dans la tête d’un apprenant",
+      "groupe": "explorer",
+      "icone": "cxIcon",
+      "resume": "Suivre une phrase de l’écoute à la réponse",
+      "action": "cxHome",
+      "valeur": null,
+      "fragment": "#cerveau-1",
+      "repere": "alpha-0.20.0.0",
+      "pilote": "cxRender",
+      "variantes": "Cinq scènes, #cerveau-1 à #cerveau-5",
+      "clavier": "Flèches sur les curseurs",
+      "donnees": "Scène dans le parcours, essai en mémoire",
+      "requis": [],
+      "facultatifs": [
+        "labo"
+      ],
+      "liens": [
+        "fiche",
+        "labo"
+      ],
+      "essai": "Figer A puis changer le bruit et restaurer A",
+      "fonctions": [
+        {
+          "id": "apprenant.scene",
+          "usage": "Choisir une scène ou tirer une autre situation",
+          "indices": [
+            "cxFrom",
+            "cxRandom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apprenant.reglages",
+          "usage": "Simuler bruit, débit, accent, vocabulaire, proximité linguistique, fatigue et anxiété",
+          "indices": [
+            "cxNames",
+            "cxReset"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apprenant.traitement",
+          "usage": "Suivre les groupes de mots de la perception à la réponse",
+          "indices": [
+            "cxStep",
+            "cxUpdate"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apprenant.comparaison",
+          "usage": "Figer, comparer, restaurer ou libérer un essai témoin",
+          "indices": [
+            "cxPin",
+            "cxUndo",
+            "cxForget"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apprenant.cache",
+          "usage": "Vider la mémoire simulée et la rétablir avec ROLLBACK",
+          "indices": [
+            "cxWipe"
+          ],
+          "chat": true
+        },
+        {
+          "id": "apprenant.ecoute",
+          "usage": "Écouter la phrase avec une voix anglaise locale",
+          "indices": [
+            "cxListen"
+          ],
+          "chat": false
+        },
+        {
+          "id": "apprenant.bilan",
+          "usage": "Copier le bilan de la simulation",
+          "indices": [
+            "cxCopy"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "simulation"
+    },
+    {
+      "id": "illusions",
+      "titre": "Laboratoire des illusions linguistiques",
+      "groupe": "explorer",
+      "icone": "ilEye",
+      "resume": "Passer six épreuves et examiner ses résultats",
+      "action": "ilHome",
+      "valeur": null,
+      "fragment": "#illusions",
+      "repere": "alpha-0.21.0.0",
+      "pilote": "ilRender",
+      "variantes": "Six épreuves, #illusions-1 à -6, suffixe -bilan et #illusions-carnet",
+      "clavier": "F et J si indiqués, Échap, pause à la perte de focus",
+      "donnees": "Essai actif en mémoire et derniers bilans locaux par épreuve",
+      "requis": [],
+      "facultatifs": [
+        "labo"
+      ],
+      "liens": [
+        "fiche",
+        "labo"
+      ],
+      "essai": "Changer les voisins du signe central et vérifier que le tracé reste fixe",
+      "fonctions": [
+        {
+          "id": "illusions.decor",
+          "usage": "Faire apparaître B ou 13 en changeant le contexte",
+          "indices": [
+            "ilTrick"
+          ],
+          "chat": true
+        },
+        {
+          "id": "illusions.choix",
+          "usage": "Sélectionner une épreuve ou en tirer une au sort",
+          "indices": [
+            "ilOpen",
+            "ilRandom",
+            "ilPrep"
+          ],
+          "chat": false
+        },
+        {
+          "id": "illusions.encres",
+          "usage": "Classer la couleur de l’encre malgré le mot",
+          "indices": [
+            "ilAnswer",
+            "ilDeck"
+          ],
+          "chat": false
+        },
+        {
+          "id": "illusions.amorce",
+          "usage": "Décider si une forme est un mot après une amorce",
+          "indices": [
+            "ilPairs",
+            "ilAnswer"
+          ],
+          "chat": false
+        },
+        {
+          "id": "illusions.langues",
+          "usage": "Classer des couleurs dans trois langues",
+          "indices": [
+            "ilAnswer",
+            "ilTrial"
+          ],
+          "chat": false
+        },
+        {
+          "id": "illusions.valise",
+          "usage": "Restituer une série avec ou sans calcul intercalé",
+          "indices": [
+            "ilTile",
+            "ilUndo",
+            "ilCheck"
+          ],
+          "chat": false
+        },
+        {
+          "id": "illusions.panne",
+          "usage": "Estimer la disponibilité d’un mot, demander un indice et vérifier",
+          "indices": [
+            "ilFeel",
+            "ilHint",
+            "ilReveal",
+            "ilMatch"
+          ],
+          "chat": false
+        },
+        {
+          "id": "illusions.voyelle",
+          "usage": "Écouter des repères et classer des voyelles synthétiques avec deux sons de référence",
+          "indices": [
+            "ilRef",
+            "ilSound",
+            "ilVowel"
+          ],
+          "chat": false
+        },
+        {
+          "id": "illusions.session",
+          "usage": "Lancer, interrompre, reprendre ou recommencer une série",
+          "indices": [
+            "ilStart",
+            "ilPause",
+            "ilRestart"
+          ],
+          "chat": false
+        },
+        {
+          "id": "illusions.analyse",
+          "usage": "Examiner résultats, temps, trace des essais, limites et étude associée",
+          "indices": [
+            "ilResult",
+            "ilTrace"
+          ],
+          "chat": false
+        },
+        {
+          "id": "illusions.carnet",
+          "usage": "Relire ou effacer les résultats archivés",
+          "indices": [
+            "ilBook",
+            "ilClear"
+          ],
+          "chat": false
+        },
+        {
+          "id": "illusions.bilan",
+          "usage": "Copier les résultats et leurs précautions",
+          "indices": [
+            "ilCopy"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "simulation"
+    },
+    {
+      "id": "neri",
+      "titre": "L’évolution d’une langue",
+      "groupe": "explorer",
+      "icone": "nrIcon",
+      "resume": "Traverser quinze siècles dans la vallée de Néri",
+      "action": "nrHome",
+      "valeur": null,
+      "fragment": "#evolution",
+      "repere": "alpha-0.22.0.0",
+      "pilote": "nrRender",
+      "variantes": "Vallée, #evolution-lexique, -vols et -defi. Depuis DC6 et DC12",
+      "clavier": "",
+      "donnees": "Partie locale, décisions, vols et réponses",
+      "requis": [],
+      "facultatifs": [
+        "fiche"
+      ],
+      "liens": [
+        "fiche"
+      ],
+      "essai": "Prendre une décision puis comparer les deux histoires de la vallée",
+      "fonctions": [
+        {
+          "id": "neri.histoire",
+          "usage": "Infléchir l’évolution siècle après siècle, bifurquer ou recommencer",
+          "indices": [
+            "nrDecide",
+            "nrReset",
+            "nrSim"
+          ],
+          "chat": false
+        },
+        {
+          "id": "neri.phrases",
+          "usage": "Comparer les phrases et traductions des trois villages",
+          "indices": [
+            "nrTown",
+            "nrLine"
+          ],
+          "chat": false
+        },
+        {
+          "id": "neri.temps",
+          "usage": "Revisiter une date sans effacer les décisions suivantes",
+          "indices": [
+            "nrTime"
+          ],
+          "chat": false
+        },
+        {
+          "id": "neri.lexique",
+          "usage": "Retracer un mot dans les douze histoires lexicales et les dictionnaires",
+          "indices": [
+            "nrWord"
+          ],
+          "chat": false
+        },
+        {
+          "id": "neri.vols",
+          "usage": "Comparer à décisions identiques les effets des cinq transports de mots du chat",
+          "indices": [
+            "nrFly",
+            "nrTab"
+          ],
+          "chat": true
+        },
+        {
+          "id": "neri.defi",
+          "usage": "Traduire six messages en 2000, vérifier et rejouer le défi",
+          "indices": [
+            "nrAnswer",
+            "nrRetry"
+          ],
+          "chat": false
+        },
+        {
+          "id": "neri.bilan",
+          "usage": "Copier le voyage linguistique",
+          "indices": [
+            "nrCopy"
+          ],
+          "chat": false
+        },
+        {
+          "id": "neri.journal",
+          "usage": "Consulter le journal des décisions jusqu’à la date choisie",
+          "indices": [
+            "nrSim",
+            "nrAt"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "simulation"
+    },
+    {
+      "id": "ponts",
+      "titre": "Les ponts inattendus",
+      "groupe": "explorer",
+      "icone": "pnIcon",
+      "resume": "Explorer 105 duos de doctorats",
+      "action": "pnHome",
+      "valeur": null,
+      "fragment": "#ponts-6-9",
+      "repere": "alpha-0.23.0.0",
+      "pilote": "pnRender",
+      "variantes": "#ponts-A-B, #ponts-catalogue et #ponts-favoris, filtre DC facultatif",
+      "clavier": "Flèches dans la matrice",
+      "donnees": "Favoris locaux distincts des doctorats, duos vus en mémoire",
+      "requis": [],
+      "facultatifs": [
+        "fiche"
+      ],
+      "liens": [
+        "fiche"
+      ],
+      "essai": "Comparer 225, 210 et 105 puis ouvrir une case",
+      "fonctions": [
+        {
+          "id": "ponts.duo",
+          "usage": "Construire un duo distinct, inverser les rives et examiner la collaboration fictive",
+          "indices": [
+            "pnOpen",
+            "pnSwap",
+            "pnPlan"
+          ],
+          "chat": false
+        },
+        {
+          "id": "ponts.tirage",
+          "usage": "Tirer un duo inédit si possible, éventuellement avec une rive fixe",
+          "indices": [
+            "pnRandom",
+            "pnAnchor"
+          ],
+          "chat": false
+        },
+        {
+          "id": "ponts.catalogue",
+          "usage": "Chercher parmi 105 ponts ou limiter aux 14 d’un projet",
+          "indices": [
+            "pnAll",
+            "pnFilter",
+            "pnSearch",
+            "pnClear"
+          ],
+          "chat": false
+        },
+        {
+          "id": "ponts.favoris",
+          "usage": "Épingler et retrouver ses ponts favoris",
+          "indices": [
+            "pnFav",
+            "pnSaved"
+          ],
+          "chat": false
+        },
+        {
+          "id": "ponts.devis",
+          "usage": "Comparer les trois jointures du devis SQL et explorer leur matrice",
+          "indices": [
+            "pnQuote",
+            "pnSQL",
+            "pnCalc"
+          ],
+          "chat": true
+        },
+        {
+          "id": "ponts.partage",
+          "usage": "Copier un pont ou l’ensemble des favoris avec les liens",
+          "indices": [
+            "pnCopy",
+            "pnDismiss"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "simulation"
+    },
+    {
+      "id": "carte",
+      "titre": "Carte européenne",
+      "groupe": "explorer",
+      "icone": "map",
+      "resume": "Voir les villes et les séjours",
+      "action": "map",
+      "valeur": null,
+      "fragment": "#carte",
+      "repere": "alpha-0.2.0.0",
+      "pilote": "atlasActions",
+      "variantes": "#carte, universités et lieux de séjour",
+      "clavier": "Entrée ou Espace sur les points",
+      "donnees": "Filtres et point de vue du parcours",
+      "requis": [],
+      "facultatifs": [
+        "favoris"
+      ],
+      "liens": [
+        "fiche",
+        "galaxie",
+        "lecteur",
+        "favoris"
+      ],
+      "essai": "Choisir une ville et examiner un doctorat",
+      "fonctions": [
+        {
+          "id": "carte.ville",
+          "usage": "Repérer les projets liés à une ville de recrutement ou de séjour",
+          "indices": [
+            "town",
+            "cityPick"
+          ],
+          "chat": false
+        },
+        {
+          "id": "carte.trajet",
+          "usage": "Afficher les mobilités d’un doctorat et leurs étapes",
+          "indices": [
+            "planet",
+            "trips",
+            "panel"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Repères fonctionnels du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "temps",
+      "titre": "Machine à voyager dans le temps",
+      "groupe": "explorer",
+      "icone": "vtClock",
+      "resume": "Vivre les 36 mois d’un doctorat",
+      "action": "vtHome",
+      "valeur": null,
+      "fragment": "#temps-DC7-M1-9",
+      "repere": "alpha-0.11.0.0",
+      "pilote": "vtRender",
+      "variantes": "#temps-DC7-M1-9, 36 mois, calendrier du réseau sur 48 mois",
+      "clavier": "Flèches sur la frise",
+      "donnees": "Mois et hypothèse de départ dans le lien",
+      "requis": [
+        "carte"
+      ],
+      "facultatifs": [
+        "equipes"
+      ],
+      "liens": [
+        "fiche",
+        "equipes",
+        "carte",
+        "vie",
+        "labo",
+        "biblio",
+        "lecteur",
+        "accidents",
+        "gazette"
+      ],
+      "essai": "Changer le départ puis rejoindre un prochain séjour",
+      "fonctions": [
+        {
+          "id": "temps.chronologie",
+          "usage": "Suivre le récit mois par mois ou atteindre une scène",
+          "indices": [
+            "vtMonth",
+            "vtScene",
+            "vtPrev",
+            "vtNext",
+            "vtRange"
+          ],
+          "chat": false
+        },
+        {
+          "id": "temps.lecture",
+          "usage": "Animer le voyage à trois vitesses et le suspendre",
+          "indices": [
+            "vtPlay",
+            "vtSpeed"
+          ],
+          "chat": false
+        },
+        {
+          "id": "temps.depart",
+          "usage": "Modifier l’hypothèse de départ et rapprocher les deux calendriers",
+          "indices": [
+            "vtStart",
+            "vtCalendar"
+          ],
+          "chat": false
+        },
+        {
+          "id": "temps.sejours",
+          "usage": "Examiner l’itinéraire puis sauter au prochain séjour",
+          "indices": [
+            "vtTrip",
+            "vtItinerary"
+          ],
+          "chat": false
+        },
+        {
+          "id": "temps.rencontres",
+          "usage": "Changer de projet dans la même ville à date civile constante",
+          "indices": [
+            "vtCross",
+            "vtNear"
+          ],
+          "chat": false
+        },
+        {
+          "id": "temps.surprise",
+          "usage": "Atterrir au début d’un séjour tiré au sort",
+          "indices": [
+            "vtRandom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "temps.lien",
+          "usage": "Copier le lien du mois avec son hypothèse de départ",
+          "indices": [
+            "vtCopy"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "mixte"
+    },
+    {
+      "id": "gazette",
+      "titre": "La une de demain",
+      "groupe": "explorer",
+      "icone": "unePress",
+      "resume": "Feuilleter les 15 journaux fictifs de 2035",
+      "action": "uneHome",
+      "valeur": null,
+      "fragment": "#une-DC7",
+      "repere": "alpha-0.16.0.0",
+      "pilote": "uneRender",
+      "variantes": "#une-kiosque et #une-DC7-sources",
+      "clavier": "",
+      "donnees": "Numéro et vue dans le parcours",
+      "requis": [],
+      "facultatifs": [
+        "temps",
+        "biblio"
+      ],
+      "liens": [
+        "fiche",
+        "temps",
+        "biblio",
+        "frontieres",
+        "fabrique"
+      ],
+      "essai": "Ouvrir une édition puis revenir à ses sources de 2027",
+      "fonctions": [
+        {
+          "id": "gazette.journal",
+          "usage": "Feuilleter les quinze éditions fictives ou choisir au kiosque",
+          "indices": [
+            "uneRead",
+            "uneKiosk",
+            "unePrev",
+            "uneNext"
+          ],
+          "chat": false
+        },
+        {
+          "id": "gazette.surprise",
+          "usage": "Découvrir une autre une au hasard",
+          "indices": [
+            "uneRandom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "gazette.titre",
+          "usage": "Déplier le titre refusé du chat",
+          "indices": [
+            "uneCat"
+          ],
+          "chat": true
+        },
+        {
+          "id": "gazette.sources",
+          "usage": "Confronter la fiction de 2035 à la méthode et aux objectifs initiaux",
+          "indices": [
+            "uneSources"
+          ],
+          "chat": false
+        },
+        {
+          "id": "gazette.copie",
+          "usage": "Copier une édition",
+          "indices": [
+            "uneCopy"
+          ],
+          "chat": false
+        },
+        {
+          "id": "gazette.impression",
+          "usage": "Imprimer la une",
+          "indices": [
+            "unePrint"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "simulation"
+    },
+    {
+      "id": "vie",
+      "titre": "Ma vie de doctorant",
+      "groupe": "explorer",
+      "icone": "mvHouse",
+      "resume": "Explorer sept villes et comparer les budgets",
+      "action": "mvHome",
+      "valeur": null,
+      "fragment": "#vie-barcelone-jour-forli-0",
+      "repere": "alpha-0.12.0.0",
+      "pilote": "mvRender",
+      "variantes": "Sept villes et quatre heures, jour, comparaison et budget",
+      "clavier": "",
+      "donnees": "Un budget par ville dans la session de l’onglet",
+      "requis": [],
+      "facultatifs": [
+        "fiche"
+      ],
+      "liens": [
+        "fiche"
+      ],
+      "essai": "Saisir une dépense et vérifier qu’elle ne figure pas dans le lien",
+      "fonctions": [
+        {
+          "id": "vie.jour",
+          "usage": "Parcourir une journée illustrée et les repères universitaires de la ville",
+          "indices": [
+            "mvVisit",
+            "mvHour",
+            "mvData"
+          ],
+          "chat": false
+        },
+        {
+          "id": "vie.surprise",
+          "usage": "Tirer une ville et une heure",
+          "indices": [
+            "mvRandom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "vie.comparaison",
+          "usage": "Confronter deux villes et leurs conditions de vie",
+          "indices": [
+            "mvTab",
+            "mvOther"
+          ],
+          "chat": false
+        },
+        {
+          "id": "vie.budget",
+          "usage": "Saisir ou effacer un budget mensuel et calculer son solde",
+          "indices": [
+            "mvCash",
+            "mvClear"
+          ],
+          "chat": false
+        },
+        {
+          "id": "vie.reperes",
+          "usage": "Préremplir les postes disponibles encore vides",
+          "indices": [
+            "mvSeed"
+          ],
+          "chat": false
+        },
+        {
+          "id": "vie.apartes",
+          "usage": "Découvrir la réflexion du chat selon la ville ou la nuit",
+          "indices": [
+            "mvCat"
+          ],
+          "chat": true
+        },
+        {
+          "id": "vie.lien",
+          "usage": "Copier le lien de la vue sans ses montants",
+          "indices": [
+            "mvCopy"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "mixte"
+    },
+    {
+      "id": "galaxie",
+      "titre": "Galaxie scientifique",
+      "groupe": "explorer",
+      "icone": "sky",
+      "resume": "Relier les thèmes et les méthodes",
+      "action": "sky",
+      "valeur": null,
+      "fragment": "#galaxie",
+      "repere": "alpha-0.2.0.0",
+      "pilote": "renderAtlas",
+      "variantes": "#galaxie, croisement IA et multimodalité",
+      "clavier": "Entrée ou Espace sur les astres",
+      "donnees": "Notion et croisement dans le parcours",
+      "requis": [],
+      "facultatifs": [
+        "favoris",
+        "lecteur"
+      ],
+      "liens": [
+        "fiche",
+        "lecteur",
+        "chemins",
+        "favoris",
+        "biblio"
+      ],
+      "essai": "Choisir une notion et la croiser avec une seconde",
+      "fonctions": [
+        {
+          "id": "galaxie.notions",
+          "usage": "Explorer les familles de notions et méthodes et leurs doctorats",
+          "indices": [
+            "topic",
+            "category",
+            "concept",
+            "science"
+          ],
+          "chat": false
+        },
+        {
+          "id": "galaxie.intersection",
+          "usage": "Isoler les projets associés à deux entrées",
+          "indices": [
+            "andTopic",
+            "intersect"
+          ],
+          "chat": false
+        },
+        {
+          "id": "galaxie.preuves",
+          "usage": "Repérer les pages qui justifient un rapprochement",
+          "indices": [
+            "proof",
+            "landmark"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Repères fonctionnels du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "frontieres",
+      "titre": "Les frontières de la connaissance",
+      "groupe": "explorer",
+      "icone": "frPeak",
+      "resume": "Explorer 15 débats et 30 publications",
+      "action": "frHome",
+      "valeur": null,
+      "fragment": "#frontieres-DC7",
+      "repere": "alpha-0.17.0.0",
+      "pilote": "frRender",
+      "variantes": "#frontieres-DC7-etudes et #frontieres-carnet",
+      "clavier": "",
+      "donnees": "Intuitions et avis après lecture en local",
+      "requis": [],
+      "facultatifs": [
+        "fiche"
+      ],
+      "liens": [
+        "fiche",
+        "fabrique",
+        "tribunal",
+        "gazette"
+      ],
+      "essai": "Enregistrer deux avis puis comparer dans le carnet",
+      "fonctions": [
+        {
+          "id": "frontieres.debat",
+          "usage": "Parcourir les controverses et les deux pistes",
+          "indices": [
+            "frRead",
+            "frNext",
+            "frPrev"
+          ],
+          "chat": false
+        },
+        {
+          "id": "frontieres.surprise",
+          "usage": "Tirer de préférence un débat sans avis final",
+          "indices": [
+            "frRandom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "frontieres.vote",
+          "usage": "Exprimer puis réviser son intuition en deux temps",
+          "indices": [
+            "frVote",
+            "frClear"
+          ],
+          "chat": false
+        },
+        {
+          "id": "frontieres.etudes",
+          "usage": "Examiner deux publications, leur apport et leurs limites",
+          "indices": [
+            "frStudies"
+          ],
+          "chat": false
+        },
+        {
+          "id": "frontieres.guide",
+          "usage": "Révéler le commentaire du guide à moustaches",
+          "indices": [
+            "frCat"
+          ],
+          "chat": true
+        },
+        {
+          "id": "frontieres.carnet",
+          "usage": "Mesurer les changements sur les paires d’avis complètes",
+          "indices": [
+            "frBook"
+          ],
+          "chat": false
+        },
+        {
+          "id": "frontieres.bilan",
+          "usage": "Copier les avis avec les trente références",
+          "indices": [
+            "frCopy"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "mixte"
+    },
+    {
+      "id": "equipes",
+      "titre": "Constellation humaine",
+      "groupe": "explorer",
+      "icone": "human",
+      "resume": "Rencontrer les équipes de recherche",
+      "action": "hcHome",
+      "valeur": null,
+      "fragment": "#constellation-DC7-11",
+      "repere": "alpha-0.9.0.0",
+      "pilote": "hcRender",
+      "variantes": "#constellation-DC7-11 et annuaire",
+      "clavier": "",
+      "donnees": "Équipe et personne dans le parcours",
+      "requis": [],
+      "facultatifs": [
+        "galaxie",
+        "biblio"
+      ],
+      "liens": [
+        "fiche",
+        "carte",
+        "galaxie",
+        "biblio",
+        "lecteur"
+      ],
+      "essai": "Suivre une personne de DC7 à DC11",
+      "fonctions": [
+        {
+          "id": "equipes.equipe",
+          "usage": "Visualiser les rôles dans une équipe de recherche",
+          "indices": [
+            "hcTeam",
+            "hcSelect"
+          ],
+          "chat": false
+        },
+        {
+          "id": "equipes.portrait",
+          "usage": "Consulter le rôle, la question proposée et la source professionnelle disponible",
+          "indices": [
+            "hcVisit",
+            "hcPanel"
+          ],
+          "chat": false
+        },
+        {
+          "id": "equipes.passerelles",
+          "usage": "Suivre les rôles communs et les affinités scientifiques entre équipes",
+          "indices": [
+            "hcTopic",
+            "hcProjects"
+          ],
+          "chat": false
+        },
+        {
+          "id": "equipes.annuaire",
+          "usage": "Chercher par nom, lieu ou thème et filtrer les personnes",
+          "indices": [
+            "hcDirectory",
+            "hcFilter",
+            "hcQuery",
+            "hcClear"
+          ],
+          "chat": false
+        },
+        {
+          "id": "equipes.surprise",
+          "usage": "Faire une rencontre surprise",
+          "indices": [
+            "hcRandom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "equipes.signatures",
+          "usage": "Examiner les références possibles par nom et initiales avec réserve sur les homonymes",
+          "indices": [
+            "hcSign"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "chemins",
+      "titre": "Chemins de la connaissance",
+      "groupe": "explorer",
+      "icone": "paths",
+      "resume": "Voyager entre deux notions",
+      "action": "trEnter",
+      "valeur": null,
+      "fragment": "#chemins-17-0-0-2",
+      "repere": "alpha-0.6.0.0",
+      "pilote": "trailRender",
+      "variantes": "#chemins-17-0-0-2, notions et méthodes",
+      "clavier": "Tab et Entrée sur les étapes",
+      "donnees": "Étape dans le parcours, questions vues en mémoire",
+      "requis": [
+        "galaxie"
+      ],
+      "facultatifs": [
+        "biblio",
+        "citations",
+        "lecteur"
+      ],
+      "liens": [
+        "fiche",
+        "galaxie",
+        "biblio",
+        "citations",
+        "lecteur"
+      ],
+      "essai": "Inverser le chemin puis ouvrir une étape",
+      "fonctions": [
+        {
+          "id": "chemins.trajet",
+          "usage": "Calculer un itinéraire entre notions et choisir un détour",
+          "indices": [
+            "trStart",
+            "trRoute",
+            "trFrom",
+            "trTo"
+          ],
+          "chat": false
+        },
+        {
+          "id": "chemins.inversion",
+          "usage": "Inverser le chemin en conservant l’étape",
+          "indices": [
+            "trSwap"
+          ],
+          "chat": false
+        },
+        {
+          "id": "chemins.etapes",
+          "usage": "Explorer les étapes et les preuves paginées associées",
+          "indices": [
+            "trStop",
+            "trMove",
+            "trailProof",
+            "trPaper",
+            "trCites",
+            "trSky",
+            "trTopic"
+          ],
+          "chat": false
+        },
+        {
+          "id": "chemins.dessin",
+          "usage": "Rejouer le tracé du sentier avec animations autorisées",
+          "indices": [
+            "trReplay"
+          ],
+          "chat": false
+        },
+        {
+          "id": "chemins.surprise",
+          "usage": "Parcourir dix-sept questions sans répétition avant épuisement",
+          "indices": [
+            "trRandom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "chemins.lien",
+          "usage": "Copier un lien vers l’étape choisie",
+          "indices": [
+            "trCopy"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "orientation",
+      "titre": "Questionnaire d’orientation",
+      "groupe": "orienter",
+      "icone": "needle",
+      "resume": "Classer les projets selon tes affinités",
+      "action": "orientation",
+      "valeur": null,
+      "fragment": "#orientation",
+      "repere": "alpha-0.3.0.0",
+      "pilote": "quiz",
+      "variantes": "Six étapes et classement, #orientation",
+      "clavier": "",
+      "donnees": "Profil en mémoire ou sauvegarde locale sur demande",
+      "requis": [],
+      "facultatifs": [
+        "comparaison",
+        "adn"
+      ],
+      "liens": [
+        "fiche",
+        "comparaison",
+        "adn",
+        "lecteur"
+      ],
+      "essai": "Modifier un poids et contrôler le détail du classement",
+      "fonctions": [
+        {
+          "id": "orientation.envies",
+          "usage": "Choisir sujets, méthodes et publics",
+          "indices": [
+            "qPick",
+            "qStep"
+          ],
+          "chat": false
+        },
+        {
+          "id": "orientation.acquis",
+          "usage": "Renseigner les compétences et l’expérience par domaine",
+          "indices": [
+            "trackDetail",
+            "domains"
+          ],
+          "chat": false
+        },
+        {
+          "id": "orientation.langues",
+          "usage": "Déclarer ses niveaux de langue et repérer les écarts",
+          "indices": [
+            "qSelect",
+            "data-answer"
+          ],
+          "chat": false
+        },
+        {
+          "id": "orientation.mobilite",
+          "usage": "Examiner destinations, mobilité et conditions de diplôme indépendamment du score",
+          "indices": [
+            "moves",
+            "places",
+            "degree"
+          ],
+          "chat": false
+        },
+        {
+          "id": "orientation.poids",
+          "usage": "Pondérer les groupes et équilibrer envies et acquis",
+          "indices": [
+            "data-weight",
+            "mixQ"
+          ],
+          "chat": false
+        },
+        {
+          "id": "orientation.modes",
+          "usage": "Choisir entre moyenne et meilleur lien selon le groupe",
+          "indices": [
+            "data-mode"
+          ],
+          "chat": false
+        },
+        {
+          "id": "orientation.classement",
+          "usage": "Calculer et expliquer les scores, ex æquo et alertes des quinze projets",
+          "indices": [
+            "scoreProject",
+            "ranking",
+            "scoreDetail"
+          ],
+          "chat": false
+        },
+        {
+          "id": "orientation.restriction",
+          "usage": "Limiter l’affichage du classement sans modifier le score",
+          "indices": [
+            "limitRanks"
+          ],
+          "chat": false
+        },
+        {
+          "id": "orientation.profil",
+          "usage": "Conserver, reprendre ou effacer son profil sur demande",
+          "indices": [
+            "keepQuiz",
+            "qReset"
+          ],
+          "chat": false
+        },
+        {
+          "id": "orientation.bilan",
+          "usage": "Prévisualiser et copier les réponses et le classement complet",
+          "indices": [
+            "copyReport",
+            "selectReport"
+          ],
+          "chat": false
+        },
+        {
+          "id": "orientation.simulation",
+          "usage": "Signaler explicitement une mobilité simulée dans la copie",
+          "indices": [
+            "simMove",
+            "simulatedMove"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "mixte"
+    },
+    {
+      "id": "aveugle",
+      "titre": "Le doctorat à l’aveugle",
+      "groupe": "orienter",
+      "icone": "moon",
+      "resume": "Choisir dans 20 situations de recherche",
+      "action": "blind",
+      "valeur": null,
+      "fragment": "#aveugle",
+      "repere": "alpha-0.3.2.0",
+      "pilote": "blind",
+      "variantes": "Cinq chapitres, vingt situations, réécriture en 0.4.1.0",
+      "clavier": "",
+      "donnees": "Votes de la session de l’onglet",
+      "requis": [],
+      "facultatifs": [
+        "orientation",
+        "adn"
+      ],
+      "liens": [
+        "fiche",
+        "orientation",
+        "adn"
+      ],
+      "essai": "Revenir sur une réponse avant la révélation",
+      "fonctions": [
+        {
+          "id": "aveugle.choix",
+          "usage": "Traverser le récit en retenant jusqu’à deux choix par situation",
+          "indices": [
+            "bdVote",
+            "bdNext"
+          ],
+          "chat": false
+        },
+        {
+          "id": "aveugle.abstention",
+          "usage": "Distinguer absence de préférence et manque de repères",
+          "indices": [
+            "bdFog",
+            "bdSkip"
+          ],
+          "chat": false
+        },
+        {
+          "id": "aveugle.relecture",
+          "usage": "Reprendre ou modifier les choix et recommencer le récit",
+          "indices": [
+            "bdEdit",
+            "bdPrev",
+            "bdReset"
+          ],
+          "chat": false
+        },
+        {
+          "id": "aveugle.revelation",
+          "usage": "Révéler les affinités et examiner ses réponses en fin de jeu",
+          "indices": [
+            "blindReport"
+          ],
+          "chat": false
+        },
+        {
+          "id": "aveugle.bilan",
+          "usage": "Copier le bilan de la traversée",
+          "indices": [
+            "copyDays",
+            "selectDays"
+          ],
+          "chat": false
+        },
+        {
+          "id": "aveugle.contexte",
+          "usage": "Éclaircir chaque scène avec le petit lexique et les exemples des options",
+          "indices": [
+            "storyLex",
+            "storyEx"
+          ],
+          "chat": false
+        },
+        {
+          "id": "aveugle.chapitres",
+          "usage": "Comparer les préférences par chapitre après la révélation",
+          "indices": [
+            "bMatrix",
+            "resultDays"
+          ],
+          "chat": false
+        },
+        {
+          "id": "aveugle.ancienne",
+          "usage": "Relire les votes de la première édition si la session les contient",
+          "indices": [
+            "oldNotebook"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "simulation"
+    },
+    {
+      "id": "labo",
+      "titre": "Laboratoire virtuel",
+      "groupe": "orienter",
+      "icone": "lab",
+      "resume": "Essayer les 15 manips",
+      "action": "labHome",
+      "valeur": null,
+      "fragment": "#labo",
+      "repere": "alpha-0.7.0.0",
+      "pilote": "labRender",
+      "variantes": "#labo-DC1 à #labo-DC15, manipulation, analyse et débriefing",
+      "clavier": "Flèches sur les curseurs",
+      "donnees": "Essais, étapes et avis locaux par projet",
+      "requis": [],
+      "facultatifs": [
+        "lecteur",
+        "biblio",
+        "enquetes"
+      ],
+      "liens": [
+        "fiche",
+        "lecteur",
+        "biblio",
+        "enquetes",
+        "carnet",
+        "fabrique"
+      ],
+      "essai": "Essayer DC5 puis comparer les seuils de pause",
+      "fonctions": [
+        {
+          "id": "labo.atelier",
+          "usage": "Choisir un atelier, retrouver une étape et refaire un essai",
+          "indices": [
+            "labOpen",
+            "labRestart",
+            "labPage"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.surprise",
+          "usage": "Tirer en priorité une manipulation à terminer",
+          "indices": [
+            "labRandom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.interieur",
+          "usage": "DC1 · Décrire une expérience de parole intérieure",
+          "indices": [
+            "labView",
+            "labSet"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.rupture",
+          "usage": "DC2 · Repérer une rupture de compréhension",
+          "indices": [
+            "labView",
+            "labChange"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.suivi",
+          "usage": "DC3 · Comparer deux suivis longitudinaux et les absences",
+          "indices": [
+            "labView"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.souvenir",
+          "usage": "DC4 · Réévaluer un même souvenir en deux langues",
+          "indices": [
+            "labView"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.pauses",
+          "usage": "DC5 · Régler le seuil du détecteur de pauses",
+          "indices": [
+            "labView"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.cognats",
+          "usage": "DC6 · Tester la reconnaissance de mots avec ou sans contexte",
+          "indices": [
+            "labView"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.voyelles",
+          "usage": "DC7 · Distinguer les mots anglais par transcription ou voix locale",
+          "indices": [
+            "labSay",
+            "labAudio"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.contour",
+          "usage": "DC8 · Aligner deux contours mélodiques",
+          "indices": [
+            "labCurve"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.tours",
+          "usage": "DC9 · Annoter les tours d’un dialogue avec une IA",
+          "indices": [
+            "labView"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.silence",
+          "usage": "DC10 · Attribuer et mesurer les tours de parole",
+          "indices": [
+            "labView"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.aide",
+          "usage": "DC11 · Composer une aide visuelle à la consigne",
+          "indices": [
+            "labView"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.groupe",
+          "usage": "DC12 · Coder la décision d’un groupe",
+          "indices": [
+            "labView"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.terrain",
+          "usage": "DC13 · Confronter trois sources de terrain",
+          "indices": [
+            "labView"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.regard",
+          "usage": "DC14 · Synchroniser regard et prise de notes",
+          "indices": [
+            "labPlay",
+            "labGaze"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.corps",
+          "usage": "DC15 · Comparer les évolutions de groupe",
+          "indices": [
+            "labView"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.analyse",
+          "usage": "Vérifier ses observations et trancher une question de méthode",
+          "indices": [
+            "labAnswer",
+            "labPhase"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.debrief",
+          "usage": "Confronter sa décision au débriefing et terminer la manipulation",
+          "indices": [
+            "labFinish",
+            "labDetail"
+          ],
+          "chat": false
+        },
+        {
+          "id": "labo.avis",
+          "usage": "Donner son appréciation de l’atelier",
+          "indices": [
+            "labVote"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "simulation"
+    },
+    {
+      "id": "fabrique",
+      "titre": "La fabrique d’expériences",
+      "groupe": "orienter",
+      "icone": "fxIcon",
+      "resume": "Concevoir, simuler et interpréter un protocole",
+      "action": "fxHome",
+      "valeur": null,
+      "fragment": "#fabrique-DC7",
+      "repere": "alpha-0.15.0.0",
+      "pilote": "fxRender",
+      "variantes": "Protocole, résultats, interprétation et #fabrique-carnet",
+      "clavier": "",
+      "donnees": "Protocoles et vingt derniers tirages simulés en local",
+      "requis": [],
+      "facultatifs": [
+        "arbre",
+        "enquetes"
+      ],
+      "liens": [
+        "fiche",
+        "arbre",
+        "enquetes",
+        "labo"
+      ],
+      "essai": "Comparer la vue complète et la vue biaisée",
+      "fonctions": [
+        {
+          "id": "fabrique.protocole",
+          "usage": "Définir public, effectif, témoin, variante, répartition, délai, instrument et hypothèse",
+          "indices": [
+            "data-fx",
+            "fxDefault",
+            "fxTab",
+            "fxFrom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "fabrique.surprise",
+          "usage": "Découvrir un autre protocole au hasard",
+          "indices": [
+            "fxRandom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "fabrique.tirage",
+          "usage": "Simuler les résultats avant et après ou refaire un tirage",
+          "indices": [
+            "fxLaunch",
+            "fxAgain"
+          ],
+          "chat": false
+        },
+        {
+          "id": "fabrique.appariement",
+          "usage": "Isoler une modification avec le même échantillon compatible",
+          "indices": [
+            "fxSame"
+          ],
+          "chat": false
+        },
+        {
+          "id": "fabrique.analyse",
+          "usage": "Lire le graphique, les moyennes et les écarts de gain",
+          "indices": [
+            "fxResults"
+          ],
+          "chat": false
+        },
+        {
+          "id": "fabrique.avis",
+          "usage": "Lire l’avis du chat de laboratoire",
+          "indices": [
+            "fxCat"
+          ],
+          "chat": true
+        },
+        {
+          "id": "fabrique.combine",
+          "usage": "Écarter puis réintégrer le tiers le moins performant de B et observer le biais",
+          "indices": [
+            "fxTrim"
+          ],
+          "chat": true
+        },
+        {
+          "id": "fabrique.conclusion",
+          "usage": "Choisir une interprétation, la confronter à l’hypothèse et examiner la simulation",
+          "indices": [
+            "fxVote",
+            "fxVerdict"
+          ],
+          "chat": false
+        },
+        {
+          "id": "fabrique.archives",
+          "usage": "Rouvrir un résultat, réutiliser ses réglages ou vider le carnet",
+          "indices": [
+            "fxShelf",
+            "fxEdit",
+            "fxOpen",
+            "fxClear"
+          ],
+          "chat": false
+        },
+        {
+          "id": "fabrique.csv",
+          "usage": "Exporter les observations simulées en CSV",
+          "indices": [
+            "fxCSV"
+          ],
+          "chat": false
+        },
+        {
+          "id": "fabrique.bilan",
+          "usage": "Copier le bilan d’un essai",
+          "indices": [
+            "fxCopy"
+          ],
+          "chat": false
+        },
+        {
+          "id": "fabrique.lignes",
+          "usage": "Consulter les scores individuels avant et après chaque tirage",
+          "indices": [
+            "fxData",
+            "fxResults"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "simulation"
+    },
+    {
+      "id": "enquetes",
+      "titre": "Le détective scientifique",
+      "groupe": "orienter",
+      "icone": "iqGlass",
+      "resume": "Enquêter sur 15 études fictives avec le chat",
+      "action": "iqHome",
+      "valeur": null,
+      "fragment": "#detective-001",
+      "repere": "alpha-0.13.0.0",
+      "pilote": "iqRender",
+      "variantes": "#detective-001 à -015 et #detective-archives",
+      "clavier": "",
+      "donnees": "Pièces lues, indices, décisions et scores locaux",
+      "requis": [],
+      "facultatifs": [
+        "labo"
+      ],
+      "liens": [
+        "fiche",
+        "labo"
+      ],
+      "essai": "Demander un indice, ouvrir les trois pièces puis retenir une preuve",
+      "fonctions": [
+        {
+          "id": "enquetes.dossiers",
+          "usage": "Choisir une affaire, enchaîner les dossiers ouverts et consulter les archives",
+          "indices": [
+            "iqFrom",
+            "iqOpen",
+            "iqNext",
+            "iqArchive"
+          ],
+          "chat": false
+        },
+        {
+          "id": "enquetes.surprise",
+          "usage": "Tirer une affaire en privilégiant celles qui restent à résoudre",
+          "indices": [
+            "iqRandom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "enquetes.pieces",
+          "usage": "Examiner les trois pièces à son rythme et retrouver sa progression",
+          "indices": [
+            "iqPage"
+          ],
+          "chat": false
+        },
+        {
+          "id": "enquetes.indices",
+          "usage": "Obtenir trois indices progressifs auprès du chat enquêteur",
+          "indices": [
+            "iqCat",
+            "iqHint"
+          ],
+          "chat": true
+        },
+        {
+          "id": "enquetes.rapport",
+          "usage": "Retenir la preuve, poser un diagnostic et choisir la vérification",
+          "indices": [
+            "iqPin",
+            "iqPick"
+          ],
+          "chat": false
+        },
+        {
+          "id": "enquetes.correction",
+          "usage": "Remettre le rapport, étudier la correction et rouvrir l’affaire",
+          "indices": [
+            "iqFinish",
+            "iqReset"
+          ],
+          "chat": false
+        },
+        {
+          "id": "enquetes.bilan",
+          "usage": "Copier les seules affaires classées",
+          "indices": [
+            "iqCopy"
+          ],
+          "chat": false
+        },
+        {
+          "id": "enquetes.prises",
+          "usage": "Comparer les trois paires de prises transcrites dans la première enquête",
+          "indices": [
+            "iqFile"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "simulation"
+    },
+    {
+      "id": "tribunal",
+      "titre": "Le tribunal scientifique",
+      "groupe": "orienter",
+      "icone": "jtScale",
+      "resume": "Interroger les témoins et rendre 15 verdicts",
+      "action": "jtHome",
+      "valeur": null,
+      "fragment": "#tribunal-DC9",
+      "repere": "alpha-0.19.0.0",
+      "pilote": "jtRender",
+      "variantes": "Audience, -pieces, -delibere, -jugement et #tribunal-registre",
+      "clavier": "",
+      "donnees": "Brouillons, notes et verdicts locaux par affaire",
+      "requis": [
+        "frontieres"
+      ],
+      "facultatifs": [],
+      "liens": [
+        "fiche",
+        "frontieres",
+        "fabrique"
+      ],
+      "essai": "Interroger un témoin et épingler une pièce",
+      "fonctions": [
+        {
+          "id": "tribunal.audience",
+          "usage": "Choisir une affirmation et examiner accusation et défense",
+          "indices": [
+            "jtFrom",
+            "jtPrev",
+            "jtNext",
+            "jtStep"
+          ],
+          "chat": false
+        },
+        {
+          "id": "tribunal.surprise",
+          "usage": "Tirer de préférence une audience à juger",
+          "indices": [
+            "jtRandom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "tribunal.marteau",
+          "usage": "Frapper le marteau et lire l’aparté du magistrat",
+          "indices": [
+            "jtCat"
+          ],
+          "chat": true
+        },
+        {
+          "id": "tribunal.temoins",
+          "usage": "Questionner les deux témoins et vérifier les publications",
+          "indices": [
+            "jtAsk"
+          ],
+          "chat": false
+        },
+        {
+          "id": "tribunal.dossier",
+          "usage": "Sélectionner les pièces décisives et motiver le verdict",
+          "indices": [
+            "jtPin",
+            "jtNote"
+          ],
+          "chat": false
+        },
+        {
+          "id": "tribunal.jugement",
+          "usage": "Trancher entre quatre verdicts et comparer au jugement de l’Atlas",
+          "indices": [
+            "jtVote",
+            "jtSeal"
+          ],
+          "chat": false
+        },
+        {
+          "id": "tribunal.registre",
+          "usage": "Retrouver une affaire ou effacer son dossier",
+          "indices": [
+            "jtBook",
+            "jtOpen",
+            "jtClear"
+          ],
+          "chat": false
+        },
+        {
+          "id": "tribunal.bilan",
+          "usage": "Copier un jugement ou le registre des verdicts validés",
+          "indices": [
+            "jtCopy",
+            "jtAll"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "simulation"
+    },
+    {
+      "id": "reviewer",
+      "titre": "Reviewer 2",
+      "groupe": "orienter",
+      "icone": "rvIcon",
+      "resume": "Défendre un manuscrit face à trois rapports",
+      "action": "rvHome",
+      "valeur": null,
+      "fragment": "#reviewer2-DC9",
+      "repere": "alpha-0.24.0.0",
+      "pilote": "rvRender",
+      "variantes": "#reviewer2-DC9, étapes -1 à -5, #reviewer2-carnet",
+      "clavier": "Tab, Entrée ou Espace",
+      "donnees": "Brouillons, réponses et lettres locales par article",
+      "requis": [],
+      "facultatifs": [
+        "fiche"
+      ],
+      "liens": [
+        "fiche"
+      ],
+      "essai": "Essayer COUNT(p.id) puis soumettre le manuscrit fictif",
+      "fonctions": [
+        {
+          "id": "reviewer.soumission",
+          "usage": "Choisir un des quinze manuscrits et le soumettre à la revue fictive",
+          "indices": [
+            "rvFrom",
+            "rvDoc",
+            "rvSubmit"
+          ],
+          "chat": false
+        },
+        {
+          "id": "reviewer.surprise",
+          "usage": "Tirer en priorité un manuscrit vierge",
+          "indices": [
+            "rvRandom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "reviewer.sql",
+          "usage": "Corriger le comptage des plaintes du chat par LEFT JOIN avec COUNT(p.id)",
+          "indices": [
+            "rvSql"
+          ],
+          "chat": true
+        },
+        {
+          "id": "reviewer.rapports",
+          "usage": "Répondre aux trois rapports, dont celui du Pr. Miaou",
+          "indices": [
+            "rvAnswer",
+            "rvPage"
+          ],
+          "chat": false
+        },
+        {
+          "id": "reviewer.lettre",
+          "usage": "Relire, modifier et envoyer fictivement la lettre",
+          "indices": [
+            "rvLetter",
+            "rvSend"
+          ],
+          "chat": false
+        },
+        {
+          "id": "reviewer.decision",
+          "usage": "Examiner le verdict, sa justification et la conclusion réécrite",
+          "indices": [
+            "rvGrade",
+            "rvResult"
+          ],
+          "chat": false
+        },
+        {
+          "id": "reviewer.revision",
+          "usage": "Réviser les objections restantes et comparer les versions",
+          "indices": [
+            "rvRevise",
+            "rvLast"
+          ],
+          "chat": false
+        },
+        {
+          "id": "reviewer.articles",
+          "usage": "Reprendre un manuscrit, revoir une décision ou effacer un dossier",
+          "indices": [
+            "rvBook",
+            "rvPick",
+            "rvReset"
+          ],
+          "chat": false
+        },
+        {
+          "id": "reviewer.bilan",
+          "usage": "Copier une ou toutes les décisions et leurs versions",
+          "indices": [
+            "rvCopy",
+            "rvDismiss"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "simulation"
+    },
+    {
+      "id": "accidents",
+      "titre": "Les accidents de la recherche",
+      "groupe": "orienter",
+      "icone": "acCase",
+      "resume": "Piloter ta thèse en 36 décisions avec le chat",
+      "action": "acHome",
+      "valeur": null,
+      "fragment": "#accidents-DC7",
+      "repere": "alpha-0.18.0.0",
+      "pilote": "acRender",
+      "variantes": "#accidents-DC7 et suffixe -journal",
+      "clavier": "",
+      "donnees": "Historique local distinct par doctorat",
+      "requis": [],
+      "facultatifs": [
+        "temps"
+      ],
+      "liens": [
+        "fiche",
+        "temps",
+        "frontieres"
+      ],
+      "essai": "Prendre une décision puis annuler le dernier mois",
+      "fonctions": [
+        {
+          "id": "accidents.choix",
+          "usage": "Piloter les choix mensuels selon les jauges et le budget",
+          "indices": [
+            "acChoose",
+            "acFrom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "accidents.consequences",
+          "usage": "Observer les conséquences différées et les conditions de soutenance",
+          "indices": [
+            "acSim"
+          ],
+          "chat": false
+        },
+        {
+          "id": "accidents.note",
+          "usage": "Ouvrir la note administrative du chat pour le mois",
+          "indices": [
+            "acCat"
+          ],
+          "chat": true
+        },
+        {
+          "id": "accidents.retour",
+          "usage": "Annuler le dernier mois ou repartir au premier mois",
+          "indices": [
+            "acUndo",
+            "acReset"
+          ],
+          "chat": false
+        },
+        {
+          "id": "accidents.journal",
+          "usage": "Relire les décisions et leurs effets au fil des 36 mois",
+          "indices": [
+            "acJournal",
+            "acBack"
+          ],
+          "chat": false
+        },
+        {
+          "id": "accidents.bilan",
+          "usage": "Copier le journal même en cours de partie",
+          "indices": [
+            "acCopy"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "simulation"
+    },
+    {
+      "id": "arbre",
+      "titre": "L’arbre des connaissances",
+      "groupe": "orienter",
+      "icone": "kgTree",
+      "resume": "Faire pousser ses acquis et préparer sa formation",
+      "action": "kgHome",
+      "valeur": null,
+      "fragment": "#arbre",
+      "repere": "alpha-0.14.0.0",
+      "pilote": "kgRender",
+      "variantes": "Racines et six branches, #arbre-DC7-parcours",
+      "clavier": "",
+      "donnees": "Niveaux locaux partagés par les parcours, profil facultatif",
+      "requis": [],
+      "facultatifs": [
+        "orientation",
+        "adn",
+        "labo",
+        "enquetes",
+        "biblio"
+      ],
+      "liens": [
+        "fiche",
+        "orientation",
+        "adn",
+        "labo",
+        "enquetes",
+        "biblio",
+        "fabrique"
+      ],
+      "essai": "Marquer un geste en cours et retrouver le parcours",
+      "fonctions": [
+        {
+          "id": "arbre.branches",
+          "usage": "Explorer les racines et les six branches selon le projet",
+          "indices": [
+            "kgFrom",
+            "kgBranch",
+            "kgUp",
+            "kgCross"
+          ],
+          "chat": false
+        },
+        {
+          "id": "arbre.defi",
+          "usage": "Essayer un des 27 gestes et confronter son raisonnement à une piste",
+          "indices": [
+            "kgLeaf",
+            "kgTry",
+            "kgAnswer"
+          ],
+          "chat": false
+        },
+        {
+          "id": "arbre.niveaux",
+          "usage": "Marquer, annuler ou réinitialiser ses niveaux de maîtrise",
+          "indices": [
+            "kgMark",
+            "kgClear"
+          ],
+          "chat": false
+        },
+        {
+          "id": "arbre.suite",
+          "usage": "Choisir le prochain geste à travailler ou tirer un défi au sort",
+          "indices": [
+            "kgWork",
+            "kgRandom"
+          ],
+          "chat": false
+        },
+        {
+          "id": "arbre.plan",
+          "usage": "Construire un parcours priorisé avec un défi final par projet",
+          "indices": [
+            "kgPlan",
+            "kgProject"
+          ],
+          "chat": false
+        },
+        {
+          "id": "arbre.jardinier",
+          "usage": "Demander conseil au chat sur sa balançoire",
+          "indices": [
+            "kgCat"
+          ],
+          "chat": true
+        },
+        {
+          "id": "arbre.bilan",
+          "usage": "Copier son parcours de formation",
+          "indices": [
+            "kgCopy"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "mixte"
+    },
+    {
+      "id": "adn",
+      "titre": "Mon ADN scientifique",
+      "groupe": "orienter",
+      "icone": "dna",
+      "resume": "Croiser mes envies et mes expériences",
+      "action": "dnaHome",
+      "valeur": null,
+      "fragment": "#adn",
+      "repere": "alpha-0.8.0.0",
+      "pilote": "dnaRender",
+      "variantes": "Portrait personnel, exemple et bilan collé",
+      "clavier": "",
+      "donnees": "Portrait calculé en mémoire, lectures et réponses si disponibles",
+      "requis": [],
+      "facultatifs": [
+        "orientation",
+        "aveugle",
+        "carnet",
+        "lectures"
+      ],
+      "liens": [
+        "fiche",
+        "orientation",
+        "aveugle",
+        "labo",
+        "biblio",
+        "galaxie",
+        "arbre",
+        "seizieme"
+      ],
+      "essai": "Ouvrir l’exemple puis sélectionner un segment de l’hélice",
+      "fonctions": [
+        {
+          "id": "adn.helice",
+          "usage": "Croiser les sources du portrait via les segments de la double hélice",
+          "indices": [
+            "dnaLens",
+            "dnaSource"
+          ],
+          "chat": false
+        },
+        {
+          "id": "adn.exemple",
+          "usage": "Explorer un portrait fictif à part",
+          "indices": [
+            "dnaDemo"
+          ],
+          "chat": false
+        },
+        {
+          "id": "adn.import",
+          "usage": "Valider, exploiter ou retirer un bilan copié depuis le questionnaire",
+          "indices": [
+            "dnaPaste",
+            "dnaRead",
+            "dnaClear",
+            "dnaParse"
+          ],
+          "chat": false
+        },
+        {
+          "id": "adn.indices",
+          "usage": "Examiner les indices et écarts par doctorat",
+          "indices": [
+            "dnaProject",
+            "dnaReveal",
+            "dnaClose",
+            "dnaFindings"
+          ],
+          "chat": false
+        },
+        {
+          "id": "adn.fil",
+          "usage": "Repérer le fil scientifique commun entre les projets retenus",
+          "indices": [
+            "dnaThread",
+            "dnaSky"
+          ],
+          "chat": false
+        },
+        {
+          "id": "adn.poids",
+          "usage": "Simuler le changement d’une pondération et observer les effets",
+          "indices": [
+            "dnaTry",
+            "dnaScenarios"
+          ],
+          "chat": false
+        },
+        {
+          "id": "adn.bilan",
+          "usage": "Prévisualiser et copier le portrait",
+          "indices": [
+            "dnaCopy",
+            "dnaPreview"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "mixte"
+    },
+    {
+      "id": "seizieme",
+      "titre": "Le seizième doctorat",
+      "groupe": "orienter",
+      "icone": "sxPen",
+      "resume": "Composer mon propre sujet de recherche",
+      "action": "sxHome",
+      "valeur": null,
+      "fragment": "#seizieme",
+      "repere": "alpha-0.10.0.0",
+      "pilote": "sxRender",
+      "variantes": "Composer, personnaliser, relire et copier",
+      "clavier": "",
+      "donnees": "Trois brouillons locaux avec textes personnels",
+      "requis": [],
+      "facultatifs": [
+        "adn",
+        "orientation",
+        "biblio"
+      ],
+      "liens": [
+        "fiche",
+        "adn",
+        "orientation",
+        "biblio"
+      ],
+      "essai": "Changer de brouillon et vérifier les références proposées",
+      "fonctions": [
+        {
+          "id": "seizieme.trio",
+          "usage": "Combiner les apports de trois doctorats et répartir les tâches",
+          "indices": [
+            "sxCompose",
+            "data-sx-part",
+            "data-sx-task"
+          ],
+          "chat": false
+        },
+        {
+          "id": "seizieme.suggestion",
+          "usage": "Proposer une combinaison selon son profil et reprendre ses acquis sur demande",
+          "indices": [
+            "sxSuggest",
+            "sxGuide",
+            "sxApply"
+          ],
+          "chat": false
+        },
+        {
+          "id": "seizieme.surprise",
+          "usage": "Tirer une autre combinaison de départ",
+          "indices": [
+            "sxShuffle"
+          ],
+          "chat": false
+        },
+        {
+          "id": "seizieme.texte",
+          "usage": "Personnaliser les champs et suivre la prévisualisation",
+          "indices": [
+            "sxEdit",
+            "data-sx-text",
+            "sxPreview"
+          ],
+          "chat": false
+        },
+        {
+          "id": "seizieme.references",
+          "usage": "Vérifier les sources et sélectionner les références du projet",
+          "indices": [
+            "data-sx-ref",
+            "sxLinks"
+          ],
+          "chat": false
+        },
+        {
+          "id": "seizieme.brouillons",
+          "usage": "Alterner entre les brouillons A, B et C ou réinitialiser l’un d’eux",
+          "indices": [
+            "sxTab",
+            "sxReset",
+            "sxCancel",
+            "sxErase"
+          ],
+          "chat": false
+        },
+        {
+          "id": "seizieme.sortie",
+          "usage": "Relire puis copier ou télécharger le projet en Markdown",
+          "indices": [
+            "sxExport",
+            "sxCopy",
+            "sxDownload"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "simulation"
+    },
+    {
+      "id": "biblio",
+      "titre": "Bibliographie",
+      "groupe": "bibliotheque",
+      "icone": "book",
+      "resume": "Parcourir les références et les auteurs",
+      "action": "openB",
+      "valeur": null,
+      "fragment": "#bibliographie",
+      "repere": "alpha-0.4.0.0",
+      "pilote": "bAction",
+      "variantes": "Références, auteurs, #bibliographie-DC7 ou suffixe de notice",
+      "clavier": "Ctrl ou ⌘ + K",
+      "donnees": "Requête, notice et tri dans le parcours",
+      "requis": [],
+      "facultatifs": [
+        "lecteur",
+        "lectures"
+      ],
+      "liens": [
+        "fiche",
+        "lecteur",
+        "citations",
+        "lectures"
+      ],
+      "essai": "Ouvrir une notice et retrouver son auteur",
+      "fonctions": [
+        {
+          "id": "biblio.recherche",
+          "usage": "Rechercher dans les références et les auteurs",
+          "indices": [
+            "bQuery",
+            "bResults"
+          ],
+          "chat": false
+        },
+        {
+          "id": "biblio.filtres",
+          "usage": "Combiner doctorat et nature de source puis réinitialiser",
+          "indices": [
+            "data-bpick",
+            "bxReset"
+          ],
+          "chat": false
+        },
+        {
+          "id": "biblio.annee",
+          "usage": "Explorer la chronologie et limiter les résultats par année",
+          "indices": [
+            "bTimeline",
+            "bxYear"
+          ],
+          "chat": false
+        },
+        {
+          "id": "biblio.ordre",
+          "usage": "Trier par pertinence, date ou auteur",
+          "indices": [
+            "bSort"
+          ],
+          "chat": false
+        },
+        {
+          "id": "biblio.notice",
+          "usage": "Vérifier une notice, son identification et les mentions incertaines",
+          "indices": [
+            "bxItem",
+            "bxList",
+            "bInfo"
+          ],
+          "chat": false
+        },
+        {
+          "id": "biblio.auteur",
+          "usage": "Explorer l’index des auteurs et leurs publications",
+          "indices": [
+            "bxWriter",
+            "bPerson"
+          ],
+          "chat": false
+        },
+        {
+          "id": "biblio.source",
+          "usage": "Localiser une référence dans les pages du doctorat",
+          "indices": [
+            "bxSource"
+          ],
+          "chat": false
+        },
+        {
+          "id": "biblio.copie",
+          "usage": "Copier une référence bibliographique",
+          "indices": [
+            "bxCopy"
+          ],
+          "chat": false
+        },
+        {
+          "id": "biblio.export",
+          "usage": "Exporter les notices admissibles en BibTeX ou RIS, y compris depuis les lectures",
+          "indices": [
+            "bxExport",
+            "bDownload"
+          ],
+          "chat": false
+        },
+        {
+          "id": "biblio.acces",
+          "usage": "Retrouver les liens disponibles vers les notices externes et les textes accessibles",
+          "indices": [
+            "bWhere",
+            "bItem"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "citations",
+      "titre": "Réseau de citations",
+      "groupe": "bibliotheque",
+      "icone": "popGraph",
+      "resume": "Explorer les liens entre publications",
+      "action": "bxTab",
+      "valeur": 2,
+      "fragment": "#citations",
+      "repere": "alpha-0.4.0.0",
+      "pilote": "bGraph",
+      "variantes": "#citations et suffixe de notice",
+      "clavier": "",
+      "donnees": "Centre du graphe dans le parcours",
+      "requis": [
+        "biblio"
+      ],
+      "facultatifs": [],
+      "liens": [
+        "biblio"
+      ],
+      "essai": "Changer de nœud et ouvrir la notice centrale",
+      "fonctions": [
+        {
+          "id": "citations.graphe",
+          "usage": "Remonter les citations entrantes et suivre les sortantes en recentrant le réseau",
+          "indices": [
+            "bxGraph"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Repères fonctionnels du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "pdf",
+      "titre": "Mes PDF",
+      "groupe": "bibliotheque",
+      "icone": "pdf",
+      "resume": "Importer ou lire tes fiches locales",
+      "action": "manage",
+      "valeur": null,
+      "fragment": "",
+      "repere": "alpha-0.1.1.0",
+      "pilote": "manage",
+      "variantes": "Sélection ou dépôt de fichiers, import multiple",
+      "clavier": "",
+      "donnees": "Fichiers en mémoire ou IndexedDB sur demande",
+      "requis": [],
+      "facultatifs": [],
+      "liens": [
+        "lecteur",
+        "fiche"
+      ],
+      "essai": "Vérifier le panneau sur une bibliothèque vide",
+      "fonctions": [
+        {
+          "id": "pdf.import",
+          "usage": "Ajouter des PDF locaux par lot ou glisser-déposer",
+          "indices": [
+            "pick",
+            "importMany",
+            "dropbox"
+          ],
+          "chat": false
+        },
+        {
+          "id": "pdf.controle",
+          "usage": "Identifier les fiches et contrôler le texte extrait et les refus",
+          "indices": [
+            "parseLocal",
+            "fileStatus"
+          ],
+          "chat": false
+        },
+        {
+          "id": "pdf.conservation",
+          "usage": "Choisir la conservation et rouvrir la bibliothèque locale",
+          "indices": [
+            "retain",
+            "bootLibrary",
+            "storeCopy"
+          ],
+          "chat": false
+        },
+        {
+          "id": "pdf.retrait",
+          "usage": "Retirer un document ou tous les fichiers conservés",
+          "indices": [
+            "remove",
+            "forget"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Repères fonctionnels du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "favoris",
+      "titre": "Mes favoris",
+      "groupe": "selection",
+      "icone": "save",
+      "resume": "Retrouver tes doctorats préférés",
+      "action": "favs",
+      "valeur": null,
+      "fragment": "",
+      "repere": "alpha-0.1.0.0",
+      "pilote": "render",
+      "variantes": "Liste personnelle, état du navigateur",
+      "clavier": "",
+      "donnees": "Identifiants des projets en local",
+      "requis": [],
+      "facultatifs": [
+        "accueil"
+      ],
+      "liens": [
+        "fiche",
+        "lecteur",
+        "comparaison"
+      ],
+      "essai": "Ajouter puis retirer un favori depuis la fiche",
+      "fonctions": [
+        {
+          "id": "favoris.liste",
+          "usage": "Épingler des doctorats et retrouver sa sélection",
+          "indices": [
+            "fav",
+            "favs"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Repères fonctionnels du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "comparaison",
+      "titre": "Comparer",
+      "groupe": "selection",
+      "icone": "compare",
+      "resume": "Confronter jusqu’à trois doctorats",
+      "action": "compare",
+      "valeur": null,
+      "fragment": "#comparer",
+      "repere": "alpha-0.1.0.0",
+      "pilote": "compareView",
+      "variantes": "Deux ou trois projets, radar et tableau depuis la version 0.3",
+      "clavier": "",
+      "donnees": "Sélection courante de trois projets maximum",
+      "requis": [],
+      "facultatifs": [
+        "orientation"
+      ],
+      "liens": [
+        "fiche",
+        "orientation",
+        "lecteur"
+      ],
+      "essai": "Isoler une courbe et afficher les seules différences",
+      "fonctions": [
+        {
+          "id": "comparaison.choix",
+          "usage": "Ajouter, retirer ou remplacer des projets à comparer",
+          "indices": [
+            "cmp",
+            "qCmp",
+            "data-slot"
+          ],
+          "chat": false
+        },
+        {
+          "id": "comparaison.suggestions",
+          "usage": "Préremplir la comparaison par un trio ou les premiers du classement",
+          "indices": [
+            "qBest",
+            "preset"
+          ],
+          "chat": false
+        },
+        {
+          "id": "comparaison.radar",
+          "usage": "Superposer dix dimensions scientifiques et isoler une courbe",
+          "indices": [
+            "spot",
+            "radar"
+          ],
+          "chat": false
+        },
+        {
+          "id": "comparaison.axes",
+          "usage": "Interpréter l’écart maximal et détailler un axe",
+          "indices": [
+            "axisQ",
+            "infoAxis"
+          ],
+          "chat": false
+        },
+        {
+          "id": "comparaison.tableau",
+          "usage": "Comparer les critères côte à côte ou n’afficher que les différences",
+          "indices": [
+            "diff",
+            "dataTable"
+          ],
+          "chat": false
+        },
+        {
+          "id": "comparaison.affinites",
+          "usage": "Mettre les scores personnels et les alertes en regard des sujets comparés",
+          "indices": [
+            "withScore",
+            "scoreBar"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "lectures",
+      "titre": "Mes lectures",
+      "groupe": "selection",
+      "icone": "book",
+      "resume": "Retrouver et exporter tes références",
+      "action": "bxTab",
+      "valeur": 3,
+      "fragment": "#bibliographie",
+      "repere": "alpha-0.4.0.0",
+      "pilote": "bResults",
+      "variantes": "Onglet Mes lectures, adresse partagée avec Bibliographie",
+      "clavier": "",
+      "donnees": "Sélection locale de notices",
+      "requis": [
+        "biblio"
+      ],
+      "facultatifs": [],
+      "liens": [
+        "biblio",
+        "citations"
+      ],
+      "essai": "Enregistrer puis retirer une notice",
+      "fonctions": [
+        {
+          "id": "lectures.selection",
+          "usage": "Conserver et filtrer une sélection de lectures dans le navigateur",
+          "indices": [
+            "bxSave",
+            "stackB"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Repères fonctionnels du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "carnet",
+      "titre": "Mon carnet du labo",
+      "groupe": "selection",
+      "icone": "note",
+      "resume": "Revoir tes essais et copier ton bilan",
+      "action": "labBook",
+      "valeur": null,
+      "fragment": "#labo-carnet",
+      "repere": "alpha-0.7.0.0",
+      "pilote": "labBookPage",
+      "variantes": "#labo-carnet",
+      "clavier": "",
+      "donnees": "Avis et essais lus dans le carnet local",
+      "requis": [
+        "labo"
+      ],
+      "facultatifs": [
+        "adn"
+      ],
+      "liens": [
+        "labo",
+        "adn"
+      ],
+      "essai": "Revoir un essai terminé et son avis",
+      "fonctions": [
+        {
+          "id": "carnet.historique",
+          "usage": "Retrouver les essais, leurs résultats et avis dans le carnet du labo",
+          "indices": [
+            "labBook",
+            "labDone"
+          ],
+          "chat": false
+        },
+        {
+          "id": "carnet.bilan",
+          "usage": "Copier le bilan consolidé des manipulations",
+          "indices": [
+            "labCopy"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Repères fonctionnels du dépôt",
+      "nature": "mixte"
+    },
+    {
+      "id": "fiche",
+      "titre": "Fiche d’un doctorat",
+      "groupe": "hors-menu",
+      "icone": "book",
+      "resume": "Consulter la synthèse depuis les cartes, les modules et les liens DC",
+      "action": "detail",
+      "valeur": null,
+      "fragment": "#DC9",
+      "repere": "alpha-0.1.0.0",
+      "pilote": "detail",
+      "variantes": "#DC1 à #DC15, 18 passerelles par fiche et 19 pour DC6 et DC12 · Néri uniquement pour DC6 et DC12",
+      "clavier": "",
+      "donnees": "Projet courant et position dans le parcours",
+      "requis": [],
+      "facultatifs": [
+        "lecteur",
+        "favoris",
+        "comparaison"
+      ],
+      "liens": [
+        "temps",
+        "gazette",
+        "frontieres",
+        "apprenant",
+        "illusions",
+        "ponts",
+        "neri",
+        "tribunal",
+        "reviewer",
+        "accidents",
+        "vie",
+        "enquetes",
+        "arbre",
+        "fabrique",
+        "equipes",
+        "labo",
+        "biblio",
+        "carte",
+        "galaxie",
+        "lecteur",
+        "favoris",
+        "comparaison",
+        "candidature"
+      ],
+      "essai": "Ouvrir DC9 et vérifier les rubriques et passerelles",
+      "fonctions": [
+        {
+          "id": "fiche.synthese",
+          "usage": "Lire question, méthode, résultats visés, équipe et séjours avec repères de page",
+          "indices": [
+            "detail",
+            "sectionButtons"
+          ],
+          "chat": false
+        },
+        {
+          "id": "fiche.admission",
+          "usage": "Vérifier profil, langues, admission locale et mobilité du projet",
+          "indices": [
+            "admission"
+          ],
+          "chat": false
+        },
+        {
+          "id": "fiche.passerelles",
+          "usage": "Retrouver les expériences associées à la fiche courante",
+          "indices": [
+            "bridges"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Repères fonctionnels du dépôt",
+      "nature": "outil",
+      "passerelles": [
+        {
+          "vers": "temps",
+          "action": "vtHome",
+          "dc": []
+        },
+        {
+          "vers": "gazette",
+          "action": "uneRead",
+          "dc": []
+        },
+        {
+          "vers": "frontieres",
+          "action": "frRead",
+          "dc": []
+        },
+        {
+          "vers": "apprenant",
+          "action": "cxFrom",
+          "dc": []
+        },
+        {
+          "vers": "illusions",
+          "action": "ilOpen",
+          "dc": []
+        },
+        {
+          "vers": "ponts",
+          "action": "pnFilter",
+          "dc": []
+        },
+        {
+          "vers": "neri",
+          "action": "nrHome",
+          "dc": [
+            6,
+            12
+          ]
+        },
+        {
+          "vers": "tribunal",
+          "action": "jtFrom",
+          "dc": []
+        },
+        {
+          "vers": "reviewer",
+          "action": "rvFrom",
+          "dc": []
+        },
+        {
+          "vers": "accidents",
+          "action": "acFrom",
+          "dc": []
+        },
+        {
+          "vers": "vie",
+          "action": "mvHome",
+          "dc": []
+        },
+        {
+          "vers": "enquetes",
+          "action": "iqFrom",
+          "dc": []
+        },
+        {
+          "vers": "arbre",
+          "action": "kgFrom",
+          "dc": []
+        },
+        {
+          "vers": "fabrique",
+          "action": "fxFrom",
+          "dc": []
+        },
+        {
+          "vers": "equipes",
+          "action": "hcTeam",
+          "dc": []
+        },
+        {
+          "vers": "labo",
+          "action": "labOpen",
+          "dc": []
+        },
+        {
+          "vers": "biblio",
+          "action": "openB",
+          "dc": []
+        },
+        {
+          "vers": "carte",
+          "action": "map",
+          "dc": []
+        },
+        {
+          "vers": "galaxie",
+          "action": "sky",
+          "dc": []
+        }
+      ]
+    },
+    {
+      "id": "lecteur",
+      "titre": "Lecteur augmenté",
+      "groupe": "hors-menu",
+      "icone": "pdf",
+      "resume": "Ouvrir une page d’une fiche locale",
+      "action": "read",
+      "valeur": null,
+      "fragment": "",
+      "repere": "alpha-0.1.1.0",
+      "pilote": "openReader",
+      "variantes": "Lecture depuis une page ou une référence, carnet et outils augmentés depuis 0.2",
+      "clavier": "",
+      "donnees": "Texte et carnet en mémoire, persistance avec le document dans IndexedDB si choisie",
+      "requis": [
+        "pdf"
+      ],
+      "facultatifs": [
+        "galaxie"
+      ],
+      "liens": [
+        "pdf",
+        "fiche",
+        "accueil",
+        "galaxie"
+      ],
+      "essai": "Sans copie locale, ouvrir un renvoi paginé et vérifier la demande d’import",
+      "fonctions": [
+        {
+          "id": "lecteur.pages",
+          "usage": "Ouvrir le texte local à une page et retrouver sa position",
+          "indices": [
+            "read",
+            "pg",
+            "restorePos",
+            "returnDetail"
+          ],
+          "chat": false
+        },
+        {
+          "id": "lecteur.langues",
+          "usage": "Lire en anglais, traduire en français ou afficher les deux langues selon le navigateur",
+          "indices": [
+            "en",
+            "fr",
+            "both",
+            "getTranslator"
+          ],
+          "chat": false
+        },
+        {
+          "id": "lecteur.original",
+          "usage": "Afficher l’original local",
+          "indices": [
+            "original",
+            "showOriginal"
+          ],
+          "chat": false
+        },
+        {
+          "id": "lecteur.immersion",
+          "usage": "Lire sans les autres panneaux",
+          "indices": [
+            "theater"
+          ],
+          "chat": false
+        },
+        {
+          "id": "lecteur.ecoute",
+          "usage": "Écouter le texte en anglais avec une voix locale et régler la vitesse",
+          "indices": [
+            "listen",
+            "speed"
+          ],
+          "chat": false
+        },
+        {
+          "id": "lecteur.lexique",
+          "usage": "Chercher une notion du lexique et consulter son sens",
+          "indices": [
+            "lexicon",
+            "meaning"
+          ],
+          "chat": false
+        },
+        {
+          "id": "lecteur.corpus",
+          "usage": "Chercher une expression ou une sélection dans les autres PDF et rejoindre une occurrence",
+          "indices": [
+            "lookup",
+            "findQuote",
+            "found"
+          ],
+          "chat": false
+        },
+        {
+          "id": "lecteur.atlas",
+          "usage": "Rechercher dans l’Atlas à partir d’une sélection de texte",
+          "indices": [
+            "general"
+          ],
+          "chat": false
+        },
+        {
+          "id": "lecteur.reperes",
+          "usage": "Poser et retirer des repères de lecture",
+          "indices": [
+            "bookmark",
+            "flag"
+          ],
+          "chat": false
+        },
+        {
+          "id": "lecteur.notes",
+          "usage": "Surligner, annoter, modifier ou supprimer une note",
+          "indices": [
+            "paint",
+            "jot",
+            "writeNote",
+            "revise",
+            "removeNote"
+          ],
+          "chat": false
+        },
+        {
+          "id": "lecteur.carnet",
+          "usage": "Revoir le carnet et retourner au passage annoté",
+          "indices": [
+            "notebook",
+            "locate",
+            "shut"
+          ],
+          "chat": false
+        },
+        {
+          "id": "lecteur.export",
+          "usage": "Exporter le carnet personnel en Markdown",
+          "indices": [
+            "exportNotes"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "navigation",
+      "titre": "Navigation et réglages communs",
+      "groupe": "hors-menu",
+      "icone": "map",
+      "resume": "Bandeau, parcours et commandes partagées",
+      "action": "",
+      "valeur": null,
+      "fragment": "",
+      "repere": "alpha-0.7.1.0",
+      "pilote": "browseClick",
+      "variantes": "Menu compact jusqu’à 930 px, bandeau, parcours et liens directs · historique depuis 0.2.0.1",
+      "clavier": "Tab, Entrée, flèches, Début, Fin et Échap",
+      "donnees": "Parcours de l’onglet et position de lecture",
+      "requis": [],
+      "facultatifs": [
+        "carte",
+        "galaxie"
+      ],
+      "liens": [
+        "accueil",
+        "aide",
+        "candidature",
+        "carte",
+        "galaxie"
+      ],
+      "essai": "Utiliser Retour après deux changements de vue",
+      "fonctions": [
+        {
+          "id": "navigation.menu",
+          "usage": "Naviguer dans quatre familles au clavier ou au pointeur et revenir à l’accueil",
+          "indices": [
+            "buildGuide",
+            "guideShow",
+            "guideClose",
+            "close"
+          ],
+          "chat": false
+        },
+        {
+          "id": "navigation.historique",
+          "usage": "Reculer, avancer ou retrouver une étape et sa position dans le parcours",
+          "indices": [
+            "walkBack",
+            "walkNext",
+            "replay",
+            "data-walk"
+          ],
+          "chat": false
+        },
+        {
+          "id": "navigation.liens",
+          "usage": "Ouvrir une adresse profonde et restaurer l’écran correspondant",
+          "indices": [
+            "route",
+            "address"
+          ],
+          "chat": false
+        },
+        {
+          "id": "navigation.visuel",
+          "usage": "Agrandir ou réajuster la carte et la galaxie",
+          "indices": [
+            "plus",
+            "minus",
+            "fit"
+          ],
+          "chat": false
+        },
+        {
+          "id": "navigation.filtre",
+          "usage": "Restreindre la carte et la galaxie aux favoris, à un axe ou un projet puis tout rétablir",
+          "indices": [
+            "only",
+            "all",
+            "backAtlas",
+            "axisFilter"
+          ],
+          "chat": false
+        },
+        {
+          "id": "navigation.mouvement",
+          "usage": "Suspendre les animations d’ambiance et respecter la réduction de mouvement",
+          "indices": [
+            "dnaMotion",
+            "hcPause",
+            "sxPause",
+            "cxMotion",
+            "ilFreeze",
+            "nrMotion",
+            "pnStop",
+            "rvMotion"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Repères fonctionnels du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "aide",
+      "titre": "Aide",
+      "groupe": "hors-menu",
+      "icone": "help",
+      "resume": "Consulter le guide intégré",
+      "action": "help",
+      "valeur": null,
+      "fragment": "",
+      "repere": "alpha-0.1.0.0",
+      "pilote": "help",
+      "variantes": "Présentation, Raccourcis, Version et Outils",
+      "clavier": "F1 hors fenêtre modale",
+      "donnees": "Aucune saisie nécessaire",
+      "requis": [],
+      "facultatifs": [],
+      "liens": [],
+      "essai": "Appuyer sur F1 puis retrouver le catalogue dans Outils",
+      "fonctions": [
+        {
+          "id": "aide.guide",
+          "usage": "Consulter le guide, les raccourcis, la version et le catalogue des fonctionnalités",
+          "indices": [
+            "help",
+            "CATALOGUE.md"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Repères fonctionnels du dépôt",
+      "nature": "outil"
+    },
+    {
+      "id": "candidature",
+      "titre": "Candidater",
+      "groupe": "hors-menu",
+      "icone": "calendar",
+      "resume": "Préparer un dossier et retrouver les liens officiels",
+      "action": "apply",
+      "valeur": null,
+      "fragment": "",
+      "repere": "alpha-0.1.0.0",
+      "pilote": "apply",
+      "variantes": "Bouton Candidater, appel officiel et formulaire externe",
+      "clavier": "",
+      "donnees": "Aucun dossier transmis par l’Atlas",
+      "requis": [],
+      "facultatifs": [],
+      "liens": [],
+      "essai": "Vérifier la liste de pièces sans envoyer de dossier",
+      "fonctions": [
+        {
+          "id": "candidature.dossier",
+          "usage": "Préparer le dossier avec les conditions, le calendrier, le financement et les pièces",
+          "indices": [
+            "apply"
+          ],
+          "chat": false
+        },
+        {
+          "id": "candidature.appel",
+          "usage": "Rejoindre l’appel ou le formulaire officiel",
+          "indices": [
+            "hodace-doctoral-network-application-form"
+          ],
+          "chat": false
+        }
+      ],
+      "aide": "Repères fonctionnels du dépôt",
+      "nature": "outil"
+    }
+  ]
+}

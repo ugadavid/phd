@@ -1,0 +1,74 @@
+/* Les accidents de la recherche */
+.acWrap{--acInk:#143654;--acTeal:#08685d;--acRust:#a7401d}
+.acLine,.acCalendar>div:first-child,.acStat>div:first-child{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
+.acBoard,.acPanel{scroll-margin-top:135px}
+.acBar{padding:10px 20px;background:#edf5fc;border-bottom:1px solid var(--edge)}
+.acBar select{flex:1;max-width:680px!important}
+.acBar details{font-size:.92rem;color:#175781}
+.acBar details[open]{width:100%;padding-bottom:6px}
+.acBar summary{cursor:pointer;font-weight:650}
+.acBar p,.acPanel p,.acJournal p{margin:8px 0}
+.acStats{display:grid;grid-template-columns:repeat(5,1fr);gap:22px;padding:14px 22px 6px}
+.acStat{min-width:0;font-size:.92rem;--acTone:#236399}
+.acStat:nth-child(2){--acTone:#08786e}
+.acStat:nth-child(3){--acTone:#d77d21}
+.acStat:nth-child(4){--acTone:#8a599e}
+.acStat:nth-child(5){--acTone:#438349}
+.acStat small{font-weight:400;color:#596d80}
+.acStat.acWarn{color:#a73527;--acTone:#c33525}
+.acMeter{height:8px;background:#e6edf2;border-radius:20px;position:relative;margin:7px 0 3px}
+.acMeter span{display:block;background:var(--acTone);height:100%;border-radius:20px}
+.acMeter i{position:absolute;width:2px;height:13px;top:-2px;background:#10304d;box-shadow:0 0 0 1px #fff9}
+.acGoal{text-align:center;color:#455f76;font-size:.84rem;padding:3px 14px 10px}
+.acPlay{display:grid;grid-template-columns:46% 54%;border-top:1px solid var(--edge)}
+.acDesk{background:#fffaef;border-right:1px solid var(--edge)}
+.acOffice{display:block;width:100%;position:relative}
+.acOffice svg{width:100%;display:block}
+.acOffice span{position:absolute;bottom:3%;right:2%;padding:7px 13px;background:#112f50;color:white;font-size:.85rem;font-weight:650;border-radius:25px;box-shadow:0 3px 10px #38281944}
+.acOffice b{color:#ffd39e;margin-left:4px}
+.acOffice:is(:hover,[aria-expanded=true]) span{background:#8c341d}
+.acOffice:focus-visible{outline:4px solid #16629e;outline-offset:-5px}
+.acOffice .vtFloat{animation:vtRide 6s ease-in-out infinite}
+.acTail{transform-origin:-90px 230px;animation:acFlick 3.4s ease-in-out infinite alternate}
+.acStamp{animation:acVisa .54s ease-in-out}
+.acHead{transform-origin:0 143px;transition:transform .28s}
+.acEyes{transform-origin:0 95px;animation:acBlink 5s infinite}
+.acOffice:is(:hover,[aria-expanded=true]) .acHead{transform:rotate(-8deg)}
+@keyframes acBlink{0%,55%,60%,100%{transform:scaleY(1)}57%{transform:scaleY(.04)}}
+@keyframes acFlick{to{transform:rotate(12deg)}}
+@keyframes acVisa{0%{transform:translateY(-13px)}47%{transform:translateY(25px)}62%{transform:translateY(25px)}100%{transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){.acOffice *{animation:none!important;transition:none!important}}
+.acMemo{background:#ffe5ba;color:#633418;font:italic 1.1rem/1.35 Georgia,serif;padding:14px 22px}
+.acCalendar{padding:12px 20px;color:#754631;font-size:.88rem}
+.acMonths{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin-top:8px}
+.acMonths>div{display:grid;grid-template-columns:repeat(12,1fr);gap:2px}
+.acMonths i{height:7px;border-radius:2px;background:#eadcc7}
+.acMonths .past{background:var(--acTeal)}.acMonths .now{background:#d85a25}
+.acLast{padding:10px 20px 16px;color:#60412d;font-size:.92rem;border-top:1px solid #eadcc7}
+.acLast p{margin:3px 0;font-size:.9rem;color:#60412d}
+.acLast small,.acEcho small{display:block;font-size:.82rem;margin-top:5px}
+.acPanel,.acJournal{padding:clamp(16px,2vw,28px);min-width:0}
+.acPanel p{font-size:1.04rem;color:#314c63}
+.acPanel h2{font-size:clamp(1.63rem,2.4vw,2.15rem);text-wrap:pretty}
+.acPanel h2:focus{outline:none}
+.acEcho{border-left:4px solid #df8234;color:#743e21;background:#fff3dd;border-radius:0 10px 10px 0;padding:10px 13px;font-size:.91rem;margin:10px 0}
+.acChoices{display:grid;gap:10px;margin-top:16px}
+.acOption{width:100%;text-align:left;background:#f6fafc;border:1px solid #ccdeea;border-radius:14px;padding:13px;gap:14px;line-height:1.35;min-height:77px}
+.acOption>span:first-child{border-radius:50%;min-width:35px;background:#d9efe9;color:#095d55;font:700 1.15rem/35px Georgia;text-align:center}
+.acOption:nth-child(2)>span:first-child{background:#e2ecfe;color:#224e84}
+.acOption:nth-child(3)>span:first-child{background:#ffead5;color:#863610}
+.acOption small{display:block;color:#465f74;font-size:.84rem;margin-top:5px}
+.acOption:enabled:is(:hover,:focus-visible){background:#e4f6ef;border-color:#228879}
+.acWrap button:disabled{opacity:.55;cursor:not-allowed}
+.acFooter,.acWrap .acFine{font-size:.86rem;color:#4b6176;margin:14px 3px}
+.acFooter small{font-size:.86rem}
+.acClear{text-decoration:underline;padding:6px}
+.acEntries{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:15px;margin-top:16px}
+.acEntries article{background:#fffaef;border:1px solid #efdabc;padding:12px 18px;border-radius:15px}
+.acEntries .acLast{padding:12px 0 0;margin-top:10px}
+#acCopy{width:100%}#acMsg{color:#075e52;font-weight:600;scroll-margin:150px}
+@media(max-width:1020px){.acStats{gap:12px}.acStat small{display:none}.acOption{padding:10px;gap:9px}.acPanel p{font-size:.95rem}}
+@media(max-width:820px){.acPlay{grid-template-columns:1fr}.acDesk{border-right:none}.acOffice{max-width:580px;margin:auto}.acWrap :is(.outline,.solid){font-size:.86rem;padding:8px 10px}.acBar{padding:10px 13px}.acBar select{flex-basis:100%}.acStats{padding:10px 13px 6px;grid-template-columns:repeat(6,1fr);gap:8px 16px}.acStat{grid-column:span 2;font-size:.84rem}.acStat:nth-child(-n+2){grid-column:span 3}.acStat>div:first-child{gap:3px}.acGoal{font-size:.78rem}.acCalendar{padding:10px 14px}.acLast{padding:10px 14px}.acOption small{font-size:.8rem}.acLine .vtRow{gap:6px}.acOffice span{font-size:.78rem;padding:6px 9px}}
+@media(max-width:460px){.acStats{gap:7px 10px}.acStat:nth-child(n+3)>div:first-child{display:grid;gap:0}.acPanel{padding:15px}.acOption{font-size:.94rem}.acCalendar{font-size:.79rem}.acHead{transition:none}}
+
+.acOption{justify-content:flex-start}.acLast{scroll-margin:120px}.acPanel .vtRow{margin-top:20px}.acWrap #acMsg:not(:empty){padding:12px 0}.acCalendar>div:first-child{line-height:1.28}

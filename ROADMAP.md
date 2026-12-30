@@ -1,6 +1,6 @@
 # Feuille de route de l’Atlas
 
-**30 décembre 2026 · référence alpha-0.25.0.0**. ATL-001 et ATL-002 sont réalisées. Les sept missions suivantes restent des propositions. Les scénarios futurs ne valent pas autorisation de mise en ligne.
+**30 décembre 2026 · référence alpha-0.25.0.1**. ATL-001, ATL-002 et [ATL-003](missions/ATL-003.md) sont réalisées. Les six missions suivantes restent des propositions. Chaque GO Atlas inclut désormais le déploiement après essais réussis selon [AGENTS.md](AGENTS.md).
 
 ## Les neuf missions
 
@@ -8,7 +8,7 @@
 |---|---|---|
 | **ATL-001 · Continuité** | Réunir le point de reprise, les consignes, les décisions, une carte du code, un relevé des fonctions, l’historique, cette feuille de route et des tests de départ. | Une copie propre permet de retrouver la version, de vérifier les accès et de rejouer un parcours sans l’ancienne conversation. |
 | **ATL-002 · Inventaire et catalogue central** | Relever toutes les fonctions, y compris les sous-écrans, réglages, raccourcis, exports et passerelles. Étendre ou remplacer `guideGroups` par un catalogue commun. | Chaque destination a un identifiant unique. Les 32 entrées et les outils hors menu ont un propriétaire. Les liens entrants et dépendances sont vérifiables. |
-| **ATL-003 · Organisation du code** | Séparer progressivement données, illustrations, styles, navigation, persistance et expériences. Documenter l’assemblage si nécessaire. | Démontrer sur un premier module la conservation du rendu, des adresses, de Retour et de l’usage local. Étendre par étapes réversibles. |
+| **ATL-003 · Organisation du code** | Séparer progressivement données, illustrations, styles, navigation, persistance et expériences. Documenter l’assemblage si nécessaire. | Démontrer sur un premier module la conservation du rendu, des adresses, de Retour et de l’usage local. Étendre par étapes réversibles. Voir [l’assemblage retenu](ARCHITECTURE.md#assemblage). |
 | **ATL-004 · Encyclopédie interactive** | Produire les fiches et les vues de consultation à partir du catalogue. | Retrouver un outil par mot, usage et profil, comprendre ses données et ouvrir une démonstration. |
 | **ATL-005 · Les Coulisses** | Construire le tableau de bord, les commandes par module et la vérification des accès indirects. | Un réglage modifie toutes les surfaces concernées. Le rétablissement du module retrouve les données locales. |
 | **ATL-006 · Profils et partage** | Créer, dupliquer, nommer, exporter et importer des profils. Définir les liens de présentation et la configuration par défaut. | Un même lien partagé donne le parcours attendu sur un navigateur vierge, sans transférer un seul choix personnel. |
@@ -79,4 +79,4 @@ Final facultatif, ouvrir la prévisualisation des Coulisses et passer à l’Atl
 
 - **Narration documentaire de Découverte** · Produire et contrôler une voix pour les 22 scènes, avec sous-titres ou texte accessible, synchronisation, pause et reprise. Retrouver le brief de production avant d’enregistrer. L’Atlas actuel utilise la voix locale disponible.
 - **Athéna, bibliothécaire intelligente** · Piste distincte autour de questions documentaires, de réponses vérifiables à la page et d’une évaluation sur 50 questions. Maintenir une séparation entre les ressources publiques et une bibliothèque locale personnelle. L’Encyclopédie explique les fonctionnalités. Athéna aiderait à explorer les documents.
-- **À arbitrer** · Emplacement et public des Coulisses, organisation des sources et du fichier autonome, visibilité initiale des futures fonctions, traitement des dépendances en mode présentation. Les exemples ci-dessus restent modifiables avant mise en œuvre.
+- **À arbitrer** · Emplacement et public des Coulisses, visibilité initiale des futures fonctions, traitement des dépendances en mode présentation. Les exemples ci-dessus restent modifiables avant mise en œuvre.

@@ -1,0 +1,35 @@
+const q=$('#q'),modal=$('#modal'),cards=$('#cards'),filters=['axis','country','uni'],label=['Tous les axes','Tous les pays','Universités'],key='phd.hodace.1';
+function read(key){try{return JSON.parse(localStorage.getItem(key))}catch{return null}}
+let fav=read(key)||[],compare=[],view=read(key+'view')==='list'?'list':'grid',mode='home',current=0,timer;
+function tell(t){clearTimeout(timer);$('.toast').textContent=t;timer=setTimeout(()=>$('.toast').textContent='',3000)}
+function persist(k,v){try{localStorage.setItem(k,JSON.stringify(v));if(JSON.stringify(read(k))!==JSON.stringify(v))throw Error()}catch{tell('Stockage indisponible. Choix conservé pour cette session seulement.')}}
+const norm=s=>s.toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/\p{M}/gu,'').replace(/[^a-z0-9]+/g,' ').trim();
+const terms=()=>[...new Set(norm(q.value).replace(/\bdc +0?(\d{1,2})\b/g,'dc$1').split(' ').filter(Boolean))];
+function matches(s,t){return t.length>3?s.includes(t):(' '+s+' ').includes(' '+t+' ')}
+function hits(d){let a=terms();if(!a.length)return '';let rows=a.map(t=>[t,d.keywords.flatMap((s,i)=>matches(s,t)?[i+1]:[])]).filter(r=>r[1].length);return rows.length?'<div class="hit">'+rows.map(([t,pp])=>'PDF · <b>'+t+'</b> '+pp.map(p=>pdf(d,p)).join(' ')).join('<br>')+'</div>':''}
+function bright(s){let ts=terms();return s.replace(/[\p{L}0-9]+/gu,w=>ts.some(t=>matches(norm(w),t))?'<mark>'+w+'</mark>':w)}
+function b(act,label,cls='',extra=''){return '<button data-act="'+act+'" class="'+cls+'" '+extra+'>'+label+'</button>'}
+function chosen(d,kind,full=false){let save=kind==='fav',active=(save?fav:compare).includes(d.id),t=save?(active?'Retirer des favoris':'Ajouter aux favoris'):(active?'Retirer du comparateur':'Comparer');return b(kind,icon(save?'save':active?'check':'compare')+(save?(full?(active?'Enregistré':'Favori'):''):(active?'Sélectionné':'Comparer')),(save?(active?'saved ':'')+(full?'outline':'save'):(active?'on ':'')+(full?'outline':'')),'data-id="'+d.id+'" aria-label="'+t+' · '+d.code+'" title="'+t+'" aria-pressed="'+active+'"')}
+function card(d){return '<article class="card" style="'+colors(d)+'"><div class="banner">'+d.art+'<span class="dc">'+d.code+'</span></div>'+chosen(d,'fav')+'<div class="body"><span class="topic">'+d.axis+'</span><h3><a href="#'+d.code+'">'+bright(d.title)+'</a></h3><div class="meta">'+icon('pin')+bright(d.city+' · '+d.country)+'</div><div class="tags">'+d.tags.split(',').map(s=>'<span>'+bright(s)+'</span>').join('')+'</div>'+hits(d)+'</div><div class="actions">'+chosen(d,'cmp')+pdf(d,1,icon('book')+(savedDocs.has(d.id)?'Lire EN / FR':'Texte intégral'))+'</div></article>'}
+filters.forEach((f,i)=>$('.seg').insertAdjacentHTML('beforebegin','<div class="select"><select id="'+f+'" aria-label="'+label[i]+'"><option value="">'+label[i]+'</option>'+[...new Set(docs.map(d=>d[f]))].sort().map(v=>'<option>'+v+'</option>').join('')+'</select>'+icon('down')+'</div>'));
+$('#apply').insertAdjacentHTML('afterbegin',icon('calendar'));$('#help').innerHTML=icon('help');$('.search').insertAdjacentHTML('afterbegin',icon('search'));$('.search button').innerHTML=icon('x');
+docs.forEach(d=>d.local=norm([d.code,d.english,'DC'+String(d.id).padStart(2,'0'),d.city,d.country,d.title,d.axis,d.profile,d.uni,d.method,d.result,d.team,d.tags,d.admission,d.question,d.lang,d.visit].join(' ')));
+function render(){
+refreshGuide();
+$('#heading').textContent=mode==='home'?'Explorer les doctorats':'Mes favoris';$('#subtitle').textContent=mode==='home'?'15 projets de recherche sur l’acquisition des langues à l’oral':'Ta sélection est enregistrée dans ce navigateur.';
+$('.search button').hidden=!q.value;$('.search kbd').hidden=!!q.value;
+$('.seg').innerHTML=['grid','list'].map((k,i)=>b(k,icon(k),view===k?'active':'','aria-pressed="'+(view===k)+'" aria-label="Vue '+(i?'liste':'grille')+'"')).join('');
+renderAtlas();let a=terms(),fs=filters.map(f=>$('#'+f).value);$('#reset').hidden=!q.value&&!fs.some(Boolean);
+const visible=docs.filter(d=>(mode==='home'||fav.includes(d.id))&&fs.every((v,i)=>!v||d[filters[i]]===v)&&a.every(t=>matches(d.local,t)||d.keywords.some(p=>matches(p,t))));
+$('#count').textContent=visible.length+(visible.length===1?' doctorat':' doctorats');cards.className='grid '+(view==='list'?'list':'');
+let empty=mode==='favs'&&!fav.length;
+cards.innerHTML=visible.map(card).join('')||'<section class="empty"><h3>'+(empty?'Aucun favori pour le moment':'Aucun doctorat trouvé')+'</h3><p>'+(empty?'Utilise le marque-page sur une fiche pour la retrouver ici.':'Essaie un autre mot ou élargis les filtres.')+'</p>'+b(empty?'home':'reset',empty?'Explorer les doctorats':'Réinitialiser la recherche','solid')+'</section>';
+let tray=$('.tray');tray.hidden=!compare.length;tray.innerHTML=compare.map(i=>b('cmp','DC'+i+icon('x'),'','data-id="'+i+'" aria-label="Retirer DC'+i+'"')).join('')+b('compare','Comparer ('+compare.length+'/3)','btn')}
+function reset(){q.value='';filters.forEach(f=>$('#'+f).value='');render()}
+q.oninput=()=>{render();rememberHere()};all('select').forEach(el=>el.onchange=render);
+function show(title,body,actions='',wide=false,keep=false){ilPause();if(film)filmLeave();endReading();reader=null;runId++;let pos=keep?modal.scrollTop:0;
+modal.className=wide?'wide':'';modal.innerHTML='<div class="bartop"><div class="walk" hidden role="navigation" aria-label="Historique de l’Atlas"></div><strong id="modalTitle">'+title+'</strong>'+actions+b('close',icon('x'),'round','aria-label="Fermer" autofocus')+'</div><div class="sheet">'+body+'</div>';
+if(!modal.open)modal.showModal();modal.scrollTop=pos;if(readyWalk)paintWalk()}
+function detail(id,keep=false){let d=docs[id-1];if(!d)return;current=id;
+let section=(k,t,v)=>'<h3>'+t+' '+pdf(d,d.sects[k]||1)+'</h3><p>'+bright(v)+'</p>';
+show(d.code,'<div style="'+colors(d)+'"><span class="topic">'+d.axis+'</span><h2>'+bright(d.title)+'</h2><p lang="en" style="font-style:italic;font-size:.96rem;margin:-4px 0 15px">'+bright(d.english)+'</p><p>'+icon('univ')+' '+bright(d.uni)+' · '+bright(d.city+', '+d.country)+'</p>'+sectionButtons(d)+bridges(d)+hits(d)+'<p class="lead">'+bright(d.question)+'</p>'+section('met','Méthode',d.method)+section('res','Résultats visés',d.result)+section('team','Direction et codirection',d.team)+section('team','Séjours de recherche',d.visit)+'<small>M indique le mois à partir du début de la thèse.</small>'+section('pro','Profil recherché',d.profile)+section('pro','Langues',d.lang)+section('eli','Admission locale',d.admission)+'<h3>Mobilité MSCA</h3><p>Pays de recrutement · <b>'+d.country+'</b>. Au plus 12 mois de résidence ou d’activité principale dans ce pays au cours des 36 mois précédant le recrutement, sous réserve des exceptions prévues par l’appel.</p><div class="row">'+pdf(d,1,icon('pdf')+' Lecture locale ('+d.keywords.length+' pages)')+b('apply','Candidater','outline')+'</div><h3>Pages du PDF</h3><div class="row">'+d.keywords.map((_,i)=>pdf(d,i+1)).join('')+'</div></div>',chosen(d,'fav',true)+chosen(d,'cmp',true),false,keep)}

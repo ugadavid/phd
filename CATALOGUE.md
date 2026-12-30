@@ -1,4 +1,4 @@
-# Catalogue de l’Atlas · alpha-0.25.0.0
+# Catalogue de l’Atlas · alpha-0.25.0.1
 
 **239 usages** dans 37 destinations, dont **14 [interventions du Pr. Miaou](#miaou)** dans 13 destinations.
 
@@ -81,7 +81,7 @@ Depuis les [fiches](#fiche), dans l’ordre des boutons.
 
 ## Mode de lecture
 
-Chaque fiche indique le responsable dans [index.html](index.html), les principaux chemins directs, les dépendances et un essai à faire. Les entrées inversent les liens déclarés et incluent le menu. Les commandes communes restent accessibles selon l’écran. Un lien peut dépendre de l’étape atteinte. Un prérequis concerne les ressources de la fonction, une option peut enrichir son résultat.
+Chaque fiche indique le pilote avec un lien vers sa source, les principaux chemins directs, les dépendances et un essai à faire. Les entrées inversent les liens déclarés et incluent le menu. Les commandes communes restent accessibles selon l’écran. Un lien peut dépendre de l’étape atteinte. Un prérequis concerne les ressources de la fonction, une option peut enrichir son résultat.
 
 La version situe l’outil dans l’histoire du site. Les repères du code aident à retrouver le traitement ou le contrôle concerné. Le test de leur présence ne valide pas à lui seul le comportement. Voir la [recette](TESTS.md).
 
@@ -97,7 +97,7 @@ Chercher et filtrer les fiches.
 - **Prérequis** · — · **Facultatifs** · [Mes favoris](#favoris) · [Comparer](#comparaison)
 - **Données** · Préférence grille ou liste locale, recherche et filtres de la vue
 - **Clavier** · Ctrl ou ⌘ + K, Échap · Aide F1 et guide du dépôt
-- **Pilote** · `render` · **Action** · `home` · **Icône** · `grid`
+- **Pilote** · [`render`](_src/commun/accueil.js) · **Action** · `home` · **Icône** · `grid`
 - **Essai** · Chercher DC9, passer en liste et réinitialiser
 
 | Identifiant | Usage | Repères du code |
@@ -120,7 +120,7 @@ Suivre la visite guidée en 22 scènes.
 - **Prérequis** · — · **Facultatifs** · [Carte européenne](#carte) · [Galaxie scientifique](#galaxie)
 - **Données** · Ambiance mémorisée localement, scène dans le parcours
 - **Clavier** · Espace, ← →, T, S, F, M · Repères fonctionnels du dépôt
-- **Pilote** · `filmOpen` · **Action** · `film` · **Icône** · `balloon`
+- **Pilote** · [`filmOpen`](_src/modules/decouverte/atelier.js) · **Action** · `film` · **Icône** · `balloon`
 - **Essai** · Changer de décor sans redémarrer la scène
 
 | Identifiant | Usage | Repères du code |
@@ -147,7 +147,7 @@ Suivre une phrase de l’écoute à la réponse.
 - **Prérequis** · — · **Facultatifs** · [Laboratoire virtuel](#labo)
 - **Données** · Scène dans le parcours, essai en mémoire
 - **Clavier** · Flèches sur les curseurs · Aide F1 et guide du dépôt
-- **Pilote** · `cxRender` · **Action** · `cxHome` · **Icône** · `cxIcon`
+- **Pilote** · [`cxRender`](_src/modules/apprenant/atelier.js) · **Action** · `cxHome` · **Icône** · `cxIcon`
 - **Essai** · Figer A puis changer le bruit et restaurer A
 
 | Identifiant | Usage | Repères du code |
@@ -174,7 +174,7 @@ Passer six épreuves et examiner ses résultats.
 - **Prérequis** · — · **Facultatifs** · [Laboratoire virtuel](#labo)
 - **Données** · Essai actif en mémoire et derniers bilans locaux par épreuve
 - **Clavier** · F et J si indiqués, Échap, pause à la perte de focus · Aide F1 et guide du dépôt
-- **Pilote** · `ilRender` · **Action** · `ilHome` · **Icône** · `ilEye`
+- **Pilote** · [`ilRender`](_src/modules/illusions/atelier.js) · **Action** · `ilHome` · **Icône** · `ilEye`
 - **Essai** · Changer les voisins du signe central et vérifier que le tracé reste fixe
 
 | Identifiant | Usage | Repères du code |
@@ -206,7 +206,7 @@ Traverser quinze siècles dans la vallée de Néri.
 - **Prérequis** · — · **Facultatifs** · [Fiche d’un doctorat](#fiche)
 - **Données** · Partie locale, décisions, vols et réponses
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `nrRender` · **Action** · `nrHome` · **Icône** · `nrIcon`
+- **Pilote** · [`nrRender`](_src/modules/neri/atelier.js) · **Action** · `nrHome` · **Icône** · `nrIcon`
 - **Essai** · Prendre une décision puis comparer les deux histoires de la vallée
 
 | Identifiant | Usage | Repères du code |
@@ -234,7 +234,7 @@ Explorer 105 duos de doctorats.
 - **Prérequis** · — · **Facultatifs** · [Fiche d’un doctorat](#fiche)
 - **Données** · Favoris locaux distincts des doctorats, duos vus en mémoire
 - **Clavier** · Flèches dans la matrice · Aide F1 et guide du dépôt
-- **Pilote** · `pnRender` · **Action** · `pnHome` · **Icône** · `pnIcon`
+- **Pilote** · [`pnRender`](_src/modules/ponts/atelier.js) · **Action** · `pnHome` · **Icône** · `pnIcon`
 - **Essai** · Comparer 225, 210 et 105 puis ouvrir une case
 
 | Identifiant | Usage | Repères du code |
@@ -260,7 +260,7 @@ Voir les villes et les séjours.
 - **Prérequis** · — · **Facultatifs** · [Mes favoris](#favoris)
 - **Données** · Filtres et point de vue du parcours
 - **Clavier** · Entrée ou Espace sur les points · Repères fonctionnels du dépôt
-- **Pilote** · `atlasActions` · **Action** · `map` · **Icône** · `map`
+- **Pilote** · [`atlasActions`](_src/modules/carte-galaxie/atlas.js) · **Action** · `map` · **Icône** · `map`
 - **Essai** · Choisir une ville et examiner un doctorat
 
 | Identifiant | Usage | Repères du code |
@@ -282,7 +282,7 @@ Vivre les 36 mois d’un doctorat.
 - **Prérequis** · [Carte européenne](#carte) · **Facultatifs** · [Constellation humaine](#equipes)
 - **Données** · Mois et hypothèse de départ dans le lien
 - **Clavier** · Flèches sur la frise · Aide F1 et guide du dépôt
-- **Pilote** · `vtRender` · **Action** · `vtHome` · **Icône** · `vtClock`
+- **Pilote** · [`vtRender`](_src/modules/temps/atelier.js) · **Action** · `vtHome` · **Icône** · `vtClock`
 - **Essai** · Changer le départ puis rejoindre un prochain séjour
 
 | Identifiant | Usage | Repères du code |
@@ -309,7 +309,7 @@ Feuilleter les 15 journaux fictifs de 2035.
 - **Prérequis** · — · **Facultatifs** · [Machine à voyager dans le temps](#temps) · [Bibliographie](#biblio)
 - **Données** · Numéro et vue dans le parcours
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `uneRender` · **Action** · `uneHome` · **Icône** · `unePress`
+- **Pilote** · [`uneRender`](_src/modules/gazette/atelier.js) · **Action** · `uneHome` · **Icône** · `unePress`
 - **Essai** · Ouvrir une édition puis revenir à ses sources de 2027
 
 | Identifiant | Usage | Repères du code |
@@ -335,7 +335,7 @@ Explorer sept villes et comparer les budgets.
 - **Prérequis** · — · **Facultatifs** · [Fiche d’un doctorat](#fiche)
 - **Données** · Un budget par ville dans la session de l’onglet
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `mvRender` · **Action** · `mvHome` · **Icône** · `mvHouse`
+- **Pilote** · [`mvRender`](_src/modules/vie/atelier.js) · **Action** · `mvHome` · **Icône** · `mvHouse`
 - **Essai** · Saisir une dépense et vérifier qu’elle ne figure pas dans le lien
 
 | Identifiant | Usage | Repères du code |
@@ -362,7 +362,7 @@ Relier les thèmes et les méthodes.
 - **Prérequis** · — · **Facultatifs** · [Mes favoris](#favoris) · [Lecteur augmenté](#lecteur)
 - **Données** · Notion et croisement dans le parcours
 - **Clavier** · Entrée ou Espace sur les astres · Repères fonctionnels du dépôt
-- **Pilote** · `renderAtlas` · **Action** · `sky` · **Icône** · `sky`
+- **Pilote** · [`renderAtlas`](_src/commun/rendu.js) · **Action** · `sky` · **Icône** · `sky`
 - **Essai** · Choisir une notion et la croiser avec une seconde
 
 | Identifiant | Usage | Repères du code |
@@ -385,7 +385,7 @@ Explorer 15 débats et 30 publications.
 - **Prérequis** · — · **Facultatifs** · [Fiche d’un doctorat](#fiche)
 - **Données** · Intuitions et avis après lecture en local
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `frRender` · **Action** · `frHome` · **Icône** · `frPeak`
+- **Pilote** · [`frRender`](_src/modules/frontieres/atelier.js) · **Action** · `frHome` · **Icône** · `frPeak`
 - **Essai** · Enregistrer deux avis puis comparer dans le carnet
 
 | Identifiant | Usage | Repères du code |
@@ -412,7 +412,7 @@ Rencontrer les équipes de recherche.
 - **Prérequis** · — · **Facultatifs** · [Galaxie scientifique](#galaxie) · [Bibliographie](#biblio)
 - **Données** · Équipe et personne dans le parcours
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `hcRender` · **Action** · `hcHome` · **Icône** · `human`
+- **Pilote** · [`hcRender`](_src/modules/equipes/atelier.js) · **Action** · `hcHome` · **Icône** · `human`
 - **Essai** · Suivre une personne de DC7 à DC11
 
 | Identifiant | Usage | Repères du code |
@@ -438,7 +438,7 @@ Voyager entre deux notions.
 - **Prérequis** · [Galaxie scientifique](#galaxie) · **Facultatifs** · [Bibliographie](#biblio) · [Réseau de citations](#citations) · [Lecteur augmenté](#lecteur)
 - **Données** · Étape dans le parcours, questions vues en mémoire
 - **Clavier** · Tab et Entrée sur les étapes · Aide F1 et guide du dépôt
-- **Pilote** · `trailRender` · **Action** · `trEnter` · **Icône** · `paths`
+- **Pilote** · [`trailRender`](_src/modules/chemins/atelier.js) · **Action** · `trEnter` · **Icône** · `paths`
 - **Essai** · Inverser le chemin puis ouvrir une étape
 
 | Identifiant | Usage | Repères du code |
@@ -464,7 +464,7 @@ Classer les projets selon tes affinités.
 - **Prérequis** · — · **Facultatifs** · [Comparer](#comparaison) · [Mon ADN scientifique](#adn)
 - **Données** · Profil en mémoire ou sauvegarde locale sur demande
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `quiz` · **Action** · `orientation` · **Icône** · `needle`
+- **Pilote** · [`quiz`](_src/modules/orientation/questionnaire.js) · **Action** · `orientation` · **Icône** · `needle`
 - **Essai** · Modifier un poids et contrôler le détail du classement
 
 | Identifiant | Usage | Repères du code |
@@ -495,7 +495,7 @@ Choisir dans 20 situations de recherche.
 - **Prérequis** · — · **Facultatifs** · [Questionnaire d’orientation](#orientation) · [Mon ADN scientifique](#adn)
 - **Données** · Votes de la session de l’onglet
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `blind` · **Action** · `blind` · **Icône** · `moon`
+- **Pilote** · [`blind`](_src/modules/aveugle/atelier.js) · **Action** · `blind` · **Icône** · `moon`
 - **Essai** · Revenir sur une réponse avant la révélation
 
 | Identifiant | Usage | Repères du code |
@@ -523,7 +523,7 @@ Essayer les 15 manips.
 - **Prérequis** · — · **Facultatifs** · [Lecteur augmenté](#lecteur) · [Bibliographie](#biblio) · [Le détective scientifique](#enquetes)
 - **Données** · Essais, étapes et avis locaux par projet
 - **Clavier** · Flèches sur les curseurs · Aide F1 et guide du dépôt
-- **Pilote** · `labRender` · **Action** · `labHome` · **Icône** · `lab`
+- **Pilote** · [`labRender`](_src/modules/labo/atelier.js) · **Action** · `labHome` · **Icône** · `lab`
 - **Essai** · Essayer DC5 puis comparer les seuils de pause
 
 | Identifiant | Usage | Repères du code |
@@ -563,7 +563,7 @@ Concevoir, simuler et interpréter un protocole.
 - **Prérequis** · — · **Facultatifs** · [L’arbre des connaissances](#arbre) · [Le détective scientifique](#enquetes)
 - **Données** · Protocoles et vingt derniers tirages simulés en local
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `fxRender` · **Action** · `fxHome` · **Icône** · `fxIcon`
+- **Pilote** · [`fxRender`](_src/modules/fabrique/atelier.js) · **Action** · `fxHome` · **Icône** · `fxIcon`
 - **Essai** · Comparer la vue complète et la vue biaisée
 
 | Identifiant | Usage | Repères du code |
@@ -595,7 +595,7 @@ Enquêter sur 15 études fictives avec le chat.
 - **Prérequis** · — · **Facultatifs** · [Laboratoire virtuel](#labo)
 - **Données** · Pièces lues, indices, décisions et scores locaux
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `iqRender` · **Action** · `iqHome` · **Icône** · `iqGlass`
+- **Pilote** · [`iqRender`](_src/modules/enquetes/atelier.js) · **Action** · `iqHome` · **Icône** · `iqGlass`
 - **Essai** · Demander un indice, ouvrir les trois pièces puis retenir une preuve
 
 | Identifiant | Usage | Repères du code |
@@ -623,7 +623,7 @@ Interroger les témoins et rendre 15 verdicts.
 - **Prérequis** · [Les frontières de la connaissance](#frontieres) · **Facultatifs** · —
 - **Données** · Brouillons, notes et verdicts locaux par affaire
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `jtRender` · **Action** · `jtHome` · **Icône** · `jtScale`
+- **Pilote** · [`jtRender`](_src/modules/tribunal/atelier.js) · **Action** · `jtHome` · **Icône** · `jtScale`
 - **Essai** · Interroger un témoin et épingler une pièce
 
 | Identifiant | Usage | Repères du code |
@@ -651,7 +651,7 @@ Défendre un manuscrit face à trois rapports.
 - **Prérequis** · — · **Facultatifs** · [Fiche d’un doctorat](#fiche)
 - **Données** · Brouillons, réponses et lettres locales par article
 - **Clavier** · Tab, Entrée ou Espace · Aide F1 et guide du dépôt
-- **Pilote** · `rvRender` · **Action** · `rvHome` · **Icône** · `rvIcon`
+- **Pilote** · [`rvRender`](_src/modules/reviewer/vues.js) · **Action** · `rvHome` · **Icône** · `rvIcon`
 - **Essai** · Essayer COUNT(p.id) puis soumettre le manuscrit fictif
 
 | Identifiant | Usage | Repères du code |
@@ -680,7 +680,7 @@ Piloter ta thèse en 36 décisions avec le chat.
 - **Prérequis** · — · **Facultatifs** · [Machine à voyager dans le temps](#temps)
 - **Données** · Historique local distinct par doctorat
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `acRender` · **Action** · `acHome` · **Icône** · `acCase`
+- **Pilote** · [`acRender`](_src/modules/accidents/atelier.js) · **Action** · `acHome` · **Icône** · `acCase`
 - **Essai** · Prendre une décision puis annuler le dernier mois
 
 | Identifiant | Usage | Repères du code |
@@ -706,7 +706,7 @@ Faire pousser ses acquis et préparer sa formation.
 - **Prérequis** · — · **Facultatifs** · [Questionnaire d’orientation](#orientation) · [Mon ADN scientifique](#adn) · [Laboratoire virtuel](#labo) · [Le détective scientifique](#enquetes) · [Bibliographie](#biblio)
 - **Données** · Niveaux locaux partagés par les parcours, profil facultatif
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `kgRender` · **Action** · `kgHome` · **Icône** · `kgTree`
+- **Pilote** · [`kgRender`](_src/modules/arbre/atelier.js) · **Action** · `kgHome` · **Icône** · `kgTree`
 - **Essai** · Marquer un geste en cours et retrouver le parcours
 
 | Identifiant | Usage | Repères du code |
@@ -733,7 +733,7 @@ Croiser mes envies et mes expériences.
 - **Prérequis** · — · **Facultatifs** · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [Mon carnet du labo](#carnet) · [Mes lectures](#lectures)
 - **Données** · Portrait calculé en mémoire, lectures et réponses si disponibles
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `dnaRender` · **Action** · `dnaHome` · **Icône** · `dna`
+- **Pilote** · [`dnaRender`](_src/modules/adn/atelier.js) · **Action** · `dnaHome` · **Icône** · `dna`
 - **Essai** · Ouvrir l’exemple puis sélectionner un segment de l’hélice
 
 | Identifiant | Usage | Repères du code |
@@ -760,7 +760,7 @@ Composer mon propre sujet de recherche.
 - **Prérequis** · — · **Facultatifs** · [Mon ADN scientifique](#adn) · [Questionnaire d’orientation](#orientation) · [Bibliographie](#biblio)
 - **Données** · Trois brouillons locaux avec textes personnels
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `sxRender` · **Action** · `sxHome` · **Icône** · `sxPen`
+- **Pilote** · [`sxRender`](_src/modules/seizieme/atelier.js) · **Action** · `sxHome` · **Icône** · `sxPen`
 - **Essai** · Changer de brouillon et vérifier les références proposées
 
 | Identifiant | Usage | Repères du code |
@@ -787,7 +787,7 @@ Parcourir les références et les auteurs.
 - **Prérequis** · — · **Facultatifs** · [Lecteur augmenté](#lecteur) · [Mes lectures](#lectures)
 - **Données** · Requête, notice et tri dans le parcours
 - **Clavier** · Ctrl ou ⌘ + K · Aide F1 et guide du dépôt
-- **Pilote** · `bAction` · **Action** · `openB` · **Icône** · `book`
+- **Pilote** · [`bAction`](_src/modules/biblio/bibliographie.js) · **Action** · `openB` · **Icône** · `book`
 - **Essai** · Ouvrir une notice et retrouver son auteur
 
 | Identifiant | Usage | Repères du code |
@@ -817,7 +817,7 @@ Explorer les liens entre publications.
 - **Prérequis** · [Bibliographie](#biblio) · **Facultatifs** · —
 - **Données** · Centre du graphe dans le parcours
 - **Clavier** · Commandes communes · Repères fonctionnels du dépôt
-- **Pilote** · `bGraph` · **Action** · `bxTab:2` · **Icône** · `popGraph`
+- **Pilote** · [`bGraph`](_src/modules/biblio/bibliographie.js) · **Action** · `bxTab:2` · **Icône** · `popGraph`
 - **Essai** · Changer de nœud et ouvrir la notice centrale
 
 | Identifiant | Usage | Repères du code |
@@ -838,7 +838,7 @@ Importer ou lire tes fiches locales.
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Fichiers en mémoire ou IndexedDB sur demande
 - **Clavier** · Commandes communes · Repères fonctionnels du dépôt
-- **Pilote** · `manage` · **Action** · `manage` · **Icône** · `pdf`
+- **Pilote** · [`manage`](_src/modules/lecteur/bibliotheque.js) · **Action** · `manage` · **Icône** · `pdf`
 - **Essai** · Vérifier le panneau sur une bibliothèque vide
 
 | Identifiant | Usage | Repères du code |
@@ -862,7 +862,7 @@ Retrouver tes doctorats préférés.
 - **Prérequis** · — · **Facultatifs** · [Les 15 doctorats](#accueil)
 - **Données** · Identifiants des projets en local
 - **Clavier** · Commandes communes · Repères fonctionnels du dépôt
-- **Pilote** · `render` · **Action** · `favs` · **Icône** · `save`
+- **Pilote** · [`render`](_src/commun/accueil.js) · **Action** · `favs` · **Icône** · `save`
 - **Essai** · Ajouter puis retirer un favori depuis la fiche
 
 | Identifiant | Usage | Repères du code |
@@ -883,7 +883,7 @@ Confronter jusqu’à trois doctorats.
 - **Prérequis** · — · **Facultatifs** · [Questionnaire d’orientation](#orientation)
 - **Données** · Sélection courante de trois projets maximum
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `compareView` · **Action** · `compare` · **Icône** · `compare`
+- **Pilote** · [`compareView`](_src/modules/orientation/comparateur.js) · **Action** · `compare` · **Icône** · `compare`
 - **Essai** · Isoler une courbe et afficher les seules différences
 
 | Identifiant | Usage | Repères du code |
@@ -909,7 +909,7 @@ Retrouver et exporter tes références.
 - **Prérequis** · [Bibliographie](#biblio) · **Facultatifs** · —
 - **Données** · Sélection locale de notices
 - **Clavier** · Commandes communes · Repères fonctionnels du dépôt
-- **Pilote** · `bResults` · **Action** · `bxTab:3` · **Icône** · `book`
+- **Pilote** · [`bResults`](_src/modules/biblio/bibliographie.js) · **Action** · `bxTab:3` · **Icône** · `book`
 - **Essai** · Enregistrer puis retirer une notice
 
 | Identifiant | Usage | Repères du code |
@@ -930,7 +930,7 @@ Revoir tes essais et copier ton bilan.
 - **Prérequis** · [Laboratoire virtuel](#labo) · **Facultatifs** · [Mon ADN scientifique](#adn)
 - **Données** · Avis et essais lus dans le carnet local
 - **Clavier** · Commandes communes · Repères fonctionnels du dépôt
-- **Pilote** · `labBookPage` · **Action** · `labBook` · **Icône** · `note`
+- **Pilote** · [`labBookPage`](_src/modules/labo/atelier.js) · **Action** · `labBook` · **Icône** · `note`
 - **Essai** · Revoir un essai terminé et son avis
 
 | Identifiant | Usage | Repères du code |
@@ -952,7 +952,7 @@ Consulter la synthèse depuis les cartes, les modules et les liens DC.
 - **Prérequis** · — · **Facultatifs** · [Lecteur augmenté](#lecteur) · [Mes favoris](#favoris) · [Comparer](#comparaison)
 - **Données** · Projet courant et position dans le parcours
 - **Clavier** · Commandes communes · Repères fonctionnels du dépôt
-- **Pilote** · `detail` · **Action** · `detail` · **Icône** · `book`
+- **Pilote** · [`detail`](_src/commun/accueil.js) · **Action** · `detail` · **Icône** · `book`
 - **Essai** · Ouvrir DC9 et vérifier les rubriques et passerelles
 
 | Identifiant | Usage | Repères du code |
@@ -975,7 +975,7 @@ Ouvrir une page d’une fiche locale.
 - **Prérequis** · [Mes PDF](#pdf) · **Facultatifs** · [Galaxie scientifique](#galaxie)
 - **Données** · Texte et carnet en mémoire, persistance avec le document dans IndexedDB si choisie
 - **Clavier** · Commandes communes · Aide F1 et guide du dépôt
-- **Pilote** · `openReader` · **Action** · `read` · **Icône** · `pdf`
+- **Pilote** · [`openReader`](_src/modules/lecteur/lecture.js) · **Action** · `read` · **Icône** · `pdf`
 - **Essai** · Sans copie locale, ouvrir un renvoi paginé et vérifier la demande d’import
 
 | Identifiant | Usage | Repères du code |
@@ -1007,7 +1007,7 @@ Bandeau, parcours et commandes partagées.
 - **Prérequis** · — · **Facultatifs** · [Carte européenne](#carte) · [Galaxie scientifique](#galaxie)
 - **Données** · Parcours de l’onglet et position de lecture
 - **Clavier** · Tab, Entrée, flèches, Début, Fin et Échap · Repères fonctionnels du dépôt
-- **Pilote** · `browseClick` · **Action** · — · **Icône** · `map`
+- **Pilote** · [`browseClick`](_src/commun/historique.js) · **Action** · — · **Icône** · `map`
 - **Essai** · Utiliser Retour après deux changements de vue
 
 | Identifiant | Usage | Repères du code |
@@ -1033,7 +1033,7 @@ Consulter le guide intégré.
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Aucune saisie nécessaire
 - **Clavier** · F1 hors fenêtre modale · Repères fonctionnels du dépôt
-- **Pilote** · `help` · **Action** · `help` · **Icône** · `help`
+- **Pilote** · [`help`](_src/commun/aide.js) · **Action** · `help` · **Icône** · `help`
 - **Essai** · Appuyer sur F1 puis retrouver le catalogue dans Outils
 
 | Identifiant | Usage | Repères du code |
@@ -1054,7 +1054,7 @@ Préparer un dossier et retrouver les liens officiels.
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Aucun dossier transmis par l’Atlas
 - **Clavier** · Commandes communes · Repères fonctionnels du dépôt
-- **Pilote** · `apply` · **Action** · `apply` · **Icône** · `calendar`
+- **Pilote** · [`apply`](_src/commun/aide.js) · **Action** · `apply` · **Icône** · `calendar`
 - **Essai** · Vérifier la liste de pièces sans envoyer de dossier
 
 | Identifiant | Usage | Repères du code |

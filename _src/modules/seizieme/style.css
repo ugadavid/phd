@@ -1,0 +1,85 @@
+/* Le seizième doctorat */
+.sxWrap{width:min(1210px,93%);margin:23px auto 42px;color:#143654;--edge:#d3e2ed;--dim:#465f74;overflow-wrap:anywhere}
+.sxWrap :is(h1,h2){font:400 2rem/1.12 Georgia,serif;letter-spacing:-.03em;color:#112f50;margin:8px 0}
+.sxWrap h1{font-size:clamp(2.1rem,4vw,3.35rem)}
+.sxWrap h1:focus{outline:none}
+.sxWrap h2{font-size:1.75rem}
+.sxWrap p,.sxPick>div{color:var(--dim);line-height:1.55;font-size:.95rem}
+.sxHero,.sxEdit,#sxSheet,.sxProof,#sxExtra,#sxConfirm{background:white;border:1px solid var(--edge);border-radius:20px;box-shadow:0 3px 8px #183e5e04;min-width:0}
+.sxHero{position:relative;display:grid;grid-template-columns:52% 48%;overflow:hidden;background:linear-gradient(110deg,#f1f8fe,#e0f0fb 63%,#d1e6f4)}
+.sxIntro{z-index:1;align-self:center;padding:clamp(22px,2.4vw,34px) 0 clamp(22px,2.4vw,34px) clamp(22px,3vw,40px)}
+.sxIntro p{max-width:48ch;font-size:1.04rem}
+.sxView{position:relative;align-self:stretch}
+.sxHills{position:absolute;height:87%;width:135%;right:0;bottom:0;mask-image:linear-gradient(90deg,transparent 1%,black 39%),linear-gradient(0deg,black 70%,transparent);mask-composite:intersect}
+.sxScene{position:absolute;width:100%;height:100%;inset:0;display:block}
+.sxCargo{animation:sxDrift 11s ease-in-out infinite alternate}
+@keyframes sxDrift{from{transform:translate(-5px,19px) rotate(-2deg)}to{transform:translate(59px,-5px) rotate(3deg)}}
+.sxStill .sxCargo{animation-play-state:paused}
+.sxPause{position:absolute;right:13px;top:13px;width:33px;min-height:33px;border-radius:50%;color:#184663;background:#ffffffb8}
+@media(prefers-reduced-motion:reduce){.sxPause{display:none}.sxCargo{animation:none}}
+.sxRow,.sxTools,.sxTabs,.sxNote,.sxCheck{display:flex;align-items:center;gap:9px;flex-wrap:wrap}
+.sxWrap .sxRow{margin-top:17px}
+.sxWrap :is(.outline,.solid){padding:9px 14px;min-height:42px}
+.sxWrap .outline{border-color:#bdd6e6;color:#195482}
+.sxWrap .solid{background:#076960}
+.sxWrap .solid:hover{background:#004e48}
+.sxTools,.sxNote{justify-content:space-between}
+.sxTools{margin:18px 0 7px;scroll-margin-top:12px}
+.sxTools .sxRow{margin:0;gap:6px;max-width:100%}
+.sxRow label{font-size:.87rem;font-weight:600;display:flex;gap:8px;align-items:center;min-width:0;flex:1}
+.sxReset{width:36px;border:1px solid var(--edge);color:#864227}
+.sxTabs{background:#e5edf5;padding:4px;gap:3px;border-radius:13px}
+.sxTabs button{color:#335875;padding:0 17px}
+.sxTabs button[aria-pressed=true]{color:white;background:#164e78;box-shadow:0 2px 6px #10375c19}
+.sxNote{margin:0 0 12px;color:#3b5f70;font-size:.81rem}
+#sxWarn{color:#904326}
+.sxWrap :is(select,textarea){font:inherit;font-weight:400;border:1px solid #b2ccde;color:#143654;background:white;border-radius:10px;padding:10px;max-width:100%;min-width:0}
+.sxWrap select{height:42px;text-overflow:ellipsis}
+#sxChoice{width:260px;padding:6px 9px}
+.sxGrid{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);gap:20px;align-items:start}
+.sxEdit,#sxExtra,.sxProof,#sxConfirm{padding:clamp(18px,2vw,27px)}
+.sxEdit h2,#sxExtra h2,.sxProof h2{margin-top:0}
+.sxPick{background:var(--pale);padding:15px 17px;border-radius:14px;margin-top:16px}
+.sxPick0{--ink:#155992;--pale:#ecf5fc}
+.sxPick1{--ink:#03685f;--pale:#eaf7f4}
+.sxPick2{--ink:#904520;--pale:#fff2e5}
+.sxPick span{font-weight:650;font-size:.95rem;color:var(--ink);display:flex;gap:8px;align-items:center}
+.sxPick b{font-size:.75rem;color:white;background:var(--ink);padding:4px 7px;border-radius:8px}
+.sxPick select{width:100%;font-size:.94rem;font-weight:600;margin:10px 0 8px}
+.sxPick>div{font-size:.88rem;color:#354f64}
+#sxSheet{position:relative;padding:clamp(20px,3vw,42px);background:radial-gradient(ellipse at 92% 0%,#fbefd755,transparent 35%),#fffefa;border-color:#e3ddcf;border-radius:5px 20px 20px 5px;box-shadow:inset 6px 0 #f6ecd9,0 3px 0 #fff,0 4px 0 #e3ddcf}
+.sxStamp{display:flex;align-items:center;gap:15px;color:#94512e;font-size:.71rem;font-weight:700;letter-spacing:.15em}
+.sxStamp:after{content:"";height:1px;background:#dbcdb5;flex:1}
+.sxStamp strong{font:400 1.15rem Georgia,serif;letter-spacing:.03em;order:1}
+#sxSheet h2{font-size:clamp(1.7rem,2.65vw,2.4rem);text-wrap:balance;margin:15px 0 9px}
+.sxSub{font-size:.97rem;color:#01635a;font-weight:600}
+#sxSheet .sxQ{font:italic 1.28rem/1.45 Georgia,serif;color:#193e60;border-left:3px solid #de815a;margin:22px 0;padding-left:17px}
+.sxSection{margin-top:20px}
+.sxSection h3{font-size:1.02rem;margin-bottom:4px}
+.sxSection p,#sxSheet .sxQ{white-space:pre-line}
+.sxBook{border-top:1px solid #e8dfd1;display:flex;align-items:start;gap:11px;margin-top:10px;padding-top:10px;font-size:.87rem;color:#435769}
+.sxWrap input[type=checkbox]{width:19px;height:19px;flex:none;margin:3px 0;accent-color:#03685f}
+.sxBook button,.sxSource{justify-content:start;padding:2px 0;min-height:26px;color:#155485;text-align:left}
+.sxSource{min-height:35px;display:inline-flex;margin-right:15px}
+.sxSource span{color:#05635e;font-size:.77rem}
+.sxWrap .sxSmall{font-size:.82rem;margin-top:15px}
+.sxWrap textarea{resize:vertical;width:100%;margin-top:7px;display:block;line-height:1.48}
+.sxField,.sxWrap summary,.sxCheck{font-size:.94rem;font-weight:600;color:#1b537f;margin-top:17px}
+.sxField{display:block}
+.sxWrap summary{cursor:pointer}
+.sxCustom{padding:0 15px 15px;background:#edf5fc;border-radius:12px;margin:17px 0;display:flow-root}
+#sxExtra{margin-top:14px}
+#sxExtra p{max-width:90ch;margin:9px 0}
+#sxConfirm{margin-bottom:14px;background:#fff2e5}
+#sxMessage{color:#006056;margin:12px 0}
+.sxProof textarea{background:#fffcf6;line-height:1.6}
+@media(min-width:1150px){.sxScene{height:100%;width:100%;object-fit:contain}}
+@media(max-width:950px){.sxHero{grid-template-columns:56% 44%}.sxIntro{padding:22px 0 22px 22px}.sxScene{top:auto;height:auto}.sxWrap :is(.outline,.solid){padding:8px 10px;font-size:.84rem}.sxGrid{gap:12px}.sxTabs button{padding-inline:10px}.sxPick{padding:12px}.sxPick select{font-size:.87rem}}
+@media(max-width:760px){.sxGrid,.sxHero{grid-template-columns:1fr}.sxIntro{padding:20px 20px 0}.sxView{height:clamp(154px,43vw,233px)}.sxScene{height:100%}.sxHills{width:100%;mask-image:linear-gradient(0deg,black 65%,transparent)}.sxWrap{margin-top:14px}.sxIntro p{font-size:.94rem}.sxTabs{width:100%;flex-wrap:nowrap}.sxTabs button{flex:1;font-size:.79rem;padding:4px;min-height:43px}.sxIntro .trKicker{font-size:.64rem;letter-spacing:.07em;padding-right:25px}.sxTools .sxRow{width:100%}#sxChoice{width:100%}.sxWrap h1{font-size:clamp(1.75rem,7.8vw,2.5rem)}.sxPause{right:7px;top:7px}.sxWrap .sxRow{gap:6px}.sxWrap :is(.outline,.solid){font-size:.8rem;padding:7px 9px}.sxPick>div{font-size:.86rem}#sxSheet .sxQ{font-size:1.1rem}.sxField textarea{font-size:1rem}}
+.sxTools .sxRow label{white-space:nowrap;overflow-wrap:normal}
+.sxTasks{margin:18px 0 0;padding:7px 13px 15px;border:1px solid var(--edge);background:#f4f9fc;border-radius:12px;min-width:0}
+.sxTasks legend{font-weight:600;font-size:.95rem;color:#1b537f}
+.sxTasks .sxCheck{margin-top:7px;flex-wrap:nowrap;align-items:start;font-weight:400;font-size:.9rem;cursor:pointer}
+.sxTasks .sxCheck input{margin-top:1px}
+.sxWrap select{overflow:hidden}
+@media(min-width:761px){.sxScene{mask-image:linear-gradient(90deg,transparent 0%,black 9%)}}

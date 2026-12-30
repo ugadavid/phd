@@ -1,0 +1,85 @@
+/* Le laboratoire des illusions linguistiques */
+.ilWrap h1{font-size:clamp(1.95rem,3vw,2.7rem)}
+.ilLine{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.ilWrap .ilIntro{padding:0;display:grid;grid-template-columns:48% 52%;align-items:center;background:linear-gradient(112deg,#fffdf8,#fdf0dd);border-color:#e6d3b8}
+.ilIntro>div:first-child{padding:20px 30px}
+.ilIntro .trKicker{color:#8e3822}
+.ilIntro h2{font-size:clamp(1.6rem,2.25vw,2.22rem)}
+.ilIntro p{margin:12px 0 0;min-height:2.9em}
+.ilSign{display:flex;align-items:center;gap:12px;font:550 3.8rem/1.1 Georgia,serif;color:#193e60}
+.ilSign span{width:1.55em;text-align:center}
+.ilSign svg{width:1.22em;height:1.28em;padding:3px;background:#ffe4ad;color:#853626;border:1px solid #ecb855;border-radius:12px}
+.ilShow{position:relative;align-self:stretch;background:#122642;display:flex;align-items:center;border-radius:16% 0 0 0/50% 0 0 0;overflow:hidden}
+.ilScene{width:100%;display:block}
+.ilWrap .ilFreeze{position:absolute;bottom:4%;right:3%;color:white;font-weight:650;font-size:.81rem;padding:5px 13px;border:1px solid #89b6c8;border-radius:22px;background:#102e48}
+.ilWrap .ilFreeze:hover{background:#265476}
+.ilSpin{animation:ilTurn 12s linear infinite}
+.ilWatch{animation:ilSwing 5.2s ease-in-out infinite alternate;transform-origin:468px 99px}
+.ilPupil{animation:ilLook 5.2s ease-in-out infinite alternate}
+.ilEyes{animation:ilBlink 6s infinite;transform-origin:0 -5px}
+.ilAir{animation:ilAir 6s ease-in-out infinite alternate}
+.ilHat{transform-origin:0 -50px;transition:transform .32s}
+.ilShow:hover .ilHat{transform:rotate(9deg) translateY(-4px)}
+@keyframes ilAir{to{transform:translate(24px,-23px) rotate(5deg)}}
+@keyframes ilTurn{to{transform:rotate(360deg)}}
+@keyframes ilSwing{from{transform:rotate(-25deg)}to{transform:rotate(24deg)}}
+@keyframes ilLook{from{transform:translate(4px,0)}to{transform:translate(-5px,4px)}}
+@keyframes ilBlink{0%,43%,48%,100%{transform:scaleY(1)}45%{transform:scaleY(.04)}}
+.ilStill *{animation-play-state:paused!important;transition:none!important}
+.ilStill .ilHat{transform:none!important}
+@media(prefers-reduced-motion:reduce){.ilWrap *{animation:none!important;transition:none!important}.ilFreeze{display:none}.ilShow:hover .ilHat{transform:none}}
+.ilSub{margin:16px 0 10px}
+.ilGrid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:13px}
+.ilWrap .ilCard{background:white;border:1px solid #cfdeea;border-radius:17px;display:grid;grid-template-columns:28% auto;gap:16px;align-items:center;padding:17px;text-align:left;color:#143654;min-width:0}
+.ilWrap .ilCard:hover{border-color:#0f8278;background:#f5fcfa;box-shadow:0 4px 12px #17405b10}
+.ilPoster{width:100%;border-radius:15px}
+.ilInfo{display:flex;flex-direction:column;align-self:stretch;gap:6px;min-width:0}
+.ilInfo small,.ilPrepArt span{color:#235782;font-weight:700;font-size:.76rem;letter-spacing:.08em;text-transform:uppercase}
+.ilInfo strong{font:1.36rem/1.12 Georgia,serif;letter-spacing:-.025em}
+.ilInfo span{font-size:.91rem;line-height:1.35;color:#465f74;font-weight:400}
+.ilInfo b{color:#00675e;font-size:.86rem;margin-top:auto;padding-top:5px}
+.ilWrap .ilFoot,#ilLocal{display:block;color:#4f6477;font-size:.86rem;margin:14px 0 0;line-height:1.45}
+.ilWrap a{text-decoration:underline;color:#155a90}
+.ilPrep{display:grid;grid-template-columns:25% auto;gap:4%;align-items:center}
+.ilPrepArt{display:grid;gap:12px;text-align:center}
+.ilWrap .vtCard :is(p,details){margin:12px 0}
+.ilWrap .ilIntro #ilSecret{margin-bottom:0}
+.ilWrap .ilPrep .ilButtons{justify-content:flex-start}
+.ilWrap :is(.ilTask,.ilPrep,.ilReport,.ilRelated){max-width:970px;margin:12px auto}
+.ilTask{scroll-margin:88px 0;outline:none;text-align:center}
+.ilTask progress{flex:1;min-width:40px;height:10px;accent-color:#07756d}
+.ilTask .ilCue{font-size:1.09rem;font-weight:600;color:#1c4568}
+.ilStim,.ilRiddle,.ilSequence{min-height:clamp(115px,25vh,245px);background:#f4f8fc;display:flex;align-items:center;justify-content:center;border:1px solid #d5e4ef;border-radius:18px;padding:12px;line-height:1.2}
+.ilStim{font:750 clamp(1.8rem,5vw,4.6rem)/1.2 'Segoe UI',sans-serif}
+.ilStim .solid{font-size:1.15rem;line-height:1.4;padding:15px 20px}
+.ilRiddle{font:1.7rem/1.28 Georgia,serif;flex-direction:column;gap:16px}
+.ilRiddle strong{color:#00675e}
+.ilSequence{gap:9px;flex-wrap:wrap;font-size:1.3rem}
+.ilSequence span{padding:7px;min-width:2.2em;border-bottom:2px solid #7da6bf}
+.ilButtons{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:12px;min-height:62px;margin-top:16px}
+.ilButtons .ilKey{background:white;color:#0f395e;min-width:145px;border:2px solid #91afc8;display:inline-flex;gap:12px;justify-content:center;align-items:center;font-size:1.18rem;font-weight:700;padding:12px 14px;border-radius:13px}
+.ilButtons .ilRed{color:#c32232;border-color:#c32232}
+.ilButtons .ilBlue{color:#1153c1;border-color:#1153c1}
+.ilButtons kbd{font:bold .92rem/1.5 monospace;padding:1px 7px;border-radius:5px;border:1px solid #bccfda;box-shadow:0 2px #cbd9e2}
+.ilButtons button.ilKey:enabled:hover{background:#f0f6fa;box-shadow:0 0 0 2px #20385925}
+.ilButtons button:disabled,.ilWrap button.solid:disabled{opacity:.55;cursor:default}
+.ilWrap .ilButtons :is(.solid,.outline){min-height:49px}
+.ilWrap .ilLink{color:#18598b;font-weight:650;text-decoration:underline;text-underline-offset:3px;padding:9px}
+.ilFacts{display:grid;gap:6px;margin:16px 0}
+.ilFacts>div{display:grid;grid-template-columns:minmax(150px,27%) auto;gap:6px;background:#edf5fb;border-radius:9px;padding:12px 15px;align-items:center}
+.ilFacts>div:nth-child(odd){background:#e8f6f1}
+.ilDots{grid-column:2;display:flex;gap:6px}
+.ilDots i{color:white;display:inline-grid;place-items:center;min-width:32px;font:bold 1.15rem/1.7 Georgia;border-radius:9px;background:#246196}
+.ilDots .ilDot1{background:#a23939}
+.ilQuip{padding:15px 18px;font:1.17rem/1.45 Georgia,serif;color:#733716;background:#fff2da;border-radius:12px;margin:14px 0}
+.ilQuip b{margin-right:8px}
+.ilReport summary{padding:12px 0;color:#175883;cursor:pointer;font-weight:650}
+.ilReport details,.ilBookRow,.ilRelated .ilLine{border-top:1px solid var(--edge);margin-top:16px;padding-top:10px}
+.ilRelated .ilLine strong{flex:1;min-width:175px}
+.ilWrap .ilLine .vtRow{margin-top:0}
+#ilCopyText{width:100%}
+.ilWrap button:focus-visible{outline:3px solid #df8124;outline-offset:3px}
+@media(max-width:1040px){.ilGrid{grid-template-columns:repeat(2,minmax(0,1fr))}.ilIntro>div:first-child{padding:15px 18px}.ilSign{font-size:3.1rem}.ilSign span{width:1.45em}.ilIntro .trKicker{font-size:.64rem}}
+@media(max-width:760px){.ilWrap .ilIntro,.ilGrid,.ilPrep{grid-template-columns:1fr}.ilShow{border-radius:0}.ilPrep{gap:12px}.ilPrepArt{display:flex;align-items:center;justify-content:flex-start}.ilPrepArt .ilPoster{width:84px}.ilWrap .ilIntro p{min-height:0}.ilGrid .ilCard{grid-template-columns:24% auto}.ilWrap .ilTask{padding:14px}.ilRiddle{font-size:1.3rem}.ilButtons{gap:8px}.ilButtons .ilKey{flex:1;min-width:0;padding:12px 6px;font-size:.97rem;gap:6px}.ilFacts>div{grid-template-columns:1fr}.ilDots{grid-column:1}.ilWrap .ilLine{gap:8px}.ilStim{font-size:clamp(1.38rem,6.6vw,2.4rem)}.ilWrap .ilLine .outline{padding-inline:8px}.ilInfo strong{font-size:1.25rem}.ilWrap .vtHead h1{font-size:1.86rem}.ilWrap .vtRow{gap:7px}.ilWrap .vtHead :is(.solid,.outline){padding:8px;font-size:.84rem}}
+@media(max-height:540px){.ilStim,.ilSequence,.ilRiddle{min-height:90px}.ilTask{scroll-margin:60px 0}.ilWrap .ilTask{padding:8px}.ilTask .ilCue{margin:4px 0}.ilTask .ilButtons{margin-top:6px;min-height:42px}.ilButtons .ilKey{padding:6px}}
+.ilMeter,.ilMeter i{display:block;height:6px;border-radius:4px;background:#d6e5ec}.ilMeter{margin-top:7px}.ilMeter i{background:#08756d}.ilFacts>div:nth-child(even) .ilMeter i{background:#2469ac}

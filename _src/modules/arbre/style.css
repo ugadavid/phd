@@ -1,0 +1,80 @@
+/* L’arbre des connaissances */
+.kgWrap{--pine:#08665b;--wood:#8b451b;--pale:#eaf6ef}
+.kgWrap :is(button,summary){cursor:pointer}
+.kgWrap :is(button,summary,select):focus-visible{outline:3px solid #ee9d20;outline-offset:3px}
+.kgWrap :is(button,h2){scroll-margin-top:100px}
+.kgWrap summary{color:#185883;font-weight:650}
+.kgWrap .trKicker{color:var(--pine)}
+.kgWrap .vtRow{gap:8px}
+.kgChoose,.kgStats,.kgLevels,.kgTask,.kgStep,.kgHarvest,.kgNode{display:flex;align-items:center}
+.kgChoose{gap:12px;margin:12px 0 16px;font-weight:650}
+.kgChoose select{flex:1}
+.kgChoose span{font-size:.84rem;color:var(--dim);font-weight:500}
+.kgBoard{display:grid;grid-template-columns:1.55fr 1fr;gap:18px;align-items:start}
+.kgCanvas,.kgPanel,.kgInfo{background:#fff;border:1px solid #cddfe9;border-radius:20px;box-shadow:0 6px 21px #1a486309;min-width:0}
+.kgPanel,.kgInfo{padding:clamp(16px,1.8vw,25px)}
+.kgCanvas{overflow:hidden;padding-bottom:18px}
+.kgCanvas p,.kgCanvas .vtRow{margin:12px 20px 0}
+.kgArt{position:relative;isolation:isolate;container-type:inline-size}
+.kgScene{display:block;width:100%;height:auto}
+.kgNode{position:absolute;transform:translate(-50%,-50%);white-space:nowrap;gap:5px;font-size:clamp(.69rem,2.4cqw,1rem);padding:clamp(6px,1.2cqw,10px) clamp(6px,1.4cqw,13px);border-radius:26px;font-weight:750;color:#154039;background:#fffff4;box-shadow:0 3px 8px #082e3961;line-height:1.25;border:2px solid #ffffee}
+.kgNode span{color:#216055;font-size:.81em}
+.kgNode[aria-pressed=true],.kgNode:enabled:hover{background:#133c4c;color:#fff;box-shadow:0 0 0 3px #ffd46a,0 5px 13px #12223147}
+.kgNode:is([aria-pressed=true],:enabled:hover) span{color:#ffe19d}
+.kgNode:disabled{background:#ffffffa8;color:#52666b;border-color:#fff7;cursor:default;box-shadow:none}
+.kgCat{position:absolute;width:14%;left:58%;top:60%;padding:0;background:transparent}
+.kgCat svg{display:block;width:100%;overflow:visible}
+.kgSwing{transform-origin:53px 0;animation:kgSwing 4s ease-in-out infinite alternate}
+.kgCat:hover .kgSwing{animation-duration:1.5s}
+.kgAir{animation:kgAir 7s ease-in-out infinite alternate}
+.kgPop{animation:kgPop .68s cubic-bezier(.15,1.7,.5,1)}
+@keyframes kgAir{to{transform:translate(-22px,13px)}}
+@keyframes kgSwing{0%{transform:rotate(-6deg)}100%{transform:rotate(6deg)}}
+@keyframes kgPop{from{transform:scale(.06)}to{transform:scale(1)}}
+@media(prefers-reduced-motion:reduce){.kgPop,.kgAir,.kgSwing{animation:none}}
+#kgTalk{position:absolute;bottom:15%;right:43%;width:51%;padding:11px 14px;background:#fff9dc;color:#553b25;font:600 clamp(.76rem,2.5cqw,1.04rem)/1.4 Georgia,serif;border-radius:14px 14px 2px 14px;box-shadow:0 3px 17px #21303c44;pointer-events:none}
+.kgStats{background:#fff7e6;flex-wrap:wrap;gap:5px 16px;justify-content:space-between;color:#694929;font-size:.88rem;padding:13px 18px;font-weight:600}
+.kgStats strong{color:#864116;display:flex;align-items:center;gap:8px;font-size:1rem}
+.kgStats strong:before{content:'';width:15px;height:15px;border-radius:50%;background:radial-gradient(circle at 30% 25%,#ffcc39,#fd8416 56%,#c94e14);box-shadow:2px -5px 0 -3px #418455}
+.kgPanel p{margin:6px 0 13px}
+.kgPanel h2{margin-bottom:6px}
+.kgLine{padding:12px 0;border-top:1px solid var(--edge)}
+.kgTask,.kgStep,.kgHarvest{width:100%;text-align:left;gap:9px;color:#163957;font-weight:650;line-height:1.32}
+.kgTask{padding:3px 0 9px}
+.kgTask span,.kgStep span{flex:1}
+.kgTask b{font-size:1.3rem;line-height:1;color:#106454}
+.kgTask .ico{color:#799487}
+.kgV2 .kgTask .ico{fill:#c0e18a;color:#45825e}
+.kgV3 .kgTask .ico{fill:#ffce60;color:#965014}
+.kgTask:hover,.kgHarvest:hover{color:#08665b;text-decoration:underline}
+.kgLevels{gap:5px}
+.kgLevels button{flex:1;border:1px solid #cadde4;border-radius:9px;padding:8px 2px;color:#32516c;font-size:.86rem;min-height:37px;font-weight:600}
+.kgLevels button:hover{background:#e8f3fa}
+.kgLevels [aria-pressed=true]{color:white;background:#2c6083;border-color:transparent}
+.kgLevels [aria-pressed=true][data-level="2"]{background:#116455}
+.kgLevels [aria-pressed=true][data-level="3"]{background:#964417}
+.kgNext{margin-top:8px;justify-content:space-between}
+.kgExample,.kgFinal{background:#eff7f3;border-radius:12px;color:#16473d;padding:15px;margin:4px 0 14px}
+.kgExample details{font-size:.92rem;margin:10px 0 0}
+.kgExample .vtRow{margin:8px 0 0}
+.kgDCLink{padding:5px 9px;border-radius:8px;background:#fff;color:#155081;border:1px solid #cadae3}
+.kgCue{color:#884616;font-weight:600;margin:0 0 8px;font-size:.85rem}
+.kgInfo{margin:18px 0;padding:16px 21px}
+.kgSteps .kgStats{margin:14px 0;border-radius:12px}
+.kgStep,.kgHarvest{border-top:1px solid var(--edge);padding:12px 5px}
+.kgStep small{display:block;color:#126557;margin-bottom:4px;font-size:.82rem}
+.kgStep b{color:#155c52;background:var(--pale);border-radius:50%;width:32px;text-align:center;line-height:32px}
+.kgProject b{background:transparent;width:44px}
+.kgProject strong{font-size:.84rem;color:var(--wood)}
+.kgStep:hover,.kgHarvest:hover{background:#f3f9f6}
+.kgFinal h3{line-height:1.36;margin:10px 0 20px}
+.kgWrap #kgText{width:100%;margin-bottom:18px}
+#kgMsg:not(:empty),#kgWarn{padding:13px;background:#fff6db;color:#633f2c;margin:12px 0;border-radius:12px}
+@media(max-width:1090px){.kgBoard{grid-template-columns:1.25fr 1fr}.kgChoose{flex-wrap:wrap}.kgChoose span{display:none}}
+@media(max-width:900px){.kgBoard{grid-template-columns:100%}.kgWrap{max-width:710px}.kgCanvas p{font-size:.88rem}.kgPanel .kgLevels button{min-height:43px}.kgChoose select{flex-basis:65%}}
+@media(max-width:560px){.kgWrap .outline,.kgWrap .solid{font-size:.84rem;padding:8px 9px}.kgWrap .vtRow{gap:6px}.kgStats{display:grid;grid-template-columns:1fr 1fr;font-size:.81rem;padding:10px 15px}.kgCanvas p,.kgCanvas .vtRow{margin:11px 12px 0}.kgPanel{padding:14px}.kgLevels button{font-size:.79rem}.kgChoose{gap:7px}.kgChoose label{font-size:.88rem}.kgChoose select{font-size:.9rem}.kgNode{gap:3px;flex-direction:column;line-height:1;border-radius:11px;min-width:22%}.kgNode span{font-size:.9em}.kgCat{width:16%;left:57.5%}.kgWrap .vtHead h1{font-size:1.89rem}}
+
+.kgMini{display:none}
+@media(max-width:900px){.kgMini{display:flex;align-items:center;justify-content:space-between;font-size:.86rem;color:var(--wood);font-weight:600;margin:12px 0}}
+@media(max-width:560px){.kgNode{flex-direction:row;min-width:0;font-size:clamp(.65rem,3cqw,.82rem);padding:6px;min-height:27px;border-radius:20px;gap:4px}}
+@media(max-width:420px){.kgNode span{display:none}.kgNode{min-width:18%;justify-content:center}}

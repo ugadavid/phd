@@ -1,0 +1,62 @@
+/* Les frontières de la connaissance */
+.frWrap{--a:#00665b;--b:#a7401d}
+.frLine,.frRecall{display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between}
+.frWrap p{margin:6px 0 0}
+.frWrap h3{margin:0;font-size:1.45rem}
+.frWrap h2{font-size:clamp(1.7rem,2.4vw,2.3rem)}
+.frTools{margin:16px 0}
+.frTools .vtRow:first-child{display:grid;grid-template-columns:auto minmax(0,1fr) auto;min-width:0}
+.frTools select{width:min(360px,100%)}
+.frHero,.frGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}
+.frHero{align-items:center;background:linear-gradient(120deg,#fff 28%,#fff5dc)}
+.frWords{padding:22px 28px}
+.frHero p,.frStudy p{font-size:1.04rem;color:#28445d}
+.frScene{display:block;width:100%;position:relative;padding:0;border:0;background:transparent;overflow:hidden;border-radius:38% 0 0 0/78% 0 0 0}
+.frScene:focus-visible{outline:4px solid #144572;outline-offset:-5px}
+.frScene svg{display:block;width:100%}
+.frScene span{position:absolute;bottom:5%;left:5%;padding:8px 14px;color:#fff;background:#13344df5;border-radius:24px;font-size:.86rem;font-weight:600;box-shadow:0 3px 9px #0e34542b}
+.frScene:hover span,.frScene[aria-expanded=true] span{background:#a13f1f}
+.frScene b{margin-left:7px;color:#ffd691}
+.frAir{animation:frAir 7s ease-in-out infinite alternate}
+.frGuide{transform-origin:0 145px;transition:transform .32s ease}
+.frScene:is(:hover,[aria-expanded=true]) .frGuide{transform:rotate(-9deg)}
+@keyframes frAir{to{transform:translate(31px,15px)}}
+@media(prefers-reduced-motion:reduce){.frAir{animation:none}.frGuide{transition:none}}
+#frJoke{background:#ffefd2;color:#653811;padding:15px 24px;border-radius:14px;margin-top:12px;line-height:1.5}
+#frJoke strong{margin-right:14px}
+.frGrid,.frList{gap:15px;margin-top:15px}
+.frSide{padding:19px 22px;display:flex;align-items:flex-start;gap:17px}
+.frSide:first-child{background:linear-gradient(108deg,#e1f4ef,#fff);border-color:#b3dbd4}
+.frSide:last-child{background:linear-gradient(108deg,#ffecda,#fff);border-color:#f0d1b3}
+.frSide:first-child h3,.frRecall strong:first-child{color:var(--a)}
+.frSide:last-child h3,.frRecall strong:last-child{color:var(--b)}
+.frLetter{border-radius:50% 50% 5px 50%;background:var(--a);color:white;min-width:44px;text-align:center;font:700 1.6rem/44px Georgia}
+.frSide:last-child .frLetter{background:var(--b)}
+.frPoll,.frDoc,.frStudy,.frBeyond{padding:18px 24px}
+.frPoll,.frDoc{margin-top:15px}
+.frPoll small{display:block;margin-top:3px;color:var(--dim)}
+.frPoll button[aria-pressed=true]{color:white;background:#163b61;border-color:#163b61;box-shadow:0 0 0 2px white,0 0 0 4px #87abcc}
+.frPoll button[aria-pressed=true]:first-child{background:var(--a)}
+.frPoll button[aria-pressed=true]:nth-child(2){background:var(--b)}
+#frResult:not(:empty),#frMsg:not(:empty){margin-top:12px;color:var(--a);font-weight:600}
+.frWrap .frNote,.frFoot{font-size:.87rem;margin:14px 4px;color:#4b6176}
+.frDoc h3{margin:10px 0 15px}
+.frRecall{justify-content:flex-start;gap:8px 28px;margin:12px 0}
+.frWrap summary{color:#1a5588;cursor:pointer;width:fit-content}
+.frStudy{display:flex;flex-direction:column;gap:5px}
+.frStudy a{display:block;margin-top:auto;padding-top:10px;text-decoration:underline;text-underline-offset:3px;line-height:1.42;font-size:.91rem;color:#155988}
+.frStudy a:hover{color:var(--b)}
+.frBeyond{gap:32px;background:#133855}
+.frBeyond h3{color:#ffe0a2}.frBeyond p{color:#f5fbff}
+.frList{display:grid;grid-template-columns:repeat(3,minmax(0,1fr))}
+.frEntry{background:white;border:1px solid var(--edge);text-align:left;color:#163651;padding:17px 20px;display:flex;align-items:start;gap:12px;flex-direction:column;border-radius:18px;line-height:1.4}
+.frEntry:hover{border-color:var(--a);background:#effaf8}
+.frEntry strong{font:1.38rem/1.16 Georgia,serif}
+.frEntry span:nth-child(3){font-size:.9rem;margin-top:auto;color:var(--dim)}
+.frEntry b{color:var(--a);font-size:.85rem}
+#frCopy{width:100%;margin-top:14px}
+.frClear{background:transparent;color:#4b6176;text-decoration:underline;font-size:.86rem;padding:10px 0}
+@media(max-width:980px){.frWords,.frStudy,.frSide,.frBeyond,.frPoll,.frDoc{padding:18px}.frHero p{font-size:.96rem}.frList{grid-template-columns:1fr 1fr}.frScene{border-radius:20px}}
+@media(max-width:760px){.frHero,.frGrid,.frList{grid-template-columns:1fr}.frScene{border-radius:0}.frTools>.vtRow{width:100%;gap:7px}.frTools .vtRow:last-child button{flex:1}.frTools select{width:100%}.frGrid,.frSide{gap:12px}.frLetter{font-size:1.18rem;line-height:33px;min-width:33px}.frWrap :is(.outline,.solid){font-size:.85rem;padding:8px 10px}.frPoll .vtRow{display:grid;grid-template-columns:1fr 1fr;width:100%}.frPoll .solid{width:100%}.frSide{padding:16px 12px}.frScene span{font-size:.78rem;left:3%;padding:6px 10px}.frWrap .vtHead .vtRow{gap:6px}.frWrap h3{font-size:1.28rem}.frWrap .trKicker{letter-spacing:.07em}}
+
+.vtCard.frHero{padding:0}.frWords h2{text-wrap:pretty}.frScene{cursor:pointer}.frStudy a{overflow-wrap:anywhere}.frStudy{min-width:0}.frWrap [data-act="frVote"]:focus-visible{outline:3px solid #163b61;outline-offset:5px}

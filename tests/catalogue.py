@@ -4,8 +4,12 @@ from graphlib import TopologicalSorter
 import json
 from pathlib import Path
 import re
+import sys
 
 ROOT = Path(__file__).resolve().parents[1]
+sys.path.insert(0, str(ROOT))
+from assembler import SOURCES, verify as verify_build
+
 OUTSIDE = "hors-menu"
 
 
@@ -83,7 +87,25 @@ def shortcuts(groups, items):
     return "\n".join(out) + "\n"
 
 
+def pilot_paths(items):
+    # Le pilote est une déclaration globale en début de ligne, jamais un nom local.
+    locations = {}
+    pattern = re.compile(r"^(?:async )?(?:function|const|let) (\w+)", re.M)
+    for path in sorted(SOURCES.rglob("*.js")):
+        for name in pattern.findall(path.read_text(encoding="utf-8")):
+            locations.setdefault(name, []).append(path.relative_to(ROOT).as_posix())
+    result = {}
+    for item in items.values():
+        name = item["pilote"]
+        paths = locations.get(name, [])
+        check(len(paths) == 1, (name, "Pilote absent ou ambigu", paths))
+        result[name] = paths[0]
+    return result
+
+
 def render(version, groups, items):
+    paths = pilot_paths(items)
+
     def link(k):
         return f"[{items[k]['titre']}](#{k})"
 
@@ -124,7 +146,7 @@ def render(version, groups, items):
         scope = " et ".join(f"DC{n}" for n in x["dc"]) or "Toutes"
         out.append(f"| {link(x['vers'])} | {code(x['action'])} | {scope} |")
     out.extend(["", "## Mode de lecture", "",
-                "Chaque fiche indique le responsable dans [index.html](index.html), les principaux chemins directs, "
+                "Chaque fiche indique le pilote avec un lien vers sa source, les principaux chemins directs, "
                 "les dépendances et un essai à faire. Les entrées inversent les liens déclarés et incluent le menu. "
                 "Les commandes communes restent accessibles selon l’écran. Un lien peut dépendre de l’étape atteinte. "
                 "Un prérequis concerne les ressources de la fonction, une option peut enrichir son résultat.", "",
@@ -147,7 +169,7 @@ def render(version, groups, items):
                     f"- **Prérequis** · {links(m['requis'])} · **Facultatifs** · {links(m['facultatifs'])}",
                     f"- **Données** · {m['donnees']}",
                     f"- **Clavier** · {m['clavier'] or 'Commandes communes'} · {m['aide']}",
-                    f"- **Pilote** · {code(m['pilote'])} · **Action** · {code(action(m))} · **Icône** · {code(m['icone'])}",
+                    f"- **Pilote** · [{code(m['pilote'])}]({paths[m['pilote']]}) · **Action** · {code(action(m))} · **Icône** · {code(m['icone'])}",
                     f"- **Essai** · {m['essai']}", "",
                     "| Identifiant | Usage | Repères du code |", "|---|---|---|"])
         for f in m["fonctions"]:
@@ -158,6 +180,7 @@ def render(version, groups, items):
 
 
 def verify(write=False):
+    verify_build()
     version, groups, items = read_catalogue()
     path = ROOT / "FONCTIONNALITES.md"
     guide = path.read_text(encoding="utf-8")

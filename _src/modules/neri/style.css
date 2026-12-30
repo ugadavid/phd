@@ -1,0 +1,93 @@
+/* Vallée de Néri */
+.nrWrap .vtHead{margin-bottom:10px}
+.nrWrap button{white-space:normal;line-height:1.28}
+.nrWrap button:disabled{opacity:.5;cursor:default}
+.nrWrap :is(.nrNav,.nrSpread,.nrTime){display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.nrNav{margin:0 0 16px}
+.nrNav .outline{background:transparent;border-color:transparent}
+.nrNav .outline:hover,.nrWrap .outline[aria-pressed=true]{background:#e2f1fa;color:#08578c;border-color:#94bed9}
+.nrNav .outline[aria-pressed=true]{background:#113b60;color:white;border-color:#113b60}
+.nrWrap .nrGrid{display:grid;grid-template-columns:1.95fr 1fr;gap:16px;align-items:start}
+.nrLand{align-self:stretch;display:flex;flex-direction:column;justify-content:center}
+.nrArt{position:relative;overflow:hidden;background:#d3eefb}
+.nrArt .nrScene{display:block;width:100%;height:auto}
+.nrArt .nrPin,.nrStamp,.nrMotion{position:absolute;box-shadow:0 3px 8px #18394a35;min-height:0;white-space:nowrap;line-height:1.3}
+.nrArt .nrPin{transform:translate(-50%,0);border-radius:24px;background:white;color:#0b3961;padding:.35em .8em;border:2px solid white;font-weight:bold;font-size:clamp(.71rem,1.14vw,1rem)}
+.nrArt .nrPin:hover,.nrArt .nrPin[aria-pressed=true]{background:#112e4f;color:white;border-color:#ffdf91}
+.nrPin0{left:18%;top:70%}.nrPin1{left:49%;top:49%}.nrPin2{left:71%;top:76%}
+.nrStamp{top:4%;left:2.5%;background:#fffcf2ed;color:#173857;font:bold clamp(.91rem,1.8vw,1.45rem) Georgia;padding:.34em .72em;border-radius:8px}
+.nrArt .nrMotion{bottom:2.3%;right:1.8%;background:#143855ea;color:white;padding:6px 12px;font-size:.78rem}
+.nrTime{padding:10px 15px;justify-content:space-between;flex:auto;background:#fff}
+.nrTime>div{flex:1;display:grid;gap:3px 10px;grid-template-columns:auto 1fr;align-items:center}
+.nrTime label{font-weight:bold;font-size:.94rem;color:#153f67}
+.nrTime small{grid-column:1/-1;color:#466581}
+.nrTime input{width:100%;min-width:0;accent-color:#087a72;margin:0}
+.nrTime .outline{padding:8px}
+.nrWrap .nrChoice{padding:clamp(16px,1.6vw,23px)}
+.nrChoice>p{margin:8px 0 14px}
+.nrOption{background:#f0f7fc;display:flex;align-items:start;gap:12px;padding:13px;width:100%;margin:9px 0;text-align:left;border:1px solid #c7ddee;color:#123d61;justify-content:start;white-space:normal}
+.nrOption:nth-of-type(even){background:#eff8f2;color:#12534a;border-color:#bddfd3}
+.nrOption:hover,.nrOption[aria-pressed=true]{border-color:#146e88;box-shadow:inset 0 0 0 1px #146e88}
+.nrOption span:first-child{border-radius:50%;background:#205682;color:white;width:28px;height:28px;display:grid;place-items:center;flex:none}
+.nrOption:nth-of-type(even) span:first-child{background:#117267}
+.nrOption strong,.nrOption small,.nrVillage small,.nrVillage strong,.nrWrap td small{display:block}
+.nrOption strong{font-size:1rem}
+.nrOption small,.nrVillage small{margin-top:5px;font-weight:400;line-height:1.45;font-size:.9rem}
+.nrNow,.nrJoke{margin:15px 0;padding:13px 17px;border-radius:12px;background:#e3f3ef;color:#135550;line-height:1.52;font-size:.94rem}
+.nrJoke{background:#fff0d6;color:#783811;font:1.04rem/1.5 Georgia,serif}
+.nrJoke b,.nrNow strong{margin-right:7px}
+.nrSpread{justify-content:space-between}
+.nrSpread .vtRow{margin-top:0}
+.nrSpread .vtRow button{padding:6px;width:38px;min-height:36px}
+.nrThree,.nrSplit,.nrKeys,.nrLexGrid{display:grid;gap:12px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.nrSplit{grid-template-columns:1fr 1fr;gap:24px}
+.nrVillage{background:#f2f7fc;border:1px solid #c4deed;color:#153c5a;display:block;padding:14px;text-align:left}
+.nrVillage:hover,.nrVillage[aria-pressed=true]{background:#e1f4ee;border-color:#50a391;color:#064e47}
+.nrVillage strong{font:1.35rem/1.25 Georgia,serif;margin:8px 0}
+.nrVisit{padding:4px 2px;color:#0b5b8d;text-decoration:underline;text-underline-offset:3px;background:none;border:none;text-align:left}
+.nrVisit:hover{color:#092e48;background:#d1e8f7}
+.nrDiary{margin-top:14px;padding:17px 22px}
+.nrDiary summary{cursor:pointer;font-weight:bold}
+.nrDiary>div,.nrEntry{padding:10px 0;line-height:1.52;border-bottom:1px solid #cfdfeb}
+.nrDiary p,.nrEntry p{margin:6px 0}
+.nrSpread .nrTime{max-width:440px;min-width:min(100%,300px);padding:4px 0}
+.nrLexGrid{grid-template-columns:1.4fr 1fr;align-items:start;gap:20px}
+.nrLexGrid aside{padding:20px;border-radius:16px;background:#fff3dd;scroll-margin:120px 0 18px}
+.nrWrap table{border-collapse:collapse;width:100%;text-align:left;font-size:.94rem}
+.nrWrap :is(td,th){border-bottom:1px solid #d4e4ee;padding:8px 9px;text-align:left}
+.nrWrap .nrFocus,.nrKeys span{background:#e4f4f3}
+.nrWrap thead th{color:#3f5c73}
+.nrKeys{grid-template-columns:repeat(4,1fr)}
+.nrKeys span{padding:9px;border-radius:7px}
+#nrContent,.nrChoice,.nrWrap button,.nrWrap input{scroll-margin:116px 0 14px}
+#nrContent,.nrChoice:focus{outline:none}
+#nrMsg:not(:empty){padding:10px 0;color:#14514d}
+#nrText{width:100%}
+.nrWrap .nrLocal{font-size:.85rem}
+.nrBob{animation:nrFloat 6s ease-in-out infinite}
+.nrLook{transform-origin:70px 192px;animation:nrLens 8s ease-in-out infinite}
+.nrTrack{animation:nrWinds 12s linear infinite}
+.nrClouds{animation:nrCloud 19s ease-in-out infinite alternate}
+@keyframes nrFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(10px)}}
+@keyframes nrLens{0%,100%,15%{transform:rotate(-12deg)}50%,70%{transform:rotate(-28deg)}}
+@keyframes nrWinds{to{stroke-dashoffset:-160}}
+@keyframes nrCloud{to{transform:translateX(55px)}}
+.nrGround .nrScene *{animation-play-state:paused}
+@media(prefers-reduced-motion:reduce){.nrScene *{animation:none!important}.nrMotion{display:none}}
+@media(max-width:1020px){.nrWrap .nrGrid{grid-template-columns:1fr}.nrLand{width:100%}.nrChoice .nrOption{width:49%;display:inline-flex;vertical-align:top}.nrChoice .nrOption+.nrOption{margin-left:2%}.nrArt .nrPin{font-size:clamp(.74rem,2vw,1rem)}}
+@media(max-width:760px){.nrThree,.nrSplit,.nrLexGrid{grid-template-columns:1fr}.nrWrap .nrNav{display:grid;grid-template-columns:1fr 1fr;gap:4px}.nrNav .outline{font-size:.85rem;padding:6px 4px;gap:4px}.nrKeys{grid-template-columns:1fr 1fr}.nrLexGrid aside{grid-row:1}.nrTime{padding:9px 6px}.nrTime small{font-size:.75rem}.nrChoice .nrOption{width:100%;margin:5px 0}.nrChoice .nrOption+.nrOption{margin-left:0}.nrWrap .vtHead .outline{padding:6px 9px;font-size:.85rem}.nrWrap :is(th,td){padding:7px 3px;font-size:.82rem}.nrWrap .nrArt .nrMotion{padding:4px 6px;font-size:.69rem}.nrWrap .nrChoice>p{margin-bottom:5px}.nrWrap .nrGrid{gap:10px}.nrWrap .nrVillage strong{margin:4px 0}.nrWrap .nrPin{padding:3px 6px}.nrNav .ico{width:16px}.nrWrap .nrThree{gap:6px}.nrThree .nrOption{margin:0}}
+@media(max-width:390px){.nrWrap .nrNav .ico{display:none}.nrWrap .nrTime small{font-size:.69rem}.nrWrap .nrTime button{min-height:32px;padding:5px}}
+
+.nrLive{padding:9px 13px;background:#eff7fa;color:#194365;line-height:1.55;font-size:.92rem}.nrLive b{margin-right:7px}.nrLive span{font:bold 1.05rem Georgia,serif;color:#056256}
+.nrArt,.nrNav{scroll-margin:105px 0 0}
+.nrCross{animation:nrCross 6.5s cubic-bezier(.45,.1,.4,1) both}
+.nrParcel{opacity:0;animation:nrParcel 6.5s ease both}
+@keyframes nrCross{0%,100%{transform:translate(0,0) scale(1)}20%,31%{transform:var(--nrFrom)}50%{transform:translate(-50px,12px) scale(.54)}70%,80%{transform:var(--nrTo)}}
+@keyframes nrParcel{0%,20%,80%,100%{opacity:0}27%,74%{opacity:1}}
+.nrScene .nrBob .nrLook{transform-origin:70px 192px}
+@media(max-width:930px){.nrArt,.nrNav,.nrWrap button,.nrChoice,#nrContent{scroll-margin-top:68px}}
+@media(prefers-reduced-motion:reduce){.nrCross,.nrParcel{animation:none!important}}
+
+.nrWrap .nrVisit{display:inline-flex}.nrPhrases>p,.nrLex>p,.nrWrap #nrContent>.vtCard>p{margin:10px 0 15px}.nrLexGrid aside p{margin:9px 0}.nrArt .nrStamp{pointer-events:none}
+@media(min-width:1021px){.nrChoice{align-self:stretch}.nrLand{justify-content:flex-start}.nrTime{max-height:90px}}
+@media(max-width:480px){.nrLexGrid table,.nrSplit table{table-layout:fixed}.nrSplit table th,.nrLexGrid table th{font-size:.77rem}.nrLexGrid .nrVisit,.nrSplit .nrVisit{font-size:.79rem;max-width:100%;display:inline;text-align:left}.nrLexGrid table th:first-child{width:29%}.nrLexGrid table td{font-size:.78rem}.nrTime input{min-height:20px}}

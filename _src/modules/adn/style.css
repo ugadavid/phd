@@ -1,0 +1,141 @@
+/* Mon ADN scientifique */
+.dnaShell{width:min(1210px,93%);margin:22px auto 42px;color:#143654;--edge:#d3e2ed;--dim:#465f74}
+.dnaShell h1,.dnaShell h2,.dnaShell h3{font:400 2rem/1.12 Georgia,serif;letter-spacing:-.03em;color:#112f50}
+.dnaShell h1{font-size:clamp(2.3rem,3.8vw,3.45rem);margin:10px 0 12px}
+.dnaShell :is(h1,.dnaZoom):focus{outline:none}
+.dnaShell h3{font-size:1.52rem}
+.dnaShell p{font-size:.96rem;line-height:1.58;color:var(--dim);margin-top:7px}
+.dnaShell :is(.outline,.solid){padding:9px 14px;min-height:42px}
+.dnaShell .outline{color:#154f83;border-color:#bfd7e8}
+.dnaShell .solid{background:#08645f}
+.dnaShell .solid:hover{background:#054947}
+.dnaRow,.dnaRefs,.dnaTags{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:15px}
+.dnaHero,.dnaCards article,.dnaTable,.dnaMethod{background:white;border:1px solid var(--edge);border-radius:19px;box-shadow:0 3px 8px #183e5e04}
+.dnaHero{overflow:hidden}
+.dnaTop{background:linear-gradient(112deg,#eef6fc 8%,#dceff6 68%,#bddded);display:grid;grid-template-columns:47% 53%;position:relative;align-items:center}
+.isDemo .dnaTop{background:linear-gradient(112deg,#fff1d9,#ffebdc 40%,#daeaf6)}
+.dnaIntro{padding:32px 0 33px clamp(22px,3vw,39px);z-index:1}
+.dnaIntro p{max-width:49ch;font-size:1.05rem}
+.dnaIntro .dnaRow{margin-top:20px}
+.dnaArt{isolation:isolate;position:relative;width:100%;aspect-ratio:650/256;background:radial-gradient(ellipse,#f8fdffcc,transparent 71%)}
+.dnaArt:before{content:'';position:absolute;inset:0;background-image:radial-gradient(#517f9a50 1px,transparent 1.2px);background-size:16px 16px;mask-image:radial-gradient(ellipse,#000 26%,transparent 73%)}
+.dnaArt canvas{position:absolute;inset:3% 0 auto;width:100%;pointer-events:none;filter:drop-shadow(0 6px 6px #16447024)}
+.dnaBalloon{width:5.7%;position:absolute;right:9%;top:6%;animation:dnaFly 10s ease-in-out infinite alternate}
+@keyframes dnaFly{from{transform:translate(20%,1%)}to{transform:translate(-58%,-15%)}}
+.dnaArt.still .dnaBalloon{animation-play-state:paused}
+.dnaHit{position:absolute;inset:14% 3.5% 0;display:grid;grid-template-columns:repeat(5,1fr)}
+.dnaHit button{position:relative;align-items:end;padding-bottom:12px;min-width:0;background:none;color:#194466}
+.dnaHit button:before{content:'';position:absolute;inset:0 6% 3px;border-radius:20px}
+.dnaHit button:hover:before,.dnaHit button:focus-visible:before{background:#ffffff33;outline:1px dashed #478097}
+.dnaHit button span{position:relative;display:grid;place-items:center;width:25px;height:25px;font-size:.81rem;border-radius:50%;background:#fffe;border:1px solid #87b0c5}
+.dnaHit button:is(:hover,[aria-pressed=true]) span{color:white;background:#154c78;border-color:#154c78}
+.dnaHit button span:before{content:'';position:absolute;bottom:100%;height:13px;border-left:1px solid #6897ad}
+#dnaMotion{position:absolute;left:4%;top:5%;padding:0 10px;min-height:31px;font-size:.8rem;color:#204e68;background:#ffffffb8;border:1px solid #bfd8e5;border-radius:20px}
+#dnaMotion:hover{background:white}
+.dnaTabs{display:grid;grid-template-columns:repeat(5,1fr);background:#f8fbfd;border-block:1px solid var(--edge)}
+.dnaTabs button{position:relative;justify-content:flex-start;text-align:left;border-radius:0;padding:16px 10%;gap:11px;font-size:1rem;color:#2b4662}
+.dnaTabs button+button{border-left:1px solid var(--edge)}
+.dnaTabs button>:first-child{display:grid;place-items:center;border-radius:12px;width:40px;height:40px;background:color-mix(in srgb,var(--dx) 10%,white);color:var(--dx)}
+.dnaTabs button small{display:block;color:var(--dim);font-size:.82rem;font-weight:400;margin-top:2px}
+.dnaTabs button[aria-pressed=true]{background:white;box-shadow:inset 0 4px var(--dx);color:var(--dx)}
+.dnaTabs button[aria-pressed=true]>:first-child{color:white;background:var(--dx)}
+.dnaTabs button:focus-visible,.dnaCols:focus-visible{outline-offset:-3px}
+.dnaSource{display:flex;align-items:center;justify-content:space-between;padding:22px 3%;gap:22px}
+.dnaSource h2{color:var(--dx);font-size:1.6rem}
+.dnaSource>.outline{flex:none}
+.dnaTags,.dnaRefs{gap:7px;margin:6px 0 0}
+.dnaTags span,.dnaRefs button{border-radius:8px;font-size:.86rem;line-height:1.4;padding:5px 10px;background:#eff5fa;color:#244a69}
+.dnaRefs{max-height:160px;overflow:auto;padding:5px}
+.dnaRefs button:hover{background:#dcebf7}
+.dnaThink,.dnaCompare{margin-top:29px}
+.dnaCards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:16px}
+.dnaCards article{padding:22px 24px;display:flex;align-items:start;gap:12px}
+.dnaCards article{flex-direction:column}
+.dnaCards article:only-child{grid-column:1/-1}
+.dnaCards:has(article:nth-child(2):last-child){grid-template-columns:repeat(2,minmax(0,1fr))}
+.dnaCards article:nth-child(3n+2) .trKicker{color:#04665d}
+.dnaCards article:nth-child(3n) .trKicker{color:#704796}
+.dnaCards p{flex:1;margin:0;font-size:.93rem}
+.dnaCards button{color:#155a90;padding:4px 6px;margin:-3px -6px}
+.dnaTable{margin:16px 0 8px;overflow:hidden}
+.dnaCols{display:grid;grid-template-columns:minmax(230px,2fr) repeat(3,1fr) 1.1fr 1.1fr 1.2fr 20px;width:100%;text-align:center;align-items:center;gap:6px;border-radius:0;padding:14px 18px;font-size:.92rem;border-top:1px solid #e1eaf1}
+.dnaCols strong,.dnaHeader span:first-child{text-align:left}
+.dnaCols strong b{display:inline-block;color:#155a90;min-width:49px}
+.dnaHeader{background:#e8f2f9;font-size:.84rem;font-weight:650;border:0}
+.dnaCols small{display:none}
+.dnaCols[aria-expanded=true]{background:#e2f5f2}
+.dnaCols[aria-expanded=true] svg{transform:rotate(180deg)}
+.dnaZoom{padding:15px 3% 24px;background:#f8fcfc;scroll-margin:20px}
+.dnaZoom>.dnaRow:first-child{margin:0;justify-content:space-between}
+.dnaZoom dl>div{display:grid;grid-template-columns:150px 1fr;border-top:1px solid #dfeaed;padding:9px 0;font-size:.94rem}
+.dnaZoom dt{color:#075d56;font-weight:600}
+.dnaZoom dt svg{margin-right:8px}
+.dnaZoom dd{margin:0}
+.dnaZoom .dnaRefs{margin:0}
+.dnaShell summary{cursor:pointer;color:#17527e;font-weight:600}
+.dnaMethod{padding:17px 22px;margin-top:16px}
+#dnaStatus:not(:empty),#dnaPaste{padding:18px 3%;color:#095e5c;background:#f3fbf9}
+#dnaPaste label{font-weight:bold}
+#dnaError{color:#913528}
+.dnaShell textarea{font:inherit;margin-top:10px;width:100%;border:1px solid #98b3c9;border-radius:10px;padding:12px;resize:vertical}
+@media(max-width:1100px){
+ .dnaTop{grid-template-columns:51% 49%}
+ .dnaIntro .dnaRow button{font-size:.85rem;padding-inline:9px}
+ .dnaTabs button{padding:14px 12px;gap:8px;font-size:.92rem}
+ .dnaCols{font-size:.85rem;grid-template-columns:minmax(205px,2fr) repeat(3,1fr) 1.1fr 1.1fr 1.3fr 18px;padding:12px}
+}
+@media(max-width:900px){
+ .dnaTabs button{flex-direction:column;text-align:center;padding:11px 3px;gap:4px}
+ .dnaTabs button>:first-child{height:31px;width:31px;border-radius:8px}
+ .dnaCards{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .dnaCompare .dnaCols{grid-template-columns:repeat(3,1fr);padding:13px;gap:7px;position:relative}
+ .dnaCols strong{grid-column:1/-1;margin-right:28px;font-size:.95rem}
+ .dnaCols small{display:block;font-weight:400;color:#536879;font-size:.78rem}
+ .dnaCols svg{position:absolute;top:15px;right:15px}
+ .dnaCompare .dnaHeader{display:none}
+ .dnaSource{flex-wrap:wrap;gap:13px}
+}
+@media(max-width:760px){
+ .dnaTop{display:flex;flex-direction:column}
+ .dnaIntro{padding:23px 5% 6px;width:100%}
+ .dnaArt{max-width:500px;min-height:163px}
+ .dnaArt canvas{top:50%;transform:translateY(-56%)}
+ .dnaHit button{padding-bottom:7px}
+ .dnaHit button span{width:21px;height:21px;font-size:.73rem}
+ .dnaHit button span:before{height:6px}
+ .dnaShell h1{font-size:clamp(1.95rem,7vw,2.4rem)}
+ .dnaShell p{font-size:.92rem}
+ .dnaIntro .dnaRow{margin-top:12px}
+ .dnaShell{margin:12px auto 30px}
+ .dnaSource,.dnaCards article,.dnaMethod{padding:17px}
+ .dnaZoom dl>div{display:block}
+ .dnaZoom dt{margin-bottom:5px}
+ .dnaCards,.dnaCards:has(article:nth-child(2):last-child){grid-template-columns:1fr}
+ .dnaTabs button{font-size:.78rem}
+ .dnaTabs button small{font-size:.7rem}
+}
+@media(max-width:530px){
+ .dnaShell .trKicker{font-size:.64rem;letter-spacing:.08em}
+ .dnaShell .trKicker:before{width:16px}
+ .dnaTabs button small{display:none}
+ .dnaTabs button{font-size:.73rem;line-height:1.2;overflow-wrap:anywhere;letter-spacing:-.02em}
+ .dnaTabs button:nth-child(3){font-size:.69rem}
+ .dnaSource h2,.dnaCards h3{font-size:1.38rem}
+ .dnaThink h2,.dnaCompare h2{font-size:1.65rem}
+ .dnaIntro .dnaRow{gap:5px}
+ .dnaIntro .dnaRow button{font-size:.83rem}
+ .dnaIntro button .ico{display:none}
+ .dnaZoom>.dnaRow button{max-width:100%}
+}
+.dnaHit button[aria-pressed=true]:before{background:linear-gradient(180deg,transparent 8%,color-mix(in srgb,var(--dx) 8%,transparent),transparent 90%)}
+.dnaHit button[aria-pressed=true] span{background:var(--dx);border-color:var(--dx)}
+.dnaBalloon{top:-3%;right:14%;width:4.7%}
+@media(max-width:760px){.dnaBalloon{top:0}}
+.dnaWhat{background:linear-gradient(112deg,#eef8f7,#f7fcfc);border:1px solid #c7e4e0;border-radius:17px;margin-top:16px;padding:21px 24px;display:grid;grid-template-columns:1.15fr 1fr;gap:24px;align-items:center}
+.dnaWhat h3{margin-top:8px}
+.dnaWhat .outline{font-size:.87rem;padding:8px 11px;color:#0a605c;border-color:#accfca}
+.dnaWhat [aria-pressed=true]{color:white;background:#096560;border-color:#096560}
+.dnaWhat .trKicker{color:#10665e}
+#dnaOutcome{padding:10px 0 10px 24px;border-left:1px solid #b1d6d1;color:#07534e}
+.dnaWhat p{font-variant-numeric:tabular-nums}
+@media(max-width:980px){.dnaWhat{grid-template-columns:1fr;padding:18px;gap:14px}#dnaOutcome{padding:14px 0 0;border-top:1px solid #b1d6d1;border-left:0}}

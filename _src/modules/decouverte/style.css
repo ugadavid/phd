@@ -1,0 +1,103 @@
+/* Découverte · deux ambiances sur une seule horloge */
+.fhLooks{display:flex;align-items:center;padding:3px;gap:2px;border-radius:32px;border:1px solid #a2cde54d;background:#0413296b;position:absolute;left:50%;transform:translateX(-50%)}
+.filmBox .fhLooks button{gap:7px;min-height:37px;padding:7px 15px;font-weight:600;white-space:nowrap}
+.fhLooks svg{width:18px;height:18px}
+.filmBox .fhLooks [aria-pressed=true]{color:#ffdcab;background:#234459;box-shadow:inset 0 0 0 1px #bdeff01c}
+.fhPosition{display:flex;align-items:center;position:absolute;left:50%;transform:translateX(-50%);gap:15px}
+.fhPosition :is(#fhPhase,#fhCounter){position:static;transform:none;white-space:nowrap}
+.fhPosition #fhPhase{font-size:clamp(.7rem,.85vw,1.05rem);letter-spacing:.11em}
+.fhPicture svg.fhVista{display:none}
+.fhAtlas .fhSky,.fhAtlas .fhOpening .fhPicture>svg:not(.fhVista){display:none}
+.fhAtlas .fhOpening{min-height:100%}
+.fhAtlas .fhOpening .fhPicture{position:static;animation:none}
+.fhAtlas .fhPicture svg.fhVista{display:block;position:absolute;inset:auto 0 0 auto;width:97%;height:auto;max-height:100%;mask-image:linear-gradient(90deg,transparent 39%,black 63%);pointer-events:none}
+@supports(offset-path:path("M0 0L1 1")){
+ .fhCabin{transform:none;offset-path:path("M314 205Q595 131 870 -5");offset-anchor:0 0;offset-rotate:-3deg;offset-distance:calc(79% + var(--shift));animation:fhRide 14s ease-in-out infinite alternate}
+ .fhPaused .fhCabin{animation-play-state:paused}
+}
+@keyframes fhRide{to{offset-distance:calc(31% + var(--shift))}}
+dialog.filmBox.fhAtlas{--ink:#112f4f;--ray:#235a84;--peach:#b75232;--edge:#cfdeea;background:white;color:var(--ink);color-scheme:light}
+.fhAtlas .sheet{background:white}
+.fhAtlas #fhMain{background:linear-gradient(110deg,#f3f7fb,#e1edf6);color:var(--ink);--ray:var(--dayInk,#235a84)!important}
+.fhAtlas .fhHeader,.fhAtlas .fhConsole{background:white;border-color:#d8e2ec;border-style:solid;border-width:0 0 1px}
+.fhAtlas .fhHeader{padding-block:clamp(9px,1.9vh,22px)}
+.fhAtlas .fhConsole{border-width:1px 0 0}
+.fhAtlas :is(button,select){color:#154c78}
+.fhAtlas :is(button,select):hover{background:#e5f0f9;color:#0b3960}
+.fhAtlas .fhTools button:is([data-film=exit],[data-film=toc]),.fhAtlas #fhSpeed,.fhAtlas .fhTop button{border-color:var(--edge)}
+.fhAtlas #fhSpeed option{background:white;color:var(--ink)}
+.fhAtlas .fhLooks{background:#edf3f8;border-color:#d9e3ed}
+.fhAtlas .fhLooks [aria-pressed=true],.fhAtlas #fhPlay,.fhAtlas :is(.fhOpen,.fhResume){background:#154c78;color:white;border-color:transparent}
+.fhAtlas .fhLooks [aria-pressed=true] svg{color:#ffd39d}
+.fhAtlas #fhPlay:hover,.fhAtlas :is(.fhOpen,.fhResume):hover{color:white;background:#0b3960}
+.fhAtlas :is([data-film],select,input):focus-visible{outline:3px solid #b55226}
+.fhAtlas .fhBrand i{border-color:var(--edge)}
+.fhAtlas .fhBrand svg,.fhAtlas .fhSheet h3{color:#155886}
+.fhAtlas :is(.fhBrand span,.fhCaption,.fhByline,#fhTime,#fhPhase){color:#425f78}
+.fhAtlas .sheet :is(h2,.fhLead),.fhAtlas .fhByline b,.fhAtlas #fhCounter{color:var(--ink)}
+.fhAtlas .sheet p{color:#36556d}
+.fhAtlas .fhOver:before{height:2px;background:#d57653}
+.fhAtlas .fhTags button{background:#ffffffbf;border-color:#c3d6e5;color:var(--ray)}
+.fhAtlas .fhTags button:hover{background:white;border-color:currentColor}
+.fhAtlas .fhTimeline i{background:white}
+.fhAtlas #fhRange{background-image:linear-gradient(to right,#1a5888 var(--elapsed),#cbdce9 var(--elapsed));accent-color:#154c78}
+.fhAtlas #fhRange::-webkit-slider-thumb{background:#c85731;box-shadow:0 0 0 4px #f4a17e44}
+.fhAtlas #fhRange::-moz-range-thumb{background:#c85731;border:0}
+.fhAtlas #fhSide{background:#163b6059}
+.fhAtlas .fhPane{background:linear-gradient(155deg,#fff,#edf4fa);border-color:#d5e0e9}
+.fhAtlas :is(.fhTop,.fhRow){border-color:#d8e3ec}
+.fhAtlas .fhRow small{color:#235a84!important}
+.fhAtlas .fhCurrent{background:#dcebf7;box-shadow:inset 3px 0 #c95935}
+.fhAtlas :is(#fhStage,.fhSheet){scrollbar-color:#7d9bb3 transparent}
+.fhAtlas .fhPicture [data-film]:is(:focus-visible,:hover) :is(rect,circle){stroke:#113856}
+.fhAtlas .fhMap .fhLit rect{fill:#ffce90;stroke:#b44d21}
+.fhAtlas .fhMap{background:#cfe5f5}
+.fhAtlas .fhPicture svg:not(.fhVista,.fhMap){background:radial-gradient(circle closest-side,var(--wash,#d6e8f4),#ffffffb5 70%,transparent 99%)}
+@media(max-width:1020px){
+ .fhBrand span,.fhBrand i,.fhPosition #fhPhase{display:none}
+ .fhLooks{position:static;transform:none}
+}
+@media(max-width:850px){
+ .fhPosition{position:static;transform:none;margin-right:auto}
+ .fhHeader{gap:4px}
+ .filmBox .fhLooks button{font-size:.87rem;padding:6px 11px}
+ .fhAtlas .fhOpening{min-height:0}
+ .fhAtlas .fhOpening .fhPicture{position:relative;min-width:0}
+ .fhAtlas .fhPicture svg.fhVista{position:static;width:100vw;height:min(34vh,54vw);overflow:hidden;mask-image:none;flex:none}
+}
+@media(max-width:740px){
+ .fhHeader .fhTools span{display:none}
+ .fhHeader .fhTools{gap:2px}
+}
+@media(max-width:540px){
+ .fhHeader .fhBrand{font-size:0;gap:0;letter-spacing:0}
+ .fhHeader .fhBrand svg{width:25px}
+ .fhHeader{padding-inline:3vw}
+ .filmBox .fhLooks button{font-size:.81rem;padding:5px 9px;gap:4px}
+ .fhLooks svg{width:15px;height:15px}
+}
+@media(max-width:365px){
+ .fhLooks svg{display:none}
+ .filmBox .fhLooks button{padding-inline:7px}
+}
+@media(max-height:490px) and (orientation:landscape){
+ .fhAtlas .fhHeader{padding-block:3px}
+ .fhAtlas .fhPicture svg.fhVista{width:100%;height:auto}
+ .fhAtlas .fhOpening .fhPicture{position:sticky;align-self:center}
+}
+.fhAtlas .fhPicture{
+ --film091d30:#fff;--film09253a:#fff;--film0c253a:#fff;--film0d243a:#fff;--film0d293c:#fff;--film122d43:#fff;--film0e293e:#fff;
+ --film0c3140:#d2e7fb;
+ --film302d39:#fee4d7;--film503542:#fee4d7;--film261e3e:#fee4d7;
+ --film122a40:#f4f8fc;
+ --film255067:#bdd9e4;
+ --film102c43:#94bdd2;
+ --film487186:#7398ad;--film7ea7ae:#7398ad;--film36596c:#7398ad;
+ --film9ad7d8:#628ca8;--filma2eeee:#628ca8;
+ --filmffd197:#a84620;--filmffba7d:#a84620;--filmffc386:#a84620;
+ --filmfddc9e:#be6211;--filmffca82:#be6211;--filmffecb7:#be6211;--filmffe5ae:#be6211;--filmffa466:#be6211;
+ --film81e8e3:#096963;--film84ded8:#096963;--film8df2e0:#096963;--film89e9ed:#096963;--film93dada:#096963;--film6ce2dc:#096963;
+ --film84e8f4:#1e5281;--filmfffdd1:#1e5281;--filmffffda:#1e5281;--filmd9f9ee:#1e5281;--filmfff1cb:#1e5281;--filmfff5c8:#1e5281;
+ --filme2c2ff:#744399;--filmd5b6ff:#744399;
+ --filmfff4dd:#143656;--filmfff6dd:#143656;--filmfff6e0:#143656;--filmffecc0:#143656;--filmfff0c1:#143656;
+}

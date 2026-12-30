@@ -30,9 +30,15 @@ Conserver un seul pixel « Y a quelqu’un ? » en fin de document avec sa clé 
 
 ## 5. Continuité du projet
 
-Le code et la documentation publique de maintenance vivent ensemble dans Git. Une personne doit pouvoir repartir de la branche publiée, sans le fil d’origine ni les fichiers d’un poste particulier. Le code distribué tient actuellement dans un HTML. L’organisation future des sources reste à arbitrer. Les anciens jalons du guide et les tests utiles doivent rester identifiables.
+Le code et la documentation publique de maintenance vivent ensemble dans Git. Une personne doit pouvoir repartir de la branche publiée, sans le fil d’origine ni les fichiers d’un poste particulier. Le code distribué tient actuellement dans un HTML. Les sources séparées et l’assemblage reproductible sont décrits ci-dessous. Les anciens jalons du guide et les tests utiles doivent rester identifiables.
 
 **Contrôle** · Reprendre depuis une copie vierge en suivant [REPRISE.md](REPRISE.md). Une évolution de présentation ne doit jamais provoquer l’effacement d’un profil.
+
+## 6. Sources et clôture des missions · 30 décembre 2026
+
+Le fichier autonome de plus de deux millions d’octets compliquait les modifications ciblées. Les [sources](_src/) suivent maintenant les domaines de l’Atlas. L’assembleur local produit le même HTML pour la racine de Pages et la lecture hors ligne. La vérification compare les octets et les essais sur un fichier seul couvrent Reviewer 2. Un découpage plus fin des autres modules pourra accompagner leurs évolutions.
+
+Pour éviter de répéter les demandes d’accord, le GO d’une mission Atlas autorise sa mise en ligne après essais réussis. Dans tous les cas, conserver les livrables par commit et push, y compris un rapport négatif. En cas d’échec, isoler le travail sur une branche séparée. Les critères précis figurent dans [AGENTS.md](AGENTS.md). Vérifier le commit et, lorsqu’il y a publication, le déploiement et le résultat en ligne.
 
 ## Ce qui reste ouvert
 

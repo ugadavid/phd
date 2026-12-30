@@ -1,6 +1,10 @@
 # Historique de l’Atlas
 
-## 30 décembre 2026 · ATL-002 · alpha-0.25.0.0
+## 30 décembre 2026 · ATL-003 · alpha-0.25.0.1
+
+[Organisation des sources et résultats](missions/ATL-003.md). [Assemblage](ARCHITECTURE.md#assemblage) du fichier autonome, séparation de Reviewer 2, liens du catalogue vers les pilotes et essais de reconstruction et de relecture. Le contenu applicatif reste identique à ATL-002 hors version et date d’édition. La règle de publication après GO est consignée dans [AGENTS.md](AGENTS.md).
+
+## 30 décembre 2026 · [ATL-002](https://github.com/ugadavid/phd/commit/0e76550fa3f59d09fdbd9d3600e5e3a603ca8f23) · alpha-0.25.0.0
 
 Un [catalogue commun](CATALOGUE.md) décrit les 32 accès et cinq destinations hors menu. Le menu lit cette source dans le fichier autonome. L’aide F1 donne accès à l’inventaire. La recette vérifie les tableaux, les dépendances, les quinze séries de passerelles et le parcours de reprise. Les 239 usages sont un décompte éditorial. La validation comportementale de chaque usage reste à étendre.
 

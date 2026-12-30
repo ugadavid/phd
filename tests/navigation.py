@@ -77,6 +77,9 @@ def run(browser, url, width):
                 ("Passerelles", n, actual, expected))
     page.keyboard.press("F1")
     page.locator('a[href="https://github.com/ugadavid/phd/blob/main/CATALOGUE.md"]').wait_for()
+    require(page.locator("#modal h3").all_text_contents() ==
+            ["Présentation", "Raccourcis", "Version", "Outils"], "Rubriques F1")
+    require(ev("version") in page.locator("#modal").inner_text(), "Version de l’aide")
     page.keyboard.press("Escape")
     groups = ev("guideGroups")
     require([len(g[4]) for g in groups] == [14, 11, 3, 4], "Structure du menu")

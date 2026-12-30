@@ -1,4 +1,4 @@
-# Repères fonctionnels · alpha-0.25.0.0
+# Repères fonctionnels · alpha-0.25.0.1
 
 Voir aussi le [catalogue des usages](CATALOGUE.md), ses [passerelles](CATALOGUE.md#passerelles) et [le Pr. Miaou](CATALOGUE.md#miaou). Les 32 entrées correspondent aux boutons du menu. Certaines ouvrent des vues du même outil. Chaque ligne indique le résultat du clic depuis un profil vide. Les fragments sont des exemples observés, pas des identifiants de fonctionnalités. La colonne « Action » distingue les variantes d’un même bouton par leur valeur.
 
@@ -74,4 +74,4 @@ Voir aussi le [catalogue des usages](CATALOGUE.md), ses [passerelles](CATALOGUE.
 | Bibliographie | Ajouter une référence → Ma sélection → Mes lectures | Les lectures peuvent être exportées. |
 | Menu S’orienter | Mon ADN scientifique → Voir un exemple | Un portrait fictif se consulte sans renseigner le questionnaire. |
 
-La [notice utilisateur](README.md) détaille les expériences. Le [relevé technique](ARCHITECTURE.md) explique leurs liens. Les quatre tableaux sont produits depuis `catalogueAtlas` par `python tests/catalogue.py --write`. Aucun filtre de visibilité n’est encore appliqué.
+La [notice utilisateur](README.md) détaille les expériences. Le [relevé technique](ARCHITECTURE.md) explique leurs liens. Les quatre tableaux sont produits depuis `catalogueAtlas` par `python tests/catalogue.py --write` après [assemblage](ARCHITECTURE.md#assemblage). Aucun filtre de visibilité n’est encore appliqué.

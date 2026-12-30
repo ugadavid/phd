@@ -1,0 +1,4 @@
+/index.html text eol=lf linguist-generated=true
+/_src/** text eol=lf
+/_src/pdfjs/** linguist-vendored=true
+/CATALOGUE.md text eol=lf linguist-generated=true

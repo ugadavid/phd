@@ -1,8 +1,40 @@
 # Carte technique de l’Atlas
 
-**Repère ATL-002 · alpha-0.25.0.0**. [index.html](index.html) contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. L’application s’ouvre directement dans un navigateur. Les scripts Python dans [tests](tests/) servent à vérifier le site et à produire la documentation. Le dépôt ne contient pas de serveur de données ni de générateur de l’application.
+**Repère ATL-003 · alpha-0.25.0.1**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
 
 **Attention à l’ordre des données.** Au démarrage, chaque fiche reçoit son numéro depuis sa position dans le tableau `docs`. Des tableaux parallèles attribuent les universités, les séjours et les scénarios. Trier les données sources pour modifier l’affichage pourrait associer une note, un PDF ou une expérience au mauvais doctorat. Trier une copie destinée à la vue et vérifier la correspondance des quinze identifiants.
+
+## Assemblage
+
+[Le modèle](_src/atlas.html.in) définit l’ordre des inclusions et porte la version. Le script [assembler.py](assembler.py) y insère les fichiers référencés sous `_src/` dans l’ordre du document, en une passe. Les données JSON sont sérialisées de manière déterministe. Aucun JavaScript n’est exécuté pendant la construction. Python 3.10 ou plus récent suffit.
+
+1. Depuis la racine, exécuter `python assembler.py` pour contrôler la copie initiale. En cas d’écart, examiner le diff de `index.html` et reporter dans les sources toute modification à conserver.
+2. Modifier les sources concernées. Pour ajouter un bloc, reprendre la syntaxe d’un emplacement voisin dans le modèle. Chaque fichier JS, CSS, JSON ou HTML de ce répertoire doit apparaître une seule fois. L’ordre conserve les déclarations, les écouteurs, la priorité des styles et l’initialisation finale.
+3. Exécuter `python assembler.py --write`. La commande prépare la sortie en mémoire et remplace le HTML en une seule opération. Le mode sans option contrôle l’identité exacte sans écrire. L’assembleur ne modifie aucun fichier source.
+4. Mettre à jour la documentation et lancer `python tests/catalogue.py --write` puis la [recette](TESTS.md). Versionner ensemble les sources, le HTML reconstruit, le catalogue, la documentation et les tests. Pages sert la racine du dépôt. Le navigateur n’a besoin d’aucun fichier dans `_src`.
+
+| Où intervenir | Responsabilité |
+|---|---|
+| [Données](_src/donnees/) | Doctorats, index, géographie et catalogue. Conserver l’ordre des DC. |
+| [Commun](_src/commun/) | Accueil, illustrations communes, aide, menu, routage, historique, passerelles et styles partagés. |
+| [Modules](_src/modules/) | Dossiers par domaine. Plusieurs destinations peuvent partager un même domaine. |
+| [PDF.js](_src/pdfjs/) | Moteur déjà embarqué et licence. Conserver les charges encodées intactes. |
+
+### Premier module détaillé · Reviewer 2
+
+| Modifier | Fichier |
+|---|---|
+| Manuscrits fictifs, rapports et répliques | [manuscrits.js](_src/modules/reviewer/manuscrits.js) |
+| Chargement, validation et écriture des réponses locales | [stockage.js](_src/modules/reviewer/stockage.js) |
+| Décisions, étapes et état d’avancement | [decisions.js](_src/modules/reviewer/decisions.js) |
+| Fragments, contrôles d’accès aux étapes et Retour | [navigation.js](_src/modules/reviewer/navigation.js) |
+| Texte du bilan | [bilan.js](_src/modules/reviewer/bilan.js) |
+| Scène SVG et personnage | [illustration.js](_src/modules/reviewer/illustration.js) |
+| Écrans, carnet et exercice SQL | [vues.js](_src/modules/reviewer/vues.js) |
+| Interactions et copie | [actions.js](_src/modules/reviewer/actions.js) |
+| Présentation et animations | [style.css](_src/modules/reviewer/style.css) |
+
+La séparation est physique. Les fragments restent dans la portée commune du même script. Par exemple, [historique.js](_src/commun/historique.js) conserve la position et [passerelles.js](_src/commun/passerelles.js) relie les fiches à l’atelier. L’ordre et ces dépendances demeurent importants. Pour annuler une modification, restaurer les sources concernées puis réassembler et retester. Pour reconstituer intégralement ATL-002, utiliser sa révision dans une copie séparée suivant [la recette](TESTS.md).
 
 ## Lire le fichier sans se perdre
 
@@ -17,7 +49,7 @@ Chercher les symboles ci-dessous avec la recherche dans le fichier. Éviter de c
 
 ## Source du catalogue
 
-Le bloc JSON associé à `const catalogueAtlas=` reste embarqué dans le fichier autonome. Il n’y a aucun téléchargement de données à l’ouverture. Le lien du guide externe se trouve dans `help`. Les identifiants de destination restent stables quand un libellé évolue. Un usage appartient à une seule destination, sous la forme `destination.usage`.
+Le [catalogue source](_src/donnees/catalogue.json) associé à `const catalogueAtlas=` reste embarqué dans le fichier autonome. Il n’y a aucun téléchargement de données à l’ouverture. Le lien du guide externe se trouve dans `help`. Les identifiants de destination restent stables quand un libellé évolue. Un usage appartient à une seule destination, sous la forme `destination.usage`.
 
 - **groupes** · L’ordre du tableau fixe celui des rubriques. Les couleurs et icônes sont conservées.
 - **destinations** · L’ordre à l’intérieur de chaque groupe fixe celui de ses accès. `hors-menu` exclut les cinq destinations transversales de la projection. Le couple `action` et `valeur` distingue les vues. Le fragment indique un exemple d’adresse et peut être vide ou partagé.

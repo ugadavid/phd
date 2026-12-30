@@ -1,0 +1,65 @@
+/* Quatre portes d’entrée, une seule liste sur petit écran */
+header .wrap{position:relative;height:74px;justify-content:space-between}
+#nav,#gdList,.gdGroup{display:flex;align-items:center;height:100%}
+#gdList{gap:clamp(6px,1.35vw,22px)}
+.gdGroup{position:relative}
+.gdTrigger{position:relative;gap:7px;min-height:44px;padding:0 10px;font-size:.95rem;color:#354f69;white-space:nowrap}
+.gdTrigger .ico:first-child{color:var(--gdInk)}
+.gdTrigger .ico:last-child{width:15px;transition:transform .16s}
+.gdTrigger[aria-expanded=true] .ico:last-child{transform:rotate(180deg)}
+.gdGroup:has([aria-current]) .gdTrigger{color:var(--gdInk)}
+.gdGroup:has([aria-current]):after{content:'';position:absolute;inset:auto 8px 0;height:3px;background:var(--gdInk);border-radius:4px}
+.gdTrigger:hover,.gdTrigger[aria-expanded=true]{color:var(--gdInk);background:var(--gdTint)}
+.gdItems{position:absolute;z-index:101;top:calc(100% - 3px);left:0;width:355px;background:white;border-radius:16px;border:1px solid #d5e0eb;box-shadow:0 14px 34px #10375c26,0 3px 8px #183e5d0b;padding:9px;max-height:calc(100vh - 82px);max-height:calc(100dvh - 82px);overflow:auto;overscroll-behavior:contain}
+.gdGroup:nth-child(n+3) .gdItems{left:auto;right:0}
+.gdLink{width:100%;text-align:left;justify-content:flex-start;gap:12px;color:#153753;font-size:.95rem;padding:11px 10px;line-height:1.28;min-height:46px}
+.gdLink small{display:block;color:#50657b;margin-top:3px;font-size:.81rem;font-weight:400}
+.gdPic{width:39px;height:39px;display:grid;place-items:center;flex:none;border-radius:12px;background:var(--gdTint);color:var(--gdInk)}
+.gdLink[data-act=film] .gdPic{background:#fff1df}
+.gdLink[aria-current]{background:var(--gdTint);color:var(--gdInk)}
+.gdLink[aria-current] .gdPic,.gdLink:hover .gdPic,.gdLink:focus-visible .gdPic{background:white}
+.gdLink:hover,.gdLink:focus-visible{background:var(--gdTint);color:var(--gdInk)}
+.gdLink:focus-visible{outline-offset:-2px}
+.gdCount{margin-left:auto;border-radius:8px;min-width:24px;padding:4px;text-align:center;color:var(--gdInk);background:var(--gdTint);font-size:.8rem}
+.gdLink:is([aria-current],:hover) .gdCount{background:white}
+@media(min-width:931px) and (max-width:1180px){
+ header .wrap{width:96%}#gdList{gap:3px}.gdTrigger{gap:5px;font-size:.9rem;padding-inline:7px}
+}
+@media(min-width:931px) and (max-width:1040px){
+ .gdTrigger .ico:first-child{display:none}
+ .gdGroup:nth-child(2) .gdItems{left:-12px}
+}
+@media(max-width:930px){
+ header .wrap{height:62px;width:94%;gap:8px}
+ header .brand{margin-right:auto}
+ #nav{--gdInk:#185384;--gdTint:#e7f2fc}
+ #nav .gdTrigger{background:var(--gdTint);color:var(--gdInk)}
+ #gdList{position:absolute;z-index:101;inset:calc(100% - 2px) 0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:8px 18px;height:auto;max-height:calc(100vh - 70px);max-height:calc(100dvh - 70px);overflow:auto;overscroll-behavior:contain;background:white;padding:10px 12px 14px;border:1px solid #d5e0eb;border-radius:15px;box-shadow:0 15px 34px #10375c2b}
+ .gdGroup{display:block;height:auto}
+ .gdGroup:after,.gdLink small{display:none}
+ .gdItems{position:static;width:auto;max-height:none;box-shadow:none;padding:0;border:none;overflow:visible}
+ .gdGroup h2{color:var(--gdInk);font:700 .74rem/1.4 'Segoe UI',Arial,sans-serif;letter-spacing:1.3px;text-transform:uppercase;padding:7px 8px 4px}
+ .gdPic{width:31px;height:31px;border-radius:9px}.gdPic .ico{width:17px}
+ .gdLink{min-height:44px;padding:6px;gap:10px;font-size:.91rem}
+ #apply,#help{min-height:44px}
+}
+@media(max-width:680px){
+ #gdList{grid-template-columns:1fr;width:min(385px,100%);left:auto}
+ .gdGroup+.gdGroup{border-top:1px solid #e6ecf2;padding-top:5px}
+ header .wrap,.gdTrigger,header .row{gap:5px}
+}
+@media(max-width:450px){
+ header .wrap{width:96%}
+ header .brand{font-size:.92rem;letter-spacing:1px}
+ header .brand svg{width:26px}
+ header .gdTrigger{font-size:.89rem}
+ header #apply{font-size:.86rem;padding-inline:9px}
+ header #help{width:36px}
+}
+@media(prefers-reduced-motion:reduce){.gdTrigger .ico:last-child{transition:none}}
+@media(max-width:375px){
+ header .brand{width:40px;font-size:0;gap:0}
+ header .brand svg{width:32px}
+}
+#nav>.gdTrigger[aria-expanded=true] .ico:first-child,#nav>.gdTrigger[aria-expanded=false] .ico:last-child{display:none}
+#nav>.gdTrigger .ico:last-child{width:19px;transform:none}

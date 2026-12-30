@@ -1,0 +1,122 @@
+/* Le détective scientifique */
+.iqWrap{max-width:1180px;--paper:#fffaf0;--rust:#923e1c;--navy:#133655}
+.iqWrap :is(button,summary){cursor:pointer}
+.iqWrap button:disabled{opacity:.64;cursor:default}
+.iqWrap :is(button,summary):focus-visible{outline:3px solid #006ab3;outline-offset:3px}
+.iqWrap .solid{background:#086961;padding:11px 18px;font-size:.95rem}
+.iqLine,.iqTab,.iqPick,.iqFolder{display:flex;align-items:center;gap:10px}
+.iqLine{justify-content:space-between;flex-wrap:wrap}
+.iqCover{display:grid;grid-template-columns:55% 45%;background:var(--paper);border-color:#e4d7bf;box-shadow:0 6px 12px #163c5610;isolation:isolate}
+.iqIntro{padding:clamp(22px,2.1vw,30px) clamp(22px,2.6vw,36px);align-self:center}
+.iqStamp{display:inline-block;transform:rotate(-4deg);font:700 .78rem/1.1 'Courier New',monospace;text-transform:uppercase;letter-spacing:.1em;color:var(--rust);border:3px double #b96845;border-radius:4px;padding:4px 8px}
+.iqIntro h2{font-size:clamp(2rem,2.9vw,2.55rem);max-width:24ch;margin:12px 0}
+.iqIntro p{font:400 1.12rem/1.45 Georgia,serif;color:#334859;margin:0 0 20px}
+.iqFiction,.iqWrap small,.iqWrap #iqReady{font-size:.84rem;font-weight:550;color:#4b6170}
+.iqFiction{margin-left:3px}
+.iqPicture{display:block;position:relative;width:100%;height:100%;min-height:0;border:0;padding:0;border-radius:0;background:linear-gradient(#0e2e4a 50%,#98513b 50%);overflow:hidden}
+.iqPicture:focus-visible{outline-offset:-5px!important;outline-color:#ffdc81!important}
+.iqPicture:hover{background:linear-gradient(#0e2e4a 50%,#98513b 50%)}
+.iqArt{width:100%;height:auto;display:block}
+.iqAir{animation:vtRide 5s ease-in-out infinite}
+.iqTail{transform-origin:-51px 67px;animation:iqSwing 4.7s ease-in-out infinite}
+.iqEyes{transform-origin:0 -47px;animation:iqBlink 5.3s infinite}
+.iqPicture:hover .iqTail{animation-duration:1.6s}
+@keyframes iqSwing{0%,55%,100%{transform:rotate(0)}70%{transform:rotate(8deg)}80%{transform:rotate(-6deg)}}
+@keyframes iqBlink{0%,62%,66%,73%,77%,100%{transform:scaleY(1)}64%,75%{transform:scaleY(.07)}}
+@media(prefers-reduced-motion:reduce){.iqTail,.iqEyes,.iqAir{animation:none}}
+.iqBody{scroll-margin:14px;outline:none}
+.iqTabs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;padding:21px 0 14px}
+.iqTab{font-size:.98rem;background:white;border:1px solid #c9dce9;border-radius:13px;color:var(--navy);padding:11px 13px;justify-content:flex-start}
+.iqTab b,.iqPick b{border-radius:8px;display:grid;place-items:center;min-width:32px;height:32px;font:700 1rem Georgia,serif;color:#93421c;background:#ffedd4}
+.iqTab .ico{width:26px;height:26px}
+.iqTab small{font-size:.76rem;margin-left:auto}
+.iqWrap :is(.iqTab,.iqPick,.iqFolder):not(:disabled):hover{background:#fefaed;border-color:#c58747}
+.iqWrap .iqTab[aria-pressed=true]:enabled{background:#173e60;border-color:#173e60;color:white;box-shadow:inset 0 -4px #f49150}
+.iqTab[aria-pressed=true] small{color:#ffdc96}
+.iqSplit{display:grid;grid-template-columns:minmax(0,1.9fr) minmax(0,1fr);align-items:start;gap:17px}
+.iqEvidence,.iqMemo,.iqHints,.iqArchive{padding:clamp(20px,2vw,30px);border:1px solid var(--edge);background:white;border-radius:18px}
+.iqEvidence h2{font-size:1.95rem;margin-bottom:16px}
+.iqEvidence p{margin:12px 0}
+.iqEvidence blockquote{margin:15px 0;padding:12px 17px;border-left:3px solid #d87b42;background:#fffbf3;font:1.23rem/1.46 Georgia,serif;color:var(--navy)}
+.iqSide{display:grid;gap:13px}
+.iqHints{background:#e8f4f3;border-color:#c5e1df;color:#075e57}
+.iqHints .iqLine b{font:1.42rem Georgia,serif}
+.iqHints .iqLine span{font-size:.82rem}
+.iqHints ol{padding-left:22px;line-height:1.5}
+.iqHints li{margin:9px 0}
+.iqHints p{font:italic 1.1rem/1.48 Georgia,serif;color:#174e4e;margin:12px 0 15px}
+.iqHints .outline{color:#075e57;border-color:#97c6c0}
+.iqMemo p{margin:6px 0 13px}
+.iqPlot{display:grid;gap:16px;font-size:.95rem;margin:20px 0}
+.iqPlot .iqLine{flex-wrap:nowrap;align-items:end}
+.iqPlot .iqLine b{font-size:1.13rem}
+.iqRail{height:13px;background:#e8f0f7;border-radius:10px;margin-top:6px}
+.iqRail div{height:100%;border-radius:10px;background:#306394}
+.iqPlot>div:nth-child(even) .iqRail div{background:#008378}
+.iqLog{padding:12px 17px;background:#fffbef;border:1px solid #f3e4c7;border-radius:8px}
+.iqLog p{font:1rem/1.56 ui-monospace,Consolas,monospace;color:#344457;padding-bottom:5px;border-bottom:1px dashed #dccbae}
+.iqBottom{border-top:1px solid #e1e9ee;margin-top:18px;padding-top:18px}
+.iqBottom .outline[aria-pressed=true]{color:#05625d;background:#e4f6ef;border-color:#1c8b80}
+.iqEvidence fieldset{border:0;padding:0;margin:20px 0;min-width:0}
+.iqEvidence legend{padding:0;font-weight:700;line-height:1.4}
+.iqPick{width:100%;text-align:left;justify-content:flex-start;font-weight:500;line-height:1.38;background:white;border:1px solid #cbdde8;border-radius:12px;padding:10px 13px;margin-top:7px;color:var(--navy)}
+.iqPick b{color:#1e4e75;background:#e8f2f9}
+.iqWrap .iqPick[aria-pressed=true]:enabled{border-color:#168079;color:#0c5d56;background:#edf9f7;box-shadow:inset 3px 0 #168079}
+.iqPick[aria-pressed=true] b{color:white;background:#09675e}
+.iqResult{border-left:4px solid #168079;background:#f0f8f6;padding:13px 15px;margin-top:9px;color:#0e625b}
+.iqResult p{margin:4px 0 0}
+.iqMiss{border-color:#d97c39;color:#8a401f;background:#fff8ee}
+.iqEvidence summary{color:#165387;padding:14px 0 4px}
+.iqWrap .iqFoot{font-size:.86rem}
+.iqShelf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 13px;padding:10px 0}
+.iqFolder{position:relative;flex-direction:column;align-items:stretch;background:var(--paper);border:1px solid #e1cba5;border-radius:0 15px 15px 15px;text-align:left;color:#81401f;padding:17px;font-size:.85rem;line-height:1.4}
+.iqFolder:before{content:'';position:absolute;top:-8px;left:-1px;width:33%;height:8px;border-radius:7px 12px 0 0;background:#e1cba5}
+.iqFolder strong{font:1.35rem/1.16 Georgia,serif;color:var(--navy);margin-bottom:auto}
+.iqSolved{background:#ecf7f5;border-color:#8bbfb8;color:#005d58}
+.iqSolved:before{background:#8bbfb8}
+.iqWrap .iqAlert,#iqMsg:not(:empty){border-radius:10px;padding:14px;background:#ffefcf;color:#7a311b}
+#iqMsg textarea{width:100%;height:140px}
+@media(max-width:1120px){
+ .iqTab{display:grid;grid-template-columns:auto 1fr;gap:1px 9px;text-align:left}
+ .iqTab b,.iqTab .ico{grid-row:span 2}.iqTab small{margin:0}
+ .iqIntro h2{font-size:1.95rem}.iqIntro p{font-size:1.05rem}
+ .iqIntro{padding:18px}
+}
+@media(max-width:905px){
+ .iqCover{grid-template-columns:1fr 1fr}.iqIntro h2{font-size:1.72rem}
+ .iqIntro p{font-size:1rem;margin-bottom:12px}
+ .iqSplit{grid-template-columns:minmax(0,1.6fr) minmax(0,1fr)}
+ .iqShelf{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .iqTab{font-size:.86rem;padding:10px;gap:2px 6px}
+}
+@media(max-width:760px){
+ .iqCover{display:flex;flex-direction:column-reverse}
+ .iqIntro{width:100%}.iqIntro h2{font-size:1.9rem}
+ .iqPicture{height:auto}.iqArt{max-height:300px}
+ .iqSplit{display:flex;flex-direction:column}
+ .iqSide,.iqEvidence{width:100%}
+ .iqTabs{gap:5px;padding-top:12px}
+ .iqTab{display:flex;flex-direction:column;font-size:.82rem;gap:4px;text-align:center;padding:8px 3px}
+ .iqTab .ico{height:32px}
+ .iqWrap .vtHead h1{font-size:1.95rem}
+ .iqEvidence h2{font-size:1.6rem}
+ .iqEvidence blockquote{font-size:1.12rem}
+ .iqLog p{font-size:.9rem}
+}
+@media(max-width:500px){
+ .iqTabs{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .iqTab{display:grid;gap:2px 6px;text-align:left;padding:7px 6px;font-size:.8rem}
+ .iqTab b,.iqTab .ico{min-width:24px;width:24px;height:28px;font-size:.85rem}
+ .iqTab small{font-size:.73rem}
+ .iqShelf{grid-template-columns:1fr}
+ .iqWrap .vtHead button{padding:8px;font-size:.83rem}
+ .iqEvidence{padding:16px}
+ .iqEvidence .iqBottom button{width:100%}
+ .iqStamp{font-size:.66rem}
+}
+
+.iqTakes{display:grid;gap:8px;margin:12px 0}
+.iqTakes details{background:#fffbef;border:1px solid #e8d8ba;border-radius:12px}
+.iqTakes summary{padding:12px 15px;color:#764025;font:700 1rem ui-monospace,Consolas,monospace}
+.iqTakes details div{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:6px 15px 15px;color:#274761}
+.iqPlot small{text-align:right}
