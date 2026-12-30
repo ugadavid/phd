@@ -14,8 +14,8 @@ import tempfile
 import time
 
 ROOT = Path(__file__).resolve().parents[1]
-REFERENCE = 'c22ec07015ac3e6877ca34d8261151a0a817cbdd'
-DIGEST = '26f1a52269cb78db962ebfc4f74f1361e5aebf9c7ec2dc5b0a98f5d1cf1e8da4'
+REFERENCE = 'afcc52eab6f1e26733c0f8fae7edba05f7e72584'
+DIGEST = 'a49b38945656043842d152867a85af580c3ee9c4d0c019379a89d8958ea2891d'
 SUITES = {
     'reprise': 'Assemblage, guides, catalogue et compteur',
     'assemblage': 'Reconstruction et erreurs simulées',
@@ -28,6 +28,7 @@ SUITES = {
     'coulisses': 'Visibilité, coupures et rétablissement',
     'profils': 'Modèles, JSON et liens de partage',
     'apercu': 'Cadre isolé et dépendances',
+    'vitrine': 'Menu public, export, repli et intégrale',
     'visite': 'Sept étapes, détours et isolation de l’invitation',
 }
 
@@ -53,7 +54,7 @@ def execute(name, out, ref):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--reference', type=Path, help='index.html original du jalon ATL-008')
+    parser.add_argument('--reference', type=Path, help='index.html original du jalon ATL-009')
     parser.add_argument('--sortie', type=Path, help='Nouveau dossier local, hors du dépôt')
     parser.add_argument('--jobs', choices=(1, 2), type=int, default=1)
     args = parser.parse_args()
@@ -78,7 +79,7 @@ def main():
         raw = args.reference.read_bytes() if args.reference else subprocess.check_output(
             ['git', 'show', REFERENCE+':index.html'], cwd=ROOT)
     except (OSError, subprocess.CalledProcessError):
-        parser.error('Référence ATL-008 absente. Fournir son fichier original avec --reference.')
+        parser.error('Référence ATL-009 absente. Fournir son fichier original avec --reference.')
     if sha256(raw).hexdigest() != DIGEST:
         parser.error('Empreinte de référence incorrecte. Aucun lancement de ce fichier.')
     with tempfile.TemporaryDirectory() as tmp:

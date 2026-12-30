@@ -40,7 +40,7 @@ function prCard(){
  </div>
  <div id="prStatus" role="status" class="${prError?'prError':''}">${esc(prNotice)}</div>
  <div class="prBottom"><span>${prGuest?'Pour cette visite seulement':'Dans ce navigateur'}<small>${coCount(coActive,coShown)} entrées actives</small></span>
- ${prBtn('Apply',prGuest?'Utiliser pour la visite':'Utiliser comme menu par défaut','','coSecondary',prEncode(prDraft)===prEncode(coActive)?'disabled':'')}</div>
+ ${prBtn('Apply',prGuest?'Utiliser pour la visite':coPublicWeb?'Utiliser jusqu’au rechargement':'Utiliser comme menu par défaut','','coSecondary',prEncode(prDraft)===prEncode(coActive)?'disabled':'')}</div>
  </section>`
 }
 function prRender(focus=''){
@@ -75,12 +75,16 @@ function prEdit(){
  coQ=coGroup=coFilter='';coPreview='menu';coCat=false;
  setAtlas('coulisses');finishWalk();$('#coTitle').focus({preventScroll:true})
 }
-function prExport(){
- const file=prEntry(prTitleText()),blob=new Blob([JSON.stringify(file,null,2)+'\n'],{type:'application/json'});
+function prDownload(file,filename){
+ const blob=new Blob([JSON.stringify(file,null,2)+'\n'],{type:'application/json'});
  const a=document.createElement('a');a.href=URL.createObjectURL(blob);
- a.download='atlas-'+(norm(file.nom).replaceAll(' ','-')||'profil')+'.json';
- a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6000);
- prMessage('Fichier préparé · '+a.download)
+ a.download=filename;
+ a.click();setTimeout(()=>URL.revokeObjectURL(a.href),6000)
+}
+function prExport(){
+ const file=prEntry(prTitleText()),filename='atlas-'+(norm(file.nom).replaceAll(' ','-')||'profil')+'.json';
+ prDownload(file,filename);
+ prMessage('Fichier préparé · '+filename)
 }
 async function prAction(a,el){
  const k=el.dataset.key;

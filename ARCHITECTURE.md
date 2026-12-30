@@ -1,6 +1,6 @@
 # Carte technique de l’Atlas
 
-**Repère ATL-009 · alpha-0.30.0.1**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
+**Repère ATL-010 · alpha-0.31.0.0**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
 
 **Attention à l’ordre des données.** Au démarrage, chaque fiche reçoit son numéro depuis sa position dans le tableau `docs`. Des tableaux parallèles attribuent les universités, les séjours et les scénarios. Trier les données sources pour modifier l’affichage pourrait associer une note, un PDF ou une expérience au mauvais doctorat. Trier une copie destinée à la vue et vérifier la correspondance des quinze identifiants.
 
@@ -27,6 +27,12 @@
 [Interface](_src/modules/coulisses/apercu.js) vérifie la fenêtre émettrice des messages, relit la taille du menu calculé et affiche l’étape. Les boutons de parcours utilisent `stepTo` et `replay` sans ajouter de navigation à l’historique de l’hôte. Un changement de largeur conserve la fenêtre. Un changement de scénario la remplace. La fermeture détruit fenêtre, observateur et minuterie. [Style](_src/modules/coulisses/apercu.css) et [illustration](_src/modules/coulisses/moniteurs.js) suivent les deux formats.
 
 [Analyse](_src/modules/coulisses/dependances.js) dérive du catalogue les prérequis, les liens facultatifs, les écarts et les passerelles applicables au DC. Les outils suspendus gardent leur réglage. Le lecteur suit automatiquement Mes PDF. Les réparations sont locales au dialogue, avec une pile d’annulation. Le transfert réutilise le brouillon des Coulisses ou du profil. Aucune écriture directe du menu actif. Tester tout nouveau prérequis et vérifier les deux variantes de liens fermés.
+
+### Vitrine publique · ATL-010
+
+[Chargement et export](_src/modules/coulisses/vitrine.js) · Sur HTTP(S) hors invitation, `coLaunch` attend la lecture de [atlas-public.json](atlas-public.json) avant le menu, le rendu et la navigation. Requête relative de même origine, sans identifiants, sans référent, sans redirection et avec `cache: no-store`. Délai de 2,5 s et validation par `prParse` (format v1, 8 Kio, accès et départ). En cas d’échec, repli sur le modèle universitaire embarqué. Aucun changement de page interne ne redemande le fichier. Les caches de diffusion peuvent retarder une mise à jour.
+
+`coActive` reprend les accès publiés et les exclusions ADN du navigateur. Le dernier menu personnel différent est récupérable via `coLast`. Ni la prévisualisation, ni les profils explicites, ni la visite guidée, ni `file:` ne dépendent du JSON public. Un fragment explicite prime sur le départ fourni. L’export des Coulisses utilise `prEncode(coDraft)`, un nom constant et un départ vide. Le téléchargement ne provoque aucune écriture distante.
 
 ### Profils et partage
 
@@ -85,11 +91,11 @@ Le fragment `#visite` ou `#visite-2` à `#visite-7` sans modèle initialise le p
 
 [Le lanceur](tests/recette.py) regroupe les scripts en sous-processus depuis la racine. [La matrice](tests/parcours.py) parcourt les identifiants du catalogue et observe les commandes dans l’arbre d’accessibilité Chromium. [Données et clavier](tests/donnees.py) vérifie les renvois et ouvre un PDF de test produit en mémoire. [Comparaison](tests/visuel.py) reçoit deux fichiers et utilise les mêmes conditions d’affichage.
 
-Le [générateur](tests/bulletin.py) vérifie la réussite des douze suites, la référence, les deux listes ordonnées et l’empreinte du HTML. Il assemble [le modèle](tests/bulletin.html.in) et les descriptions relues des gestes dans `recette.html`. Il vérifie le rendu avant écriture. Aucun journal, chemin local, brouillon ou document de test n’entre dans cette page publique. F1 pointe vers l’adresse Pages pour que la copie autonome continue de fonctionner seule. Le bulletin conserve le même pixel unique par chargement et ne relance aucun appel sur filtrage.
+Le [générateur](tests/bulletin.py) vérifie la réussite des treize suites, la référence, les deux listes ordonnées et l’empreinte du HTML. Il assemble [le modèle](tests/bulletin.html.in) et les descriptions relues des gestes dans `recette.html`. Il vérifie le rendu avant écriture. Aucun journal, chemin local, brouillon ou document de test n’entre dans cette page publique. F1 pointe vers l’adresse Pages pour que la copie autonome continue de fonctionner seule. Le bulletin conserve le même pixel unique par chargement et ne relance aucun appel sur filtrage.
 
 ## Source du catalogue
 
-Le [catalogue source](_src/donnees/catalogue.json) associé à `const catalogueAtlas=` reste embarqué dans le fichier autonome. Il n’y a aucun téléchargement de données à l’ouverture. Le lien du guide externe se trouve dans `help`. Les identifiants de destination restent stables quand un libellé évolue. Un usage appartient à une seule destination, sous la forme `destination.usage`.
+Le [catalogue source](_src/donnees/catalogue.json) associé à `const catalogueAtlas=` reste embarqué dans le fichier autonome. Le catalogue ne nécessite aucun téléchargement séparé. Le lien du guide externe se trouve dans `help`. Les identifiants de destination restent stables quand un libellé évolue. Un usage appartient à une seule destination, sous la forme `destination.usage`.
 
 - **groupes** · L’ordre du tableau fixe celui des rubriques. Les couleurs et icônes sont conservées.
 - **destinations** · L’ordre à l’intérieur de chaque groupe fixe celui de ses accès. `hors-menu` exclut les neuf destinations transversales de la projection. Le couple `action` et `valeur` distingue les vues. Le fragment indique un exemple d’adresse et peut être vide ou partagé.

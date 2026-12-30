@@ -17,6 +17,10 @@ def exercise(browser, url, width):
         req = route.request
         if req.url.split('#')[0] == url:
             return route.continue_()
+        if req.url == url+'atlas-public.json':
+            # Pour les six prérequis, partir de la vitrine à 33 entrées.
+            return route.fulfill(json={'format':'hodace.presentation.v1', 'nom':'Test',
+                                       'depart':'', 'selection':'integral'})
         requests.append((req.url, req.headers.get('referer')))
         route.abort()
 

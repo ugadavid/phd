@@ -46,7 +46,7 @@
 <footer><div class="wrap"><span>Atlas indépendant · HODACE 2027 · Sources consultées le 28 décembre 2026</span><a href="https://www.hodace-msca-dn.eu/call-applications" target="_blank" rel="noopener">Université Grenoble Alpes · Appel HODACE</a></div></footer>
 <dialog id="modal" aria-labelledby="modalTitle"></dialog><div class="toast" role="status"></div>
 {{@pdfjs/licence.html}}
-<script>const docs={{@donnees/doctorats.json}}, $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],call="https://www.hodace-msca-dn.eu/call-applications",version="alpha-0.30.0.1";
+<script>const docs={{@donnees/doctorats.json}}, $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],call="https://www.hodace-msca-dn.eu/call-applications",version="alpha-0.31.0.0";
 {{@modules/coulisses/cadre.js}}
 {{@modules/coulisses/visite.js}}
 {{@donnees/index-pages.js}}
@@ -154,6 +154,7 @@ const catalogueAtlas={{@donnees/catalogue.json}};
 {{@modules/coulisses/tableau.js}}
 const prConfig={{@donnees/profils.json}};
 {{@modules/coulisses/partage.js}}
+{{@modules/coulisses/vitrine.js}}
 {{@modules/coulisses/facteur.js}}
 {{@modules/coulisses/profils.js}}
 {{@modules/coulisses/moniteurs.js}}
@@ -167,7 +168,9 @@ const prConfig={{@donnees/profils.json}};
 {{@modules/encyclopedie/guide.js}}
 {{@commun/menu.js}}
 
+coLaunch(()=>{
 prBanner();coRefresh();render();startWalk();bootLibrary().then(()=>{if(steps[at]?.pane==='lecture'||steps[at]?.pane==='biblio')replay(steps[at]);else paintWalk()});
+});
 </script>
 <!-- Y a quelqu’un ? · Conserver cet unique pixel de l’Atlas hors du rendu dynamique, sans relance lors des changements d’écran. -->
 <img hidden aria-hidden="true" fetchpriority="low" src="https://passage.skys.fr/p.php?p=f329ee7fd180f20cc274ef5cfa2e33b6" width="1" height="1" alt="" referrerpolicy="no-referrer">

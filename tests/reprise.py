@@ -50,7 +50,7 @@ def main():
     require(sum(len(d["keywords"]) for d in docs) == 79, "Index de 79 pages")
     verify()
     require(re.findall(r"^\| \*\*(ATL-\d{3}) ·", guides["ROADMAP"], re.M)
-            == [f"ATL-{i:03d}" for i in range(1, 10)], "Missions ATL-001 à 009")
+            == [f"ATL-{i:03d}" for i in range(1, 11)], "Missions ATL-001 à 010")
     changes = re.findall(r"/phd/commit/([a-f0-9]{40})\)", guides["CHANGELOG"])
     require(len(set(changes)) >= 33, "Historique initial incomplet")
     pixel = "https://passage.skys.fr/p.php?p=f329ee7fd180f20cc274ef5cfa2e33b6"
@@ -63,7 +63,7 @@ def main():
             and img.get("width") == img.get("height") == "1"
             and pixel in html.rsplit("</script>", 1)[-1], "Attributs et position du pixel")
     print(f"{versions[0]} · {len(guides)} documents, liens locaux, 15 DC, 79 pages, "
-          "33 accès, 9 missions, historique et pixel OK")
+          "33 accès, 10 missions, historique et pixel OK")
 
 
 if __name__ == "__main__":

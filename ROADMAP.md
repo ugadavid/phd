@@ -1,8 +1,8 @@
 # Feuille de route de l’Atlas
 
-**30 décembre 2026 · référence alpha-0.30.0.1**. ATL-001, ATL-002, [ATL-003](missions/ATL-003.md), [ATL-004](missions/ATL-004.md), [ATL-005](missions/ATL-005.md), [ATL-006](missions/ATL-006.md), [ATL-007](missions/ATL-007.md), [ATL-008](missions/ATL-008.md) et [ATL-009](missions/ATL-009.md) sont réalisées. Chaque GO Atlas inclut désormais le déploiement après essais réussis selon [AGENTS.md](AGENTS.md).
+**30 décembre 2026 · référence alpha-0.31.0.0**. ATL-001, ATL-002, [ATL-003](missions/ATL-003.md), [ATL-004](missions/ATL-004.md), [ATL-005](missions/ATL-005.md), [ATL-006](missions/ATL-006.md), [ATL-007](missions/ATL-007.md), [ATL-008](missions/ATL-008.md), [ATL-009](missions/ATL-009.md) et [ATL-010](missions/ATL-010.md) sont réalisées. Chaque GO Atlas inclut désormais le déploiement après essais réussis selon [AGENTS.md](AGENTS.md).
 
-## Les neuf missions
+## Les dix missions
 
 | Mission | But et livrable | Critère de fin envisagé |
 |---|---|---|
@@ -15,6 +15,7 @@
 | **ATL-007 · Prévisualisation et dépendances** | Prévisualiser le menu, les fiches et les transitions sur ordinateur et mobile. Expliquer les conflits avant application. | Une destination indisponible est signalée, ses entrées sont traitées et la configuration précédente reste récupérable. |
 | **ATL-008 · Démonstration universitaire** | Préparer une visite courte, progressive et reproductible avec sept expériences. | Une personne extérieure peut suivre les sept étapes sans préparation de ses données, puis explorer le reste sur invitation. |
 | **ATL-009 · Recette générale** | Étendre les contrôles d’ATL-001 à toutes les expériences, aux profils, aux données, à l’accessibilité et aux régressions visuelles. | Relancer la recette depuis une copie neuve, identifier le parcours en échec et conserver le bilan de version. |
+| **ATL-010 · La vitrine publique** | Piloter l’adresse courte avec le JSON exporté des Coulisses. | Sept entrées initiales, intégrale sur invitation, repli et changement du fichier seul. |
 
 ## Une source commune pour le guide et les commandes
 
@@ -59,9 +60,9 @@ Contrôles distincts livrés pour activation, présence dans le menu et présenc
 | Atlas intégral | Toutes les fonctions livrées |
 | Atelier | Outils publics de conception, de vérification et de simulation |
 
-**[Diffusion livrée](missions/ATL-006.md)** · Les modèles, les sélections et l’ouverture temporaire sont accessibles dans [Profils et partage](https://ugadavid.github.io/phd/#profils). Priorité au lien, puis au menu local, puis au défaut publié. La visite part d’un état vierge. La démonstration guidée reste à préparer.
+**[Diffusion livrée](missions/ATL-006.md)** · Les modèles, les sélections et l’ouverture temporaire sont accessibles dans [Profils et partage](https://ugadavid.github.io/phd/#profils). La visite sur invitation part d’un état vierge. Le lien explicite prime sur la vitrine. La démonstration guidée a été livrée avec ATL-008.
 
-Une API PHP hébergée séparément reste une option si une administration commune en temps réel devient nécessaire. Une URL non annoncée ou un contenu masqué sur le site public reste accessible. Décider séparément de l’hébergement et de l’authentification de toute commande privilégiée. Ne jamais embarquer de jeton d’écriture dans le navigateur public.
+**[Vitrine livrée](missions/ATL-010.md)** · Le fichier statique exporté par les Coulisses pilote l’adresse courte. L’administration OVH reste reportée, sans mission ouverte. Une API PHP hébergée séparément reste une option si une administration commune en temps réel devient nécessaire. Une URL non annoncée ou un contenu masqué sur le site public reste accessible. Décider séparément de l’hébergement et de l’authentification de toute commande privilégiée. Ne jamais embarquer de jeton d’écriture dans le navigateur public.
 
 ## Les sept étapes de la visite universitaire
 
@@ -77,7 +78,7 @@ Final facultatif, ouvrir la prévisualisation des Coulisses et passer à l’Atl
 
 ## Contrôles de livraison
 
-[Recette générale](missions/ATL-009.md) · [Procédure](TESTS.md) · [Bulletin de recette du Pr. Miaou](https://ugadavid.github.io/phd/recette.html). Les neuf missions sont closes. Une nouvelle destination demande désormais un geste vérifié et un libellé de bulletin. Les autres pistes n’ont pas de GO.
+[Recette générale](missions/ATL-009.md) · [Procédure](TESTS.md) · [Bulletin de recette du Pr. Miaou](https://ugadavid.github.io/phd/recette.html). Les dix missions sont closes. Une nouvelle destination demande désormais un geste vérifié et un libellé de bulletin. Les autres pistes n’ont pas de GO.
 
 ## Autres pistes conservées
 

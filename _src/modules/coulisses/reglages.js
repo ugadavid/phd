@@ -17,7 +17,7 @@ function coRead(){
   const r=JSON.parse(coRaw);
   if(coValid(r.active)&&coValid(r.last))return r;
   throw Error()
- }catch{coWarning='Réglages illisibles ou stockage indisponible. Atlas intégral chargé. Vérifie le stockage de ce navigateur.'}
+ }catch{coWarning='Réglages illisibles ou stockage indisponible. Vérifie le stockage de ce navigateur.'}
 }
 const coSaved=coRead();
 let coActive=coSaved?.active||coBlank(),coLast=coSaved?.last||null,coDraft=coCopy(coActive);

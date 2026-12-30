@@ -1,4 +1,4 @@
-# Recette de reprise · ATL-009
+# Recette de reprise · ATL-010
 
 Ces contrôles s’exécutent depuis la racine d’une copie du dépôt. Ils démarrent avec une bibliothèque vide et ne demandent ni compte, ni PDF, ni historique de conversation. Ils ne modifient pas le site. Les dépendances de test ne servent pas à l’usage de l’Atlas.
 
@@ -11,17 +11,21 @@ python tests/recette.py --sortie ../bilan-atlas
 python tests/bulletin.py ../bilan-atlas/bilan.json
 ```
 
-Le premier script [lance les douze suites](tests/recette.py), produit un journal par suite et un bilan JSON. Option `--jobs 2` pour deux suites simultanées si la machine le permet. Le lancement séquentiel par défaut réduit les risques de délais dépassés. Une erreur laisse un code non nul. Lire le journal indiqué et rechercher `ECHEC` pour obtenir la largeur, la destination et le geste en cause. Un défaut de configuration ou une interruption laisse un bilan incomplet. Les captures avant et après un écart visuel sont écrites dans le dossier du bilan. Garder les sorties hors du site public.
+Le premier script [lance les treize suites](tests/recette.py), produit un journal par suite et un bilan JSON. Option `--jobs 2` pour deux suites simultanées si la machine le permet. Le lancement séquentiel par défaut réduit les risques de délais dépassés. Une erreur laisse un code non nul. Lire le journal indiqué et rechercher `ECHEC` pour obtenir la largeur, la destination et le geste en cause. Un défaut de configuration ou une interruption laisse un bilan incomplet. Les captures avant et après un écart visuel sont écrites dans le dossier du bilan. Garder les sorties hors du site public.
 
-Sans historique Git, fournir `--reference CHEMIN/index.html` avec le fichier exact du [jalon ATL-008](https://github.com/ugadavid/phd/blob/c22ec07015ac3e6877ca34d8261151a0a817cbdd/index.html). Le lanceur contrôle son SHA-256 avant toute exécution. Pour changer de référence, valider d’abord les écarts et mettre à jour la révision et l’empreinte dans le lanceur. Ne pas prendre automatiquement la version en cours comme référence.
+Sans historique Git, fournir `--reference CHEMIN/index.html` avec le fichier exact du [jalon ATL-009](https://github.com/ugadavid/phd/blob/afcc52eab6f1e26733c0f8fae7edba05f7e72584/index.html). Le lanceur contrôle son SHA-256 avant toute exécution. Pour changer de référence, valider d’abord les écarts et mettre à jour la révision et l’empreinte dans le lanceur. Ne pas prendre automatiquement la version en cours comme référence.
 
 Le second script vérifie le bulletin publié pour ce jalon. Pour le régénérer, relire les descriptions, adapter la date et les repères du modèle si nécessaire, puis ajouter `--write`. Les résultats incomplets ou associés à une autre empreinte du site sont refusés. Les tests de la page vérifient les filtres, le cas vide, le clavier, le gag SQL et le pixel. Le bulletin précédent reste celui de la version indiquée tant qu’une nouvelle recette complète n’a pas été validée.
+
+### Vitrine · ATL-010
+
+`python tests/vitrine.py` simule Pages avec les fichiers livrés dans un sous-répertoire. Vérifier le nombre du menu livré dans la sortie. Essayer aussi une exportation universitaire, une huitième entrée sans passerelle, les choix ADN, une ancienne configuration locale, des invitations et cinq erreurs de lecture à 1 440 et 390 px. Vérifier visuellement le panneau complet des Coulisses sur le Web. Les comparaisons des bandeaux excluent la zone du nouveau bouton et des compteurs. Le test de navigation part de l’intégrale et le test d’aperçu HTTP sert un JSON à 33 entrées pour exercer les six prérequis.
 
 ### Compléments d’ATL-009
 
 - [Matrice](tests/parcours.py) · 42 destinations par largeur, 1 440 et 390 px. Un chemin réel pour chaque ligne, suivi d’un contrôle des noms des commandes usuelles exposées à Chromium et d’un contrôle de largeur du document. L’ordre du catalogue permet notamment de relire dans le carnet l’essai réalisé au labo. Pour une nouvelle destination, créer le scénario et la ligne de [bulletin](tests/bulletin.py).
 - [Données](tests/donnees.py) · Vérifications de structure et de cohérence, menus à 930 et 931 px, recherche, fenêtre d’aide, PDF synthétique généré en mémoire, refus d’un fichier invalide, note relue dans IndexedDB, export et suppression annulée puis confirmée.
-- [Images](tests/visuel.py) · Huit vues par largeur en mouvement réduit. Comparaison exacte des captures PNG. Pour les deux en-têtes dynamiques, vérifier le numéro attendu puis remplacer seulement sa valeur visible dans les copies de contrôle. Ajouter les sept captures de Reviewer 2 par largeur via sa commande avec référence.
+- [Images](tests/visuel.py) · Sept vues et le bandeau des Coulisses par largeur en mouvement réduit. Comparaison exacte des captures PNG. Pour les deux en-têtes dynamiques, vérifier le numéro attendu puis remplacer seulement sa valeur visible dans les copies de contrôle. Ajouter les sept captures de Reviewer 2 par largeur via sa commande avec référence.
 
 ## 1. Contrôle sans réseau
 
@@ -34,7 +38,7 @@ python tests/assemblage.py
 
 Le premier contrôle vérifie que l’assemblage redonne exactement le fichier distribué. Le second reconstruit une copie vierge en répertoire temporaire, essaie une modification ciblée et vérifie qu’une source absente, vide, en double, orpheline, un JSON illisible ou une fermeture de balise inattendue n’écrasent jamais la dernière sortie valide.
 
-La reprise lit les dix documents Markdown de référence et les chemins locaux indiqués dans leurs liens. Il vérifie la version, les identifiants des projets, les 79 pages indexées, le relevé des 33 accès dans l’ordre du menu, les neuf missions, la présence de l’historique initial et l’image de fréquentation. Il ne consulte pas les liens externes. Il dépend de la structure actuelle du menu et du tableau dans [FONCTIONNALITES.md](FONCTIONNALITES.md). Lors d’une évolution volontaire, adapter les repères au nouveau contrat après vérification.
+La reprise lit les dix documents Markdown de référence et les chemins locaux indiqués dans leurs liens. Il vérifie la version, les identifiants des projets, les 79 pages indexées, le relevé des 33 accès dans l’ordre du menu, les dix missions, la présence de l’historique initial et l’image de fréquentation. Il ne consulte pas les liens externes. Il dépend de la structure actuelle du menu et du tableau dans [FONCTIONNALITES.md](FONCTIONNALITES.md). Lors d’une évolution volontaire, adapter les repères au nouveau contrat après vérification.
 
 ### Contrôler ou actualiser le catalogue
 
@@ -68,7 +72,7 @@ Pour réutiliser un exécutable Chromium compatible installé localement, rensei
 
 [Coulisses](tests/coulisses.py) vérifie DC9 et la conservation de la lettre, les restrictions de menu et de fiche, les liens fermés, le retour arrière, le rechargement, la recherche, la suspension des dépendances, les onglets, les sources ADN, les sept entrées et un refus d’écriture simulé. Le stockage de test est jetable. Vérifier également l’accès par F1, le mode compact et l’absence de données réelles dans les exemples.
 
-[Encyclopédie](tests/encyclopedie.py) ouvre directement le fichier autonome à 1 440 et 390 px, avec interception du pixel. Il contrôle les notices, les 294 rendus de chapitres par largeur, les recherches séparées, le parcours DBA, la révision fictive, Retour, la pause, la carte, le menu d’aide, les fragments et les traces de recherche. Le contrôle de largeur ne remplace pas une inspection visuelle. Tester aussi le passage entre les vues à la souris et au clavier.
+[Encyclopédie](tests/encyclopedie.py) ouvre directement le fichier autonome à 1 440 et 390 px, avec interception du pixel. Il contrôle les notices, les 294 rendus de chapitres par largeur et les 295 usages distincts, les recherches séparées, le parcours DBA, la révision fictive, Retour, la pause, la carte, le menu d’aide, les fragments et les traces de recherche. Le contrôle de largeur ne remplace pas une inspection visuelle. Tester aussi le passage entre les vues à la souris et au clavier.
 
 Le script de navigation lance un serveur temporaire sur `127.0.0.1` et un port libre. Il ouvre des profils de test séparés à **1 440 et 390 px**, avec réduction des animations. Il bloque les requêtes vers l’extérieur avant l’ouverture de l’Atlas. Il signale les destinations externes inattendues et les erreurs JavaScript non interceptées.
 

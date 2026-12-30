@@ -17,6 +17,7 @@ Chaque GO explicite pour une mission de l’Atlas inclut la publication de ses l
 ## Repères rapides
 
 - Entrée de l’application · [index.html](index.html), branche `main`, racine.
+- Vitrine · [atlas-public.json](atlas-public.json) à la racine. Conserver la sélection publiée lors des évolutions. Utiliser [le guide](README.md) et `python tests/vitrine.py`. Tester l’adresse courte et `?profil=integral` séparément.
 - Inventaire de référence · [CATALOGUE.md](CATALOGUE.md) et [FONCTIONNALITES.md](FONCTIONNALITES.md).
 - Historique · [CHANGELOG.md](CHANGELOG.md).
 - Premier contrôle depuis la racine · `python tests/reprise.py`.

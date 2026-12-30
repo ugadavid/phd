@@ -3584,7 +3584,7 @@
       "pilote": "coRender",
       "variantes": "Modules, aperçu du menu, fiches DC et sources du portrait",
       "clavier": "F1 puis Outils, Tab et Entrée",
-      "donnees": "Réglages actifs et précédents dans localStorage sous hodace.coulisses.v1. Projet non appliqué en mémoire.",
+      "donnees": "Réglages actifs et précédents dans localStorage sous hodace.coulisses.v1. Le menu en ligne démarre sur atlas-public.json. Export des accès du brouillon sans les choix ADN.",
       "requis": [],
       "facultatifs": [],
       "liens": [
@@ -3648,6 +3648,14 @@
           "usage": "Préparer les sept entrées universitaires",
           "indices": [
             "coSeven"
+          ],
+          "chat": false
+        },
+        {
+          "id": "coulisses.vitrine",
+          "usage": "Exporter la configuration publique du menu au format JSON",
+          "indices": [
+            "coExportPublic"
           ],
           "chat": false
         },

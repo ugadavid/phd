@@ -1,5 +1,9 @@
 # Historique de l’Atlas
 
+## 30 décembre 2026 · ATL-010 · alpha-0.31.0.0
+
+[La vitrine publique](missions/ATL-010.md) · Sept entrées initiales sur l’adresse courte, configuration remplaçable sans réassembler le HTML, secours universitaire. Export du brouillon des Coulisses sans données personnelles. Le lien intégral et le fichier autonome restent indépendants. 295 usages au catalogue.
+
 ## 30 décembre 2026 · ATL-009 · alpha-0.30.0.1
 
 [Recette générale](missions/ATL-009.md) et [Bulletin de recette du Pr. Miaou](https://ugadavid.github.io/phd/recette.html). Relecture des 42 destinations sur deux formats, tests de données, clavier, PDF fictif et comparaison des images. Correction des noms accessibles des deux curseurs du labo universitaire, lien vers le bulletin depuis F1.

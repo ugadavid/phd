@@ -40,7 +40,10 @@ def capture(browser, file, width):
                 if(!node)return false;
                 node.data=node.data.replace(version,'alpha-0.30.0.0');return true
             }"""), ('Version affichée', scene))
-        images[scene] = p.screenshot(animations='disabled', caret='hide')
+        # Le nouveau panneau et le compteur d’usages changent sous le bandeau.
+        # Le contrôle HTTP de la vitrine couvre le panneau et son export.
+        target = p.locator('.coHero') if scene == 'coulisses' else p
+        images[scene] = target.screenshot(animations='disabled', caret='hide')
     require(calls == [PIXEL, PIXEL] and not errors, (calls, errors))
     ctx.close()
     return images

@@ -127,6 +127,8 @@ def reload_guest(browser):
         url = route.request.url
         if url.split('?')[0].split('#')[0] == home:
             return route.fulfill(path=ROOT / 'index.html', content_type='text/html')
+        if url == home + 'atlas-public.json':
+            return route.fulfill(path=ROOT / 'atlas-public.json', content_type='application/json')
         hits.append(url)
         route.abort()
 

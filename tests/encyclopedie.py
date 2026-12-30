@@ -24,7 +24,7 @@ def run(browser, width):
     base = (ROOT / "index.html").as_uri()
     page.goto(base + "#encyclopedie")
     ev, click = page.evaluate, page.click
-    require(ev("enBooks.length===42 && enTotal()===294 && enCats().length===19"), "Catalogue")
+    require(ev("enBooks.length===42 && enTotal()===295 && enCats().length===19"), "Catalogue")
     require(ev("""enBooks.every(m=>enNotes[m.id]?.length===8)
         && enCats().every(([m])=>enQuips[m.id])
         && enTours.length===7 && enTours.every(t=>t[3].split(' ').every(k=>enBy.has(k)))
@@ -72,7 +72,7 @@ def run(browser, width):
     click(".enIllustration")
     require(page.locator("#enBody .enLine").count() == 19, "Chat")
     click("[data-act=enDistinct]")
-    require("294 usages distincts" in page.inner_text(".enQuery"), "Jointure")
+    require("295 usages distincts" in page.inner_text(".enQuery"), "Jointure")
     click(".enNav [data-key=temps]")
     require(page.url.endswith("/chronologie"), "Chronologie")
     click(".enPane [data-key=temps]")

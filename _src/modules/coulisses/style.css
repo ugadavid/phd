@@ -119,3 +119,9 @@
  .coBarInner .ico{display:none}.coBarInner small{margin:0}
 }
 @media(prefers-reduced-motion:reduce){.coWrap *{animation:none!important}.coMotion{display:none}}
+
+.coPublic{display:flex;align-items:center;justify-content:space-between;gap:14px;padding:14px 18px;margin:15px 0;background:#f1f6fc;border:1px solid #d5e4f2;border-radius:13px}
+.coPublic h2{font-size:1.15rem}
+.coPublic p{font-size:.91rem;margin-top:3px;overflow-wrap:anywhere}
+.coPublic .coPrimary{flex-shrink:0;white-space:normal}
+@media(max-width:850px){.coPublic{flex-direction:column;align-items:stretch}.coPublic .coPrimary{min-width:0}}

@@ -9,22 +9,38 @@ Les conditions en vigueur sont celles des établissements et de l’appel offici
 
 ## Reprendre ou maintenir le projet
 
-**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-009](missions/ATL-009.md), l’Atlas passe en alpha-0.30.0.1. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
+**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-010](missions/ATL-010.md), l’Atlas passe en alpha-0.31.0.0. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
 
 - [Sources et assemblage](ARCHITECTURE.md#assemblage) pour les contributeurs. Le fichier `index.html` reste autonome. Dans le catalogue, cliquer sur le pilote pour retrouver le fichier qui gère une destination.
-- [Les 294 usages de l’Atlas](CATALOGUE.md) et [les 19 interventions du Pr. Miaou](CATALOGUE.md#miaou).
+- [Les 295 usages de l’Atlas](CATALOGUE.md) et [les 19 interventions du Pr. Miaou](CATALOGUE.md#miaou).
 
 - [Inventaire des 33 accès](FONCTIONNALITES.md) et [carte du code et des données](ARCHITECTURE.md).
 - [Consignes de contribution](AGENTS.md), [décisions](DECISIONS.md) et [tests reproductibles](TESTS.md).
-- [Historique des versions](CHANGELOG.md) et [neuf missions proposées ou réalisées](ROADMAP.md).
+- [Historique des versions](CHANGELOG.md) et [dix missions réalisées](ROADMAP.md).
 
 Les sections ci-dessous constituent le guide d’utilisation. Les numéros accolés à une fonctionnalité donnent des repères historiques.
 
 ## Utilisation
 
-Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (branche `main`, dossier racine) ou directement dans un navigateur. La recherche locale interroge les fiches françaises et le vocabulaire indexé par page des documents anglais. Les documents originaux restent hébergés par HODACE. Les favoris sont propres à chaque navigateur et à chaque adresse du site. Un pixel de fréquentation est chargé une fois par page. Voir la rubrique Fréquentation.
+Le site statique tient dans `index.html`. Sur le Web, un fichier séparé définit les accès de la vitrine. Il se consulte avec GitHub Pages (branche `main`, dossier racine) ou directement dans un navigateur. La recherche locale interroge les fiches françaises et le vocabulaire indexé par page des documents anglais. Les documents originaux restent hébergés par HODACE. Les favoris sont propres à chaque navigateur et à chaque adresse du site. Un pixel de fréquentation est chargé une fois par page. Voir la rubrique Fréquentation.
+
+## La vitrine publique · ATL-010
+
+L’[adresse courte](https://ugadavid.github.io/phd/) présente au départ sept entrées. Les 15 doctorats, Découverte, Carte européenne, Galaxie scientifique, Laboratoire virtuel, Bibliographie et Comparer. L’[Atlas intégral](https://ugadavid.github.io/phd/?profil=integral) ouvre les 33 entrées en visite temporaire vierge. Ce lien peut circuler librement. Les outils masqués restent publics.
+
+### Changer le menu pour tout le monde
+
+1. Ouvre les [Coulisses](https://ugadavid.github.io/phd/#coulisses) depuis la vitrine et ajuste les accès et les passerelles. **Réglage précédent** peut reprendre le dernier menu local s’il diffère de la vitrine.
+2. Choisis **Prévisualiser** pour vérifier le résultat. Après une simulation, **Reprendre** transfère le choix au brouillon.
+3. Dans **Vitrine publique**, clique sur **Exporter la configuration publique**. Le téléchargement prend le brouillon, même sans cliquer sur **Appliquer**. Le fichier porte le nom `atlas-public.json`. Son libellé est neutre et son départ est l’accueil. Les réponses, fichiers personnels et autorisations ADN sont exclus.
+4. Dans [ugadavid/phd](https://github.com/ugadavid/phd), remplace uniquement [atlas-public.json](atlas-public.json) à la racine de `main`. Vérifie le nom si le navigateur ajoute « (1) ». Relis la différence et valide le commit. Aucune reconstruction du HTML pour un changement de menu seul.
+5. Après le déploiement Pages, recharge l’adresse courte et vérifie aussi l’intégrale. Pour revenir en arrière, restaure la révision précédente du JSON. Si le fichier est indisponible ou invalide, le site garde le menu universitaire et le signale dans les Coulisses.
+
+**Appliquer** agit dans le navigateur. Au rechargement du site, le menu publié reprend la priorité. Les données de travail locales restent disponibles en rouvrant leurs outils dans ce navigateur. En ouvrant directement le fichier HTML hors ligne, l’Atlas conserve le fonctionnement local. **Exporter en JSON** dans les profils conserve aussi le nom choisi et le départ. Préfère le bouton des Coulisses pour une publication.
 
 ## Se repérer dans l’Atlas · alpha-0.7.1.0
+
+Le tableau décrit la version intégrale. Si un lien du guide vise un module fermé, utilise `?profil=integral` avant le fragment de l’adresse, par exemple [Reviewer 2 pour DC9](https://ugadavid.github.io/phd/?profil=integral#reviewer2-DC9).
 
 | Rubrique | Accès |
 | --- | --- |
@@ -37,7 +53,7 @@ Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
 
-## Le contrôle qualité · alpha-0.30.0.1
+## Le contrôle qualité · alpha-0.31.0.0
 
 **[Bulletin de recette du Pr. Miaou](https://ugadavid.github.io/phd/recette.html)** · Accessible aussi depuis F1 → Outils. Ce rapport indépendant permet de chercher un geste par mot ou par rubrique. Il détaille un scénario par destination à deux largeurs et les suites complémentaires. Le cachet SQL du chat ouvre un exercice fictif. Le site autonome reste utilisable séparément. Comme le bulletin est une page distincte, l’ouvrir peut compter une visite.
 
@@ -78,21 +94,21 @@ Pour un premier envoi, copie [la présentation universitaire](https://ugadavid.g
 1. Ouvre [Profils et partage](https://ugadavid.github.io/phd/#profils) via **F1 → Outils** ou les Coulisses. Choisis Université, Recherche, Candidat, Pédagogie, Démonstration, Atlas intégral ou Atelier. Le nombre indique les entrées au menu, accueil compris.
 2. **Ouvrir sur** règle le départ de ton lien, parmi les 15 fiches et les écrans disponibles avec une adresse propre. **Essayer le lien** ouvre un nouvel onglet. **Copier le lien** prépare l’adresse publique à coller dans ton message. Si la copie automatique échoue, utilise Ctrl+C ou ⌘ C sur la sélection. Aucun envoi automatique.
 3. Pour adapter un modèle, choisis **Modifier les accès**, fais tes changements puis **Reprendre le profil**. Tu peux aussi partir des Coulisses et choisir **Partager cette sélection**. Ces opérations laissent ton menu actuel intact. Un départ fermé par la modification revient à l’accueil.
-4. **Créer** part de ton menu actif. **Dupliquer** enregistre une copie indépendante à renommer. **Enregistrer sous…** garde un brouillon. Pour un profil existant, utilise **Renommer / enregistrer** après avoir changé les accès ou le départ. **Utiliser comme menu par défaut** applique seulement le menu à ton navigateur, en conservant les autorisations du portrait ADN. Pour revenir en arrière, utilise les Coulisses.
+4. **Créer** part de ton menu actif. **Dupliquer** enregistre une copie indépendante à renommer. **Enregistrer sous…** garde un brouillon. Pour un profil existant, utilise **Renommer / enregistrer** après avoir changé les accès ou le départ. **Utiliser jusqu’au rechargement** sur le site ou **Utiliser comme menu par défaut** en fichier autonome applique le menu au navigateur, en conservant les autorisations du portrait ADN. Pour revenir en arrière, utilise les Coulisses.
 5. Pour reprendre sur un autre ordinateur, **Exporter en JSON** conserve les accès, le départ et le **nom**. Vérifie ce nom avant tout échange. **Importer un JSON** prépare une copie dont tu confirmes le nom. Le fichier ne contient aucune réponse. Supprimer un profil laisse intacts les liens déjà envoyés.
 
 Un lien court suit les évolutions du modèle public. Une sélection personnalisée encode les accès dans l’adresse. Toute personne ayant le lien peut le transmettre. L’adresse peut figurer dans l’historique et les journaux de l’hébergeur. Elle ne contient ni le nom personnel du profil, ni les réponses, ni les PDF. Le destinataire commence avec une session vierge. Ses essais temporaires disparaissent au rechargement. Pour retrouver son Atlas habituel, il lui suffit de rouvrir [l’adresse ordinaire](https://ugadavid.github.io/phd/). Le mode Atelier reste public.
 
 ## Les Coulisses · alpha-0.27.0.0
 
-Ouvre **Aide → Outils → Les Coulisses** (F1 hors fenêtre modale) ou [entre directement dans la régie](https://ugadavid.github.io/phd/#coulisses). Le lien ouvre les réglages de ton navigateur. Aucune modification ne s’impose aux autres visiteurs.
+Ouvre **Aide → Outils → Les Coulisses** (F1 hors fenêtre modale) ou [entre directement dans la régie](https://ugadavid.github.io/phd/#coulisses). Les modifications restent locales tant que le fichier public n’est pas remplacé sur GitHub.
 
 1. Pour une présentation courte, choisis **Garder 7 entrées**. Relis le menu proposé et l’aperçu des fiches DC. Il reste les 15 doctorats, Découverte, la carte, la galaxie, la bibliographie, le comparateur et le labo. Le logo HODACE retrouve l’accueil.
 2. Pour régler un module, cherche son nom ou un usage. **Visible** le place au menu. **Discret** l’en retire ainsi que des raccourcis d’accueil, en conservant les liens, le guide et les passerelles. **Désactivé** ferme aussi ces accès. Les anciens liens et le parcours proposent de revenir à l’accueil ou aux Coulisses.
 3. **Sur les fiches** règle les passerelles depuis les fiches des doctorats. Essaie Reviewer 2 en mode Discret, vérifie DC9 dans l’aperçu, puis enlève la coche pour voir la différence. Les boutons natifs comme la candidature restent distincts des passerelles.
 4. Si tu désactives la bibliographie, le réseau de citations et les lectures sont suspendus. Leur réglage est conservé. Rétablis le prérequis pour les retrouver. Les effets apparaissent dans le décompte avant application.
 5. Dans **ADN**, quatre cases autorisent séparément la reprise locale des réponses au questionnaire, de l’aventure à l’aveugle, des lectures et du carnet du labo par le portrait. Même un outil fermé peut fournir ses données. Les exemples et les bilans que tu colles restent disponibles.
-6. **Appliquer** enregistre sur ce navigateur. **Annuler** écarte les changements en attente. **Réglage précédent** rappelle la dernière configuration remplacée, à confirmer avec **Appliquer**. **Atlas intégral** rétablit les accès. Les deux raccourcis de présentation conservent les cases ADN.
+6. **Appliquer** garde le choix local. En ligne, la vitrine revient au rechargement. **Annuler** écarte les changements en attente. **Réglage précédent** rappelle la dernière configuration remplacée, à confirmer avec **Appliquer**. **Atlas intégral** rétablit les accès. Les deux raccourcis de présentation conservent les cases ADN.
 
 Le tableau affiche les 33 entrées possibles, dont 32 réglables et l’accueil permanent. Les neuf outils communs restent hors du menu. Le lecteur suit Mes PDF. Les compteurs du guide reflètent les destinations actives. Une configuration locale ne rend rien confidentiel. Les réponses et favoris déjà présents peuvent rester visibles. Utilise **Essayer le lien** pour lancer une présentation vierge.
 

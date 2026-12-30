@@ -42,7 +42,7 @@ def run(browser, url, width):
 
     context.route("**/*", isolate)
     ev = page.evaluate
-    page.goto(url + "#DC9")
+    page.goto(url + "?profil=integral#DC9")
     require(ev("docs.length===15 && docs.every((d,i)=>d.id===i+1 && d.code==='DC'+(i+1))"), "DC1 à DC15")
     require(page.locator(".bridge button").count() == 18, "Raccourcis DC9")
     page.locator('.bridge [data-act="rvFrom"]').click()
@@ -64,7 +64,7 @@ def run(browser, url, width):
     require(ev("""()=>{const p=document.querySelectorAll('img[src*="passage.skys.fr"]');
         return p.length===1 && p[0].referrerPolicy==='no-referrer' && !p[0].getClientRects().length}"""), "Pixel invisible")
 
-    page.goto(url + "?menu")
+    page.goto(url + "?profil=integral&menu")
     links = ev("""() => docs.map(d => {
         const box = document.createElement('div')
         box.innerHTML = bridges(d)
@@ -92,7 +92,7 @@ def run(browser, url, width):
             expected = rows[i]
             key = act + (":" + str(value[0]) if value else "")
             require((name, key) == expected[:2], (i, name, key, expected))
-            page.goto(url + "?menu=" + str(i))
+            page.goto(url + "?profil=integral&menu=" + str(i))
             page.locator(".gdTrigger").nth(0 if width <= 930 else group_index).click()
             item = page.locator(".gdLink").nth(i)
             require(item.get_attribute("data-act") == act and name in item.inner_text(), key)

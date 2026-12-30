@@ -59,8 +59,8 @@ function coRender(focus=''){
  host.className='coHost';
  host.innerHTML=`<div class="coWrap ${coStill?'coStill':''}">
  <section class="coHero">
- <div class="coTop"><div class="coMini"><i></i> ${prEditing?'Préparation du profil':prGuest?'Régie temporaire':'Régie locale'} · ${version}</div><h1 tabindex="-1" id="coTitle">Les <em>Coulisses</em></h1>
- <p>Choisis ce que tu veux montrer dans ce navigateur. Les autres visiteurs gardent leur Atlas.</p>
+ <div class="coTop"><div class="coMini"><i></i> ${prEditing?'Préparation du profil':prGuest?'Régie temporaire':coPublicWeb?'Vitrine et réglages locaux':'Régie locale'} · ${version}</div><h1 tabindex="-1" id="coTitle">Les <em>Coulisses</em></h1>
+ <p>${coPublicWeb?'Appliquer change ton menu jusqu’au rechargement. Exporte ta sélection pour préparer la publication.':'Choisis ce que tu veux montrer dans ce navigateur. Les autres visiteurs gardent leur Atlas.'}</p>
  <div class="coTools">${coButton('Seven',icon('enPlay')+' Garder 7 entrées','','coPrimary','title="Préparer les sept étapes universitaires"')}${coButton('Reset','Atlas intégral','','coSecondary')}</div></div>
  ${coButton('Cat',coScene(),'','coArt','aria-label="Demander le journal SQL au régisseur" title="Le journal de bord du Pr. Miaou"')}
  ${coButton('Motion',icon(coStill?'enPlay':'enPause'),'','coMotion','aria-label="Animer le décor" '+coPressed(!coStill))}</section>
@@ -69,13 +69,14 @@ function coRender(focus=''){
  ${prBtn('Draft',prEditing?'Reprendre le profil':'Partager cette sélection','','coPrimary')}</div>
  ${coCat?`<aside class="coJoke"><b>Pr. Miaou · Régisseur</b> « J’ai bien attribué les droits à tout le monde. »<code>GRANT SELECT ON croquettes TO PUBLIC</code>« Ils sont quatorze à lire le menu. Qui a accordé le DELETE ? » ${coButton('Cat','Fermer')}</aside>`:''}
  ${coWarning?'<p role="alert" class="coAlert coWarn">'+coWarning+'</p>':''}
+ ${coPublicPanel()}
  <div id="coSummary">${coSummary()}</div>
  <div class="coGrid"><div class="coList">
  <div class="coFilters"><label>${icon('search')}<input type="search" aria-label="Chercher un module" id="coQ" maxlength="100" placeholder="Chercher un module, un usage…" value="${esc(coQ)}"></label>
  <select aria-label="Rubrique" id="coGroup">${options([['','Toutes les rubriques'],...coGroups.map(g=>[g.id,g.titre])],coGroup)}</select>
  ${coButton('Clear','Effacer')}</div><div id="coRows">${coRows()}</div></div>
  <aside class="coSide">${coSide()}</aside></div>
- <p class="coNote">Les nombres décrivent le projet de présentation. Les noms et les données de travail restent hors des liens. Masquer un outil ne protège pas son contenu. ${prGuest?'Les réglages disparaissent au rechargement.':'Les réglages appliqués seront repris aux prochaines ouvertures dans ce navigateur.'}</p>
+ <p class="coNote">Les nombres décrivent le projet de présentation. Les noms et les données de travail restent hors des liens. Masquer un outil ne protège pas son contenu. ${prGuest?'Les réglages disparaissent au rechargement.':coPublicWeb?'Au rechargement, le menu publié reprend la main. Les autorisations ADN restent locales.':'Les réglages appliqués seront repris aux prochaines ouvertures dans ce navigateur.'}</p>
  <div class="coBar">${coBar()}</div></div>`;
  if(focus)host.querySelector(focus)?.focus({preventScroll:true})
 }
@@ -86,6 +87,7 @@ function coOpen(){
 }
 function coAction(a,el){
  const k=el.dataset.key;
+ if(a==='coExportPublic')return coExportPublic();
  if(a==='coHome')return coOpen();
  if(a==='coExit'){rememberHere();hideLayer();mode='home';setAtlas('');finishWalk();return}
  if(a==='coApply'){coCommit();if(coWarning)host.querySelector('[role=alert]')?.scrollIntoView({block:'center'});return}

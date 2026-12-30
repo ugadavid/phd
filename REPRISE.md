@@ -1,6 +1,6 @@
 # Reprendre l’Atlas HODACE
 
-**Point de reprise du 30 décembre 2026 · ATL-009 · alpha-0.30.0.1**
+**Point de reprise du 30 décembre 2026 · ATL-010 · alpha-0.31.0.0**
 
 Pour reprendre sans le fil d’origine, lire d’abord le bloc ci-dessous. Le [site](https://ugadavid.github.io/phd/) aide à explorer quinze doctorats et à essayer des activités de recherche. C’est un guide indépendant. Les conditions officielles relèvent des établissements et de l’appel HODACE.
 
@@ -20,16 +20,17 @@ Pour reprendre sans le fil d’origine, lire d’abord le bloc ci-dessous. Le [s
 - **[ATL-007](missions/ATL-007.md)** · [Le troisième écran](https://ugadavid.github.io/phd/#apercu) depuis les Coulisses, les profils et F1. Fenêtre de visite isolée, état des dépendances et corrections réversibles. 41 fiches dont huit hors menu, 282 usages dont 18 avec le chat. Rejouer `python tests/apercu.py` en interceptant le compteur.
 - **[ATL-008](missions/ATL-008.md)** · [Visite universitaire](https://ugadavid.github.io/phd/?profil=universite#visite) depuis F1 et Profils et partage. Sept étapes, DC7 et DC8, essai de voix et sortie facultative. 42 fiches dont neuf hors menu, 294 usages dont 19 avec le chat. Rejouer `python tests/visite.py`.
 - **[ATL-009](missions/ATL-009.md)** · [Bulletin de recette du Pr. Miaou](https://ugadavid.github.io/phd/recette.html) dans F1. Douze suites, 42 scénarios à deux largeurs, images de référence, noms accessibles et PDF fictif. Voir [TESTS.md](TESTS.md) avant de rejouer ou de mettre à jour le bulletin.
+- **[ATL-010](missions/ATL-010.md)** · La [vitrine](https://ugadavid.github.io/phd/) charge [atlas-public.json](atlas-public.json). Pour en changer, exporter le brouillon depuis les Coulisses et remplacer ce seul fichier. [Lien intégral](https://ugadavid.github.io/phd/?profil=integral) indépendant et temporaire. Vérifier les deux adresses après déploiement.
 - **Règle de clôture** · Chaque GO Atlas inclut la publication sur Pages après essais réussis. En cas d’échec, commit et push sur une branche séparée. Voir [AGENTS.md](AGENTS.md).
-- **Suite proposée** · Les neuf missions sont terminées. Choisir la prochaine piste dans [ROADMAP.md](ROADMAP.md) et attendre son GO.
+- **Suite proposée** · Les dix missions sont terminées. Choisir la prochaine piste dans [ROADMAP.md](ROADMAP.md) et attendre son GO.
 
 ## Repartir d’une copie propre
 
 1. Obtenir la branche `main` du [dépôt](https://github.com/ugadavid/phd). Avec Git, vérifier `git status --short --branch` et `git log -1 --oneline`. Sans Git, utiliser une archive de la branche et relever son commit sur GitHub. Ne pas écraser un espace de travail déjà modifié.
 2. Depuis la racine, exécuter `python tests/reprise.py`. Pour la vérification en navigateur, suivre [TESTS.md](TESTS.md). Elle bloque les appels externes, dont la mesure de fréquentation.
-3. Pour une visite manuelle, ouvrir `index.html` ou lancer `python -m http.server 8000 --bind 127.0.0.1` puis visiter `http://127.0.0.1:8000/#DC9`. Arrêter le serveur avec Ctrl+C. Une ouverture manuelle connectée peut compter une visite. La consultation ne demande ni serveur applicatif ni outil de compilation. Pour modifier et réassembler le site, consulter [Architecture](ARCHITECTURE.md#assemblage).
+3. Pour une visite manuelle, ouvrir `index.html` ou lancer `python -m http.server 8000 --bind 127.0.0.1` puis visiter `http://127.0.0.1:8000/?profil=integral#DC9`. Arrêter le serveur avec Ctrl+C. Une ouverture manuelle connectée peut compter une visite. La consultation ne demande ni serveur applicatif ni outil de compilation. Pour modifier et réassembler le site, consulter [Architecture](ARCHITECTURE.md#assemblage).
 4. Sur la fiche DC9, ouvrir **Reviewer 2**, puis **Le carnet SQL du Pr. Miaou**. Le résultat passe de 1 à 0 en essayant `COUNT(p.id)`. Revenir à la fiche via **Fiche DC9**, ouvrir **Ses 14 ponts**, puis utiliser **Retour**. Vérifier la version dans l’aide.
-5. Pour comparer à l’état de référence, `git hash-object index.html` donnait `efc948aa03752166fba72645c6a3ec12754de978` au jalon ATL-009, avec les fins de ligne du dépôt. Une différence appelle une lecture du diff et de l’historique. Elle ne justifie jamais un retour automatique en arrière.
+5. Pour comparer à l’état de référence, `git hash-object index.html` donnait `05d10d3d7c7bb411f6f434b9b340d191f7506326` au jalon ATL-010, avec les fins de ligne du dépôt. Une différence appelle une lecture du diff et de l’historique. Elle ne justifie jamais un retour automatique en arrière.
 
 ## Quel document ouvrir ensuite ?
 
@@ -40,7 +41,7 @@ Pour reprendre sans le fil d’origine, lire d’abord le bloc ci-dessous. Le [s
 | Retrouver un bouton ou un outil transversal | [Fonctionnalités](FONCTIONNALITES.md) |
 | Suivre un clic, une sauvegarde ou un Retour | [Architecture](ARCHITECTURE.md) |
 | Comprendre les choix et les contraintes | [Décisions](DECISIONS.md) |
-| Revoir les idées, les arbitrages ouverts et les neuf missions | [Feuille de route](ROADMAP.md) |
+| Revoir les idées, les arbitrages ouverts et les dix missions | [Feuille de route](ROADMAP.md) |
 | Situer une évolution dans Git | [Historique](CHANGELOG.md) |
 | Tester une copie et interpréter un échec | [Recette](TESTS.md) |
 | Préparer une contribution | [Consignes de travail](AGENTS.md) |

@@ -1,6 +1,6 @@
-# Catalogue de l’Atlas · alpha-0.30.0.1
+# Catalogue de l’Atlas · alpha-0.31.0.0
 
-**294 usages** dans 42 destinations, dont **19 [interventions du Pr. Miaou](#miaou)** dans 18 destinations.
+**295 usages** dans 42 destinations, dont **19 [interventions du Pr. Miaou](#miaou)** dans 18 destinations.
 
 [Ouvrir l’Atlas](https://ugadavid.github.io/phd/) · [Menu et adresses](FONCTIONNALITES.md) · [Passerelles des fiches](#passerelles) · [Guide](README.md)
 
@@ -12,7 +12,7 @@
 | S’orienter | 11 | 103 | 7 |
 | Bibliothèque | 4 | 26 | 1 |
 | Ma sélection | 4 | 10 | 0 |
-| Hors menu | 9 | 68 | 4 |
+| Hors menu | 9 | 69 | 4 |
 
 ### Comment compter ?
 
@@ -30,7 +30,7 @@ Les variantes, formats d’un même export, dessins, répliques automatiques, op
 
 **Ma sélection** · [Mes favoris](#favoris) (1) · [Comparer](#comparaison) (6) · [Mes lectures](#lectures) (1) · [Mon carnet du labo](#carnet) (2)
 
-**Hors menu** · [Fiche d’un doctorat](#fiche) (3) · [Lecteur augmenté](#lecteur) (12) · [Navigation et réglages communs](#navigation) (6) · [Aide](#aide) (1) · [Candidater](#candidature) (2) · [Les Coulisses](#coulisses) (10) · [Profils et partage](#profils) (10) · [Le troisième écran](#apercu) (12) · [Visite universitaire](#visite) (12)
+**Hors menu** · [Fiche d’un doctorat](#fiche) (3) · [Lecteur augmenté](#lecteur) (12) · [Navigation et réglages communs](#navigation) (6) · [Aide](#aide) (1) · [Candidater](#candidature) (2) · [Les Coulisses](#coulisses) (11) · [Profils et partage](#profils) (10) · [Le troisième écran](#apercu) (12) · [Visite universitaire](#visite) (12)
 
 ## Miaou
 
@@ -1110,7 +1110,7 @@ Préparer le menu et les accès de ta présentation.
 - **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Aide](#aide) · [Profils et partage](#profils) · [Le troisième écran](#apercu) · `#coulisses`
 - **Vers** · [Les 15 doctorats](#accueil) · [Aide](#aide) · [Profils et partage](#profils) · [Le troisième écran](#apercu)
 - **Prérequis** · — · **Facultatifs** · —
-- **Données** · Réglages actifs et précédents dans localStorage sous hodace.coulisses.v1. Projet non appliqué en mémoire.
+- **Données** · Réglages actifs et précédents dans localStorage sous hodace.coulisses.v1. Le menu en ligne démarre sur atlas-public.json. Export des accès du brouillon sans les choix ADN.
 - **Clavier** · F1 puis Outils, Tab et Entrée · F1 → Outils → Les Coulisses
 - **Pilote** · [`coRender`](_src/modules/coulisses/tableau.js) · **Action** · `coHome` · **Icône** · `coKnobs`
 - **Essai** · Rendre Reviewer 2 discret, vérifier DC9 et revenir au réglage précédent
@@ -1124,6 +1124,7 @@ Préparer le menu et les accès de ta présentation.
 | `coulisses.prealable` | Repérer les modules suspendus par un prérequis | `coConflicts` |
 | `coulisses.sources` | Choisir les sources locales du portrait ADN | `coUse` |
 | `coulisses.sept` | Préparer les sept entrées universitaires | `coSeven` |
+| `coulisses.vitrine` | Exporter la configuration publique du menu au format JSON | `coExportPublic` |
 | `coulisses.appliquer` | Appliquer ou annuler une présentation locale | `coCommit` |
 | `coulisses.retour` | Retrouver le réglage précédent ou l’Atlas intégral | `coRestore` |
 | `coulisses.regie` | 🐾 Consulter le journal SQL du régisseur | `coJoke` |

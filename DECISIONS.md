@@ -42,13 +42,13 @@ Pour éviter de répéter les demandes d’accord, le GO d’une mission Atlas a
 
 ## Régie locale · ATL-005
 
-La présentation intégrale reste le défaut. On modifie les entrées du menu et les passerelles dans son propre navigateur. Les prérequis fermés suspendent leurs dépendants. Les choix de réutilisation par le portrait ADN sont indépendants de la disponibilité des écrans. La régie reste joignable par l’aide et `#coulisses`. Ni mot de passe ni droit de publication dans la page. Pour présenter sans ses données, utiliser le lien de visite d’ATL-006.
+Le fichier autonome conserve la présentation intégrale par défaut. On modifie les entrées du menu et les passerelles dans son propre navigateur. Les prérequis fermés suspendent leurs dépendants. Les choix de réutilisation par le portrait ADN sont indépendants de la disponibilité des écrans. La régie reste joignable par l’aide et `#coulisses`. Ni mot de passe ni droit de publication dans la page. Pour présenter sans ses données, utiliser le lien de visite d’ATL-006.
 
 **Contrôle** · Tester le DC9 en mode discret puis désactivé et vérifier le rétablissement de la lettre de Reviewer 2. Voir [ATL-005](missions/ATL-005.md).
 
 ## Profils et partage · ATL-006
 
-Le lien de visite prime sur le réglage local, qui prime sur le défaut public intégral. Un paramètre inconnu, répété ou invalide ouvre une visite intégrale avec avertissement. Les visiteurs peuvent ajuster temporairement leur menu. Le lien expose seulement les accès et le départ. Le JSON contient aussi le nom. Les modèles publics évoluent par commit, les profils nommés restent locaux. Pour une sélection personnalisée, un futur module absent est initialement désactivé. Voir [ATL-006](missions/ATL-006.md). Aucun changement à distance des réglages des autres visiteurs.
+Le lien de visite prime sur tout menu. Depuis ATL-010, le réglage local détermine le démarrage du fichier autonome et le JSON celui du site ordinaire. Un paramètre inconnu, répété ou invalide ouvre une visite intégrale avec avertissement. Les visiteurs peuvent ajuster temporairement leur menu. Le lien expose seulement les accès et le départ. Le JSON contient aussi le nom. Les modèles publics évoluent par commit, les profils nommés restent locaux. Pour une sélection personnalisée, un futur module absent est initialement désactivé. Voir [ATL-006](missions/ATL-006.md). Les profils ne modifient pas les réglages des autres visiteurs.
 
 ## Prévisualisation et dépendances · ATL-007
 
@@ -61,3 +61,11 @@ L’invitation guidée reste distincte du partage libre et des profils modifiés
 ## Recette générale · ATL-009
 
 Les résultats publiés décrivent une version identifiée. Rejouer les tests depuis une copie neuve avec la référence graphique validée et des données fictives. Publier uniquement la synthèse vérifiée. Le bulletin est une page indépendante, accessible via F1. Un succès sur un geste ne garantit pas les autres gestes de la destination. Le jeu SQL du chat est séparé des mesures de recette.
+
+## Vitrine publique · ATL-010
+
+Le menu publié est le fichier [atlas-public.json](atlas-public.json) à la racine. Départ avec les sept entrées universitaires. Le bouton des Coulisses produit une sélection explicite du brouillon, une page de départ vide et un nom neutre. Seule la mise à jour du fichier dans Git suivie du déploiement change le site. Une révision antérieure du fichier permet le retour.
+
+Sur le Web, après une invitation explicite ou la visite guidée, qui gardent leur fonctionnement propre, la priorité revient au JSON publié. Si sa lecture échoue, utiliser le modèle universitaire embarqué. Au rechargement, les réglages de menu locaux ne remplacent pas la configuration publique. Les préférences ADN restent privées. Le fichier autonome conserve ses réglages et son fonctionnement sans serveur.
+
+Le [lien intégral](https://ugadavid.github.io/phd/?profil=integral) ouvre toujours une visite vierge avec les 33 entrées. L’adresse longue est une commodité de présentation. Aucun contrôle d’accès privé n’est introduit. L’option OVH reste reportée.
