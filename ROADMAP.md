@@ -1,6 +1,6 @@
 # Feuille de route de l’Atlas
 
-**30 décembre 2026 · référence alpha-0.30.0.0**. ATL-001, ATL-002, [ATL-003](missions/ATL-003.md), [ATL-004](missions/ATL-004.md), [ATL-005](missions/ATL-005.md), [ATL-006](missions/ATL-006.md), [ATL-007](missions/ATL-007.md) et [ATL-008](missions/ATL-008.md) sont réalisées. ATL-009 reste une proposition. Chaque GO Atlas inclut désormais le déploiement après essais réussis selon [AGENTS.md](AGENTS.md).
+**30 décembre 2026 · référence alpha-0.30.0.1**. ATL-001, ATL-002, [ATL-003](missions/ATL-003.md), [ATL-004](missions/ATL-004.md), [ATL-005](missions/ATL-005.md), [ATL-006](missions/ATL-006.md), [ATL-007](missions/ATL-007.md), [ATL-008](missions/ATL-008.md) et [ATL-009](missions/ATL-009.md) sont réalisées. Chaque GO Atlas inclut désormais le déploiement après essais réussis selon [AGENTS.md](AGENTS.md).
 
 ## Les neuf missions
 
@@ -74,6 +74,10 @@ Une API PHP hébergée séparément reste une option si une administration commu
 7. **Laboratoire virtuel** · Faire essayer une manipulation.
 
 Final facultatif, ouvrir la prévisualisation des Coulisses et passer à l’Atlas intégral. Vérifier qu’aucune réponse, annotation, sélection ou donnée budgétaire personnelle n’apparaît pendant la démonstration.
+
+## Contrôles de livraison
+
+[Recette générale](missions/ATL-009.md) · [Procédure](TESTS.md) · [Bulletin de recette du Pr. Miaou](https://ugadavid.github.io/phd/recette.html). Les neuf missions sont closes. Une nouvelle destination demande désormais un geste vérifié et un libellé de bulletin. Les autres pistes n’ont pas de GO.
 
 ## Autres pistes conservées
 

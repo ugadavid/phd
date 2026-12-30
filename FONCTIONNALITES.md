@@ -1,6 +1,8 @@
-# Repères fonctionnels · alpha-0.30.0.0
+# Repères fonctionnels · alpha-0.30.0.1
 
 Voir aussi le [catalogue des usages](CATALOGUE.md), ses [passerelles](CATALOGUE.md#passerelles) et [le Pr. Miaou](CATALOGUE.md#miaou). Les 33 entrées correspondent aux boutons du menu. Certaines ouvrent des vues du même outil. Chaque ligne indique le résultat du clic depuis un profil vide. Les fragments sont des exemples observés, pas des identifiants de fonctionnalités. La colonne « Action » distingue les variantes d’un même bouton par leur valeur.
+
+Le [Bulletin de recette du Pr. Miaou](https://ugadavid.github.io/phd/recette.html) est un rapport de maintenance séparé accessible depuis F1. Il reste hors du compte des destinations internes.
 
 Au départ, le guide regroupe 42 fiches et 294 usages. [ATL-008](missions/ATL-008.md) ajoute la [Visite universitaire](https://ugadavid.github.io/phd/?profil=universite#visite) hors menu, depuis F1 ou les profils. [ATL-007](missions/ATL-007.md) ajoute Le troisième écran dans les Coulisses, les profils et F1. Accès direct par `#apercu`. [ATL-006](missions/ATL-006.md) ouvre Profils et partage depuis les Coulisses, F1 ou `#profils`. [ATL-005](missions/ATL-005.md) ajoute les Coulisses dans les outils communs, via F1 ou `#coulisses`. Les tableaux décrivent le réglage intégral. L’Encyclopédie est elle-même comptée une fois dans cet inventaire.
 

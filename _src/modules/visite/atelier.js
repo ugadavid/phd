@@ -67,7 +67,7 @@ function vuFeedback(){
  return vu.rate===100&&!vu.pitch?'Les contours coïncident ! Que reste-t-il à vérifier ?':`Écart de durée · ${Math.abs(vu.rate-100)} % &nbsp; Écart de hauteur · ${Math.abs(vu.pitch)} Hz`
 }
 function vuLab(){
- const slider=(k,title,min,max,step,u)=>`<label class="vuSlider">${title} <output>${vu[k]} ${u}</output><input type="range" min="${min}" max="${max}" step="${step}" value="${vu[k]}" data-vocal="${k}" data-unit="${u}"></label>`;
+ const slider=(k,title,min,max,step,u)=>`<label class="vuSlider" for="vu-${k}">${title} <output aria-hidden="true">${vu[k]} ${u}</output><input id="vu-${k}" aria-label="${title} (${u})" type="range" min="${min}" max="${max}" step="${step}" value="${vu[k]}" data-vocal="${k}" data-unit="${u}"></label>`;
  return `<div class="vuPair"><div><div id="vuCurve">${labCurve(vu.rate,vu.pitch)}</div><b>Simulation du DC8 · Deux tracés fictifs</b></div>
  <div>${slider('rate','Durée relative',70,125,5,'%')}${slider('pitch','Décalage de hauteur',-36,36,3,'Hz')}<p role="status" id="vuFeedback">${vuFeedback()}</p>
  <div class="vuTabs">${vuButton('Align','Voir la solution')}${vuButton('Reset','Réessayer')}</div></div></div>

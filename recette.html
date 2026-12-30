@@ -1,0 +1,156 @@
+<!doctype html>
+<html lang="fr"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Le bulletin du Pr. Miaou · Atlas HODACE</title>
+<style>
+*{box-sizing:border-box}body{margin:0;color:#163653;background:#f6f8f9;font:1rem/1.48 system-ui,sans-serif}
+header{background:white;border-bottom:1px solid #d5dfe6}header div,main,footer{width:min(1120px,92%);margin:auto}header div,form,.hero,.stat,.mast{display:flex;align-items:center;gap:14px}
+header div,.mast{justify-content:space-between}header div{padding:18px 0}
+a{color:#15598c;text-underline-offset:.2em}header a{font-weight:650;text-decoration:none}a:hover{text-decoration:underline}
+.brand{font-size:1.24rem;letter-spacing:.11em;color:#173857;font-weight:780}.brand i{background:repeating-linear-gradient(90deg,#145d92 0 3px,transparent 3px 6px);display:inline-block;width:33px;height:24px;vertical-align:-4px;clip-path:polygon(0 40%,24% 18%,47% 0,77% 33%,100% 14%,100% 82%,80% 66%,50% 100%,24% 70%,0 60%);margin-right:9px}
+main{padding:26px 0}.hero,section,details{border:1px solid #d6e2e8;border-radius:20px;background:white;overflow:hidden}
+.hero{background:linear-gradient(112deg,#fff3db,#fff9eb 48%,#deefef);align-items:flex-end;justify-content:space-between}
+.hero>div{padding:35px 0 35px 32px;width:62%}small,.tag{font-weight:700;color:#925020;font-size:.78rem;letter-spacing:.065em;text-transform:uppercase}
+h1,h2{font-family:Georgia,serif;letter-spacing:-.03em;line-height:1.09;margin:10px 0 12px}
+h1{font-size:clamp(2rem,4vw,3.35rem)}em{color:#10665e;font-weight:500}h2{font-size:1.8rem}
+p{margin:8px 0}.stat{gap:7px;flex-wrap:wrap;margin-top:22px}
+.stat b{border-radius:8px;font-size:.9rem;color:#09564d;background:#def1e7;padding:8px 12px}.stat b+b{background:#fffaf0;color:#163653;border:1px solid #e8dfcc}
+button,input,select{font:inherit;color:inherit;border:1px solid #abc2d3;border-radius:10px;background:white;padding:10px 13px;min-width:0}
+button{cursor:pointer;font-weight:650;color:#135b8f}button:hover{background:#edf6fb}#chat{align-self:flex-end;background:none;border:0;padding:0;width:38%;position:relative}
+#chat svg{display:block;width:100%}#chat:hover .seal{fill:#fff2b0}
+:focus-visible{outline:3px solid #cc5928;outline-offset:2px}#chat:focus-visible{outline-offset:-5px}
+@media(prefers-reduced-motion:no-preference){#chat:hover .paw,#chat:focus-visible .paw{animation:tampon .5s ease-in-out}@keyframes tampon{50%{transform:translateY(-13px) rotate(-2deg)}}}
+section,details{padding:22px 26px;margin-top:18px}summary{cursor:pointer;font-weight:700}li{margin:6px;break-inside:avoid}ul{columns:2;list-style:'✓  ';padding-left:17px}
+#piege{background:#143451;color:white}#piege .tag{color:#ffcb86}code{font-size:.92rem;overflow-wrap:anywhere}
+#sql{display:block;background:#0c243b;padding:15px;border-radius:8px;color:#ffdc94;margin:14px 0}#verdict{margin-bottom:14px}
+#compte{color:#12665e;font-weight:700}form{align-items:flex-end;margin:12px 0 20px;flex-wrap:wrap}label{font-weight:650;font-size:.92rem;min-width:0;flex:1}
+label:first-child{flex:2}input,select{display:block;font-size:1rem;font-weight:400;margin-top:4px;width:100%}table{width:100%;border-collapse:collapse;text-align:left}thead{background:#ecf4f7;font-size:.92rem}
+td,th{padding:14px;border-bottom:1px solid #dfe7ed}tbody th{width:30%}td:nth-child(n+3){color:#08665d;font-weight:700;white-space:nowrap}th small{display:block;color:#426587;font-size:.7rem;margin-bottom:3px}
+tbody tr:hover{background:#f4faf9}footer{padding-bottom:32px;font-size:.88rem;color:#405f77}
+@media(max-width:820px){
+ .hero{flex-direction:column;gap:0;align-items:center}.hero>div{padding:20px 20px 0;width:100%}#chat{width:min(320px,92%);align-self:center}
+ section,details{padding:17px 14px}ul{columns:1}header div{font-size:.86rem}.mast{display:block}
+ form{display:grid;grid-template-columns:1fr auto;gap:10px}label:first-child{grid-column:span 2}
+ th,td{padding:10px 4px;overflow-wrap:anywhere}table{table-layout:fixed;font-size:.85rem}td span{display:none}thead th:nth-child(n+3){width:14%;font-size:.76rem}th small{font-size:.62rem}
+ thead th:first-child{width:32%}tbody th{width:auto}tbody td:nth-child(n+3){text-align:center}
+}
+</style></head>
+<body><header><div><a class="brand" href="./"><i></i>HODACE</a><a href="./?profil=universite#visite">Visite universitaire ↗</a></div></header>
+<main><div class="hero"><div>
+<div class="tag">Atlas doctoral · ATL-009 · alpha-0.30.0.1</div>
+<h1>Le bulletin du <em>Pr. Miaou</em></h1>
+<p>Que se passe-t-il après le clic ? Pour chaque destination, un geste et son effet vérifiés dans Chromium, sur grand et petit écrans simulés.</p>
+<div class="stat"><b>✓ 12 suites réussies</b><b>42 destinations</b><b>30 comparaisons visuelles</b></div></div>
+<button type="button" id="chat" aria-expanded="false" aria-controls="piege" aria-label="Inspecter la requête SQL du contrôleur qualité">
+<svg viewBox="0 0 440 286" aria-hidden="true">
+<circle fill="#ffda98" cx="241" cy="146" r="127"/>
+<path fill="#b3d5d8" d="M0 267L56 163 89 190 139 92 275 200 381 65 440 142V286H0Z"/>
+<path fill="#fffdf3" d="M95 177L139 92 191 133 152 119 141 146 129 127M342 115L381 65 425 122 389 91 376 102 371 89Z"/>
+<path fill="#36797b" d="M0 280Q108 197 239 223T440 154V286H0Z"/>
+<path d="M19 93C-31 31 79 31 35 93Z" fill="#db592b"/><path d="M24 93Q11 46 27 46T31 93Z" fill="#fff3cd"/><path d="M22 94L25 103H30L33 94M25 106H30" stroke="#755028" fill="none" stroke-width="2"/>
+<g fill="#17344c">
+<path d="M134 262Q130 158 199 154T269 260Z"/>
+<path fill="#ec8446" d="M128 249L144 185 173 162 198 220 225 163 249 184 271 250Z"/>
+<path stroke="#fff1bc" stroke-width="10" d="M160 180L176 254M235 179L220 254"/>
+<path d="M126 119L113 41Q112 29 122 35L170 63Q200 55 226 63L267 36Q280 28 278 44L268 122C266 191 129 187 126 119Z"/>
+<path fill="#ee9c86" d="M125 49L155 70 132 87M264 49L239 70 263 87Z"/>
+<path fill="#14685f" d="M137 76Q148 11 219 22Q259 27 261 79Z"/><path fill="#144257" d="M135 77Q226 61 282 77Q299 94 204 84L139 90Z"/>
+<path d="M189 48L197 56 213 39" stroke="#ffda87" stroke-width="6" fill="none"/>
+<g fill="#fff1ba"><circle cx="165" cy="113" r="17"/><circle cx="230" cy="113" r="17"/></g>
+<ellipse cx="169" cy="116" rx="8" ry="12"/><ellipse cx="233" cy="116" rx="8" ry="12"/>
+<g fill="white"><circle cx="172" cy="110" r="3"/><circle cx="236" cy="110" r="3"/></g>
+<g fill="none" stroke="#ffc865" stroke-width="5"><circle cx="165" cy="113" r="26"/><circle cx="230" cy="113" r="26"/><path d="M190 111H204"/></g>
+<path fill="#f3a18a" d="M188 134H207L198 142Z"/><path stroke="#fff4e0" fill="none" stroke-width="2.6" d="M198 142Q189 153 181 144M198 142Q207 153 215 144M141 136L97 130M142 143L100 154M253 136L294 128M250 145L294 154"/>
+<path fill="#955337" d="M0 251H440V286H0Z"/><path stroke="#efae68" stroke-width="8" d="M0 251H440"/>
+<g transform="translate(49 156) rotate(-9)"><rect width="91" height="114" rx="7"/><rect x="6" y="6" width="79" height="102" fill="ivory" rx="4"/><rect x="26" y="-4" width="37" height="15" rx="4" fill="#dc813d"/>
+<path d="M15 31l6 6 11-14M15 55l6 6 11-14M15 79l6 6 11-14" stroke="#167266" stroke-width="4" fill="none"/><path stroke="#aac4ce" stroke-width="4" d="M41 32H74M41 56H74M41 80H74"/></g>
+<ellipse cx="134" cy="213" rx="21" ry="17"/>
+<g class="paw"><path d="M244 209Q262 226 299 207" fill="none" stroke="#17344c" stroke-width="30" stroke-linecap="round"/>
+<path fill="#a64828" d="M298 226L294 201A18 18 0 1 1 315 201L311 226Z"/><rect x="273" y="222" width="62" height="19" rx="4" fill="#d86a32"/><rect x="273" y="239" width="62" height="7" rx="2"/><ellipse cx="289" cy="206" rx="18" ry="14"/></g>
+<g transform="translate(362 204) rotate(10)"><circle r="50" class="seal" fill="#fff8d7" stroke="#12665e" stroke-width="4"/><circle r="43" fill="none" stroke="#12665e" stroke-width="2" stroke-dasharray="3 4"/><text text-anchor="middle" fill="#12665e" font-size="15" font-weight="800" y="-10">VISA</text><text text-anchor="middle" fill="#12665e" font-size="28" font-weight="900" y="21">SQL</text></g>
+</g></svg></button></div>
+<section id="piege" hidden><div class="tag">Contre-expertise · Exemple fictif</div><h2>« Pas une seule anomalie, patron ! »</h2>
+<p>Le chat a testé trois boutons. Le premier fonctionne, le deuxième échoue, le troisième reste à tester. Voici sa requête pour trouver les deux dossiers à reprendre.</p>
+<code id="sql">SELECT COUNT(*) FROM essais WHERE statut = N'échec' AND statut = N'à tester'</code>
+<p id="verdict" role="status">0 anomalie. Le Pr. Miaou réclame une prime de croquettes.</p>
+<button type="button" id="corriger">Faire relire la requête au DBA</button></section>
+<details><summary>Voir les 12 suites de contrôle</summary><ul><li>Assemblage, guides, catalogue et compteur</li><li>Reconstruction et erreurs simulées</li><li>Menu, fiches, passerelles et historique</li><li>Gestes et noms accessibles sur les 42 destinations</li><li>Accueil, DC9, Reviewer 2, régie, profils et visite</li><li>Jeux de données, clavier et PDF fictif</li><li>Reviewer 2, révision, conservation et sept vues</li><li>Chapitres, recherche et démonstrations</li><li>Visibilité, coupures et rétablissement</li><li>Modèles, JSON et liens de partage</li><li>Cadre isolé et dépendances</li><li>Sept étapes, détours et isolation de l’invitation</li></ul>
+<p>Chaque ligne du tableau correspond à un scénario par format. Les 294 usages du catalogue ne sont pas tous testés individuellement. Les comparaisons portent sur 16 vues de l’Atlas et 14 captures de Reviewer 2, par rapport à ATL-008. Seul le numéro de version des Coulisses et des profils est harmonisé pour comparer les rendus.</p>
+<p>Le contrôle des noms accessibles et du clavier reste partiel. Les tests utilisent un PDF fictif et interceptent le compteur. Ils ne valident ni la traduction native, ni les appareils physiques, ni les contenus scientifiques.</p></details>
+<section><div class="mast"><h2>Parcours vérifiés</h2><strong id="compte" role="status">42 sur 42</strong></div>
+<form onsubmit="return false"><label>Rechercher un geste<input type="search" id="mot" placeholder="Par exemple, une courbe ou un favori"></label>
+<label>Rubrique<select id="groupe"><option value="">Toutes</option><option value="explorer">Explorer</option><option value="orienter">S’orienter</option><option value="bibliotheque">Bibliothèque</option><option value="selection">Ma sélection</option><option value="hors-menu">Hors menu</option></select></label><button type="reset" id="efface">Effacer</button></form>
+<table aria-label="Résultats par largeur simulée"><thead><tr><th scope="col">Destination</th><th scope="col">Geste et résultat vérifié</th><th scope="col">1 440 px</th><th scope="col">390 px</th></tr></thead><tbody>
+<tr data-group="explorer"><th scope="row"><small>01 · Explorer</small>Les 15 doctorats</th><td>Chercher DC9, retrouver aussi le renvoi du DC10, effacer la recherche et rétablir la grille.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="explorer"><th scope="row"><small>02 · Explorer</small>Découverte</th><td>Basculer du décor Atlas au Planétarium puis revenir sur la scène suivante, en pause.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="explorer"><th scope="row"><small>03 · Explorer</small>Dans la tête d’un apprenant</th><td>Figer un essai, faire varier le bruit et restaurer la valeur de départ.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="explorer"><th scope="row"><small>04 · Explorer</small>Laboratoire des illusions linguistiques</th><td>Changer les lettres en nombres autour du même tracé.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="explorer"><th scope="row"><small>05 · Explorer</small>L’évolution d’une langue</th><td>Prendre une décision et vérifier l’avancée d’un siècle.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="explorer"><th scope="row"><small>06 · Explorer</small>Les ponts inattendus</th><td>Inverser DC6 et DC9 puis retrouver leur unique pont en favori.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="explorer"><th scope="row"><small>07 · Explorer</small>Carte européenne</th><td>Choisir Barcelone et vérifier le panneau de la ville.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="explorer"><th scope="row"><small>08 · Explorer</small>Machine à voyager dans le temps</th><td>Rejoindre le premier séjour du DC7, au mois 22.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="explorer"><th scope="row"><small>09 · Explorer</small>La une de demain</th><td>Passer au DC8 et retrouver les sources de 2027.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="explorer"><th scope="row"><small>10 · Explorer</small>Ma vie de doctorant</th><td>Refuser un montant invalide, corriger la saisie et vérifier que le budget reste hors du lien.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="explorer"><th scope="row"><small>11 · Explorer</small>Galaxie scientifique</th><td>Croiser intelligence artificielle et répétition simultanée, puis retrouver DC8.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="explorer"><th scope="row"><small>12 · Explorer</small>Les frontières de la connaissance</th><td>Enregistrer deux avis différents, avant et après lecture des études.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="explorer"><th scope="row"><small>13 · Explorer</small>Constellation humaine</th><td>Suivre une personne qui travaille sur DC7 et DC11.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="explorer"><th scope="row"><small>14 · Explorer</small>Chemins de la connaissance</th><td>Inverser le départ et l’arrivée d’un chemin.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="orienter"><th scope="row"><small>15 · S’orienter</small>Questionnaire d’orientation</th><td>Modifier le poids des sujets et retrouver les quinze projets dans la copie du bilan.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="orienter"><th scope="row"><small>16 · S’orienter</small>Le doctorat à l’aveugle</th><td>Avancer sans révéler les projets dans la scène, revenir et retirer le premier choix.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="orienter"><th scope="row"><small>17 · S’orienter</small>Laboratoire virtuel</th><td>Faire passer le seuil de 100 à 400 ms, compter quatre pauses puis une, répondre et noter la manipulation.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="orienter"><th scope="row"><small>18 · S’orienter</small>La fabrique d’expériences</th><td>Appliquer puis retirer le tri biaisé sans créer de deuxième essai.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="orienter"><th scope="row"><small>19 · S’orienter</small>Le détective scientifique</th><td>Obtenir un indice et ouvrir la première pièce.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="orienter"><th scope="row"><small>20 · S’orienter</small>Le tribunal scientifique</th><td>Interroger un témoin et épingler une pièce.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="orienter"><th scope="row"><small>21 · S’orienter</small>Reviewer 2</th><td>Corriger le comptage des plaintes contre NULL.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="orienter"><th scope="row"><small>22 · S’orienter</small>Les accidents de la recherche</th><td>Prendre une décision puis annuler le mois.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="orienter"><th scope="row"><small>23 · S’orienter</small>L’arbre des connaissances</th><td>Marquer un geste en cours, puis retirer le niveau.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="orienter"><th scope="row"><small>24 · S’orienter</small>Mon ADN scientifique</th><td>Ouvrir l’exemple et changer la dimension de l’hélice.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="orienter"><th scope="row"><small>25 · S’orienter</small>Le seizième doctorat</th><td>Ouvrir le brouillon B et contrôler ses trois choix et la présence de références.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="bibliotheque"><th scope="row"><small>26 · Bibliothèque</small>L’Encyclopédie de l’Atlas</th><td>Chercher Reviewer 2 et ouvrir sa notice.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="bibliotheque"><th scope="row"><small>27 · Bibliothèque</small>Bibliographie</th><td>Passer de la première notice à un auteur.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="bibliotheque"><th scope="row"><small>28 · Bibliothèque</small>Réseau de citations</th><td>Changer le centre du réseau de citations.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="bibliotheque"><th scope="row"><small>29 · Bibliothèque</small>Mes PDF</th><td>Ouvrir une bibliothèque vide et contrôler son compteur.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="selection"><th scope="row"><small>30 · Ma sélection</small>Mes favoris</th><td>Ajouter et retirer le DC9 depuis sa fiche.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="selection"><th scope="row"><small>31 · Ma sélection</small>Comparer</th><td>Isoler une courbe et ne montrer que les différences.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="selection"><th scope="row"><small>32 · Ma sélection</small>Mes lectures</th><td>Ajouter une notice, ouvrir la sélection et la retirer.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="selection"><th scope="row"><small>33 · Ma sélection</small>Mon carnet du labo</th><td>Retrouver l’essai sur les pauses et l’avis enregistré.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="hors-menu"><th scope="row"><small>34 · Hors menu</small>Fiche d’un doctorat</th><td>Vérifier les 18 passerelles du DC9 et ouvrir son article fictif.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="hors-menu"><th scope="row"><small>35 · Hors menu</small>Lecteur augmenté</th><td>Sans copie locale, demander une page et obtenir la proposition d’import du bon sujet.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="hors-menu"><th scope="row"><small>36 · Hors menu</small>Navigation et réglages communs</th><td>Revenir au premier mois après un saut dans le temps.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="hors-menu"><th scope="row"><small>37 · Hors menu</small>Aide</th><td>Vérifier la version et le lien du bulletin avec F1 puis fermer avec Échap.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="hors-menu"><th scope="row"><small>38 · Hors menu</small>Candidater</th><td>Vérifier la clôture affichée sans envoyer de dossier.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="hors-menu"><th scope="row"><small>39 · Hors menu</small>Les Coulisses</th><td>Préparer un menu à sept entrées sans modifier les 33 accès actifs.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="hors-menu"><th scope="row"><small>40 · Hors menu</small>Profils et partage</th><td>Démarrer sur le DC9 avec le lien universitaire.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="hors-menu"><th scope="row"><small>41 · Hors menu</small>Le troisième écran</th><td>Ouvrir puis fermer la prévisualisation sans modifier le menu.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+<tr data-group="hors-menu"><th scope="row"><small>42 · Hors menu</small>Visite universitaire</th><td>Atteindre le labo et aligner la copie orange sur le modèle.</td><td>✓ <span>OK</span></td><td>✓ <span>OK</span></td></tr>
+</tbody></table><p id="zero" hidden>Aucun parcours ne correspond. Essayez un autre mot ou effacez les filtres.</p></section>
+</main><footer><p>Recette du 30 décembre 2026 · <a href="https://github.com/ugadavid/phd/blob/main/missions/ATL-009.md">Rapport ATL-009</a> · <a href="https://github.com/ugadavid/phd/blob/main/TESTS.md">Rejouer les tests</a></p>
+<p>Empreinte SHA-256 du fichier vérifié · <code>a49b38945656043842d152867a85af580c3ee9c4d0c019379a89d8958ea2891d</code></p></footer>
+<script>
+const by=id=>document.getElementById(id),rows=[...document.querySelectorAll('tbody tr')];
+const norm=s=>s.toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g,'');
+function filter(){
+ let n=0;
+ const terms=norm(by('mot').value).split(/\s+/),group=by('groupe').value;
+ for(const row of rows){
+  row.hidden=!!(group&&row.dataset.group!==group)||!terms.every(t=>norm(row.textContent).includes(t));
+  if(!row.hidden)n++
+ }
+ by('compte').textContent=n+' sur '+rows.length;by('zero').hidden=n!==0
+}
+by('mot').oninput=by('groupe').onchange=filter;
+document.querySelector('form').onreset=()=>{by('mot').value=by('groupe').value='';filter()};
+by('chat').onclick=()=>{
+ const box=by('piege');box.hidden=!box.hidden;
+ by('chat').setAttribute('aria-expanded',!box.hidden);
+ if(!box.hidden)box.scrollIntoView({block:'nearest'})
+};
+by('corriger').onclick=()=>{
+ const fixed=by('sql').textContent.includes(' AND ');
+ by('sql').textContent=by('sql').textContent.replace(fixed?' AND ':' OR ',fixed?' OR ':' AND ');
+ by('verdict').textContent=fixed?'2 anomalies à traiter. Une même ligne ne pouvait pas avoir les deux statuts à la fois. La prime est suspendue.':'0 anomalie. Le Pr. Miaou réclame une prime de croquettes.';
+ by('corriger').textContent=fixed?'Rendre le clavier au chat':'Faire relire la requête au DBA'
+}
+</script>
+<img hidden aria-hidden="true" fetchpriority="low" src="https://passage.skys.fr/p.php?p=f329ee7fd180f20cc274ef5cfa2e33b6" width="1" height="1" alt="" referrerpolicy="no-referrer">
+</body></html>

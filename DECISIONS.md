@@ -57,3 +57,7 @@ La fenêtre exécute la présentation vierge dans un cadre isolé. Le compteur, 
 ## Visite universitaire · ATL-008
 
 L’invitation guidée reste distincte du partage libre et des profils modifiés. Elle ouvre le modèle universitaire temporaire en sept étapes, hors menu, avec une sortie explicite vers une nouvelle visite intégrale. Elle ne contient ni brouillon ni sélection, et n’envoie rien automatiquement. Aucun son ne démarre pendant le parcours. La durée est indicative. Les mobilités sont prévisionnelles, la référence commune reste hypothétique et les courbes sont simulées.
+
+## Recette générale · ATL-009
+
+Les résultats publiés décrivent une version identifiée. Rejouer les tests depuis une copie neuve avec la référence graphique validée et des données fictives. Publier uniquement la synthèse vérifiée. Le bulletin est une page indépendante, accessible via F1. Un succès sur un geste ne garantit pas les autres gestes de la destination. Le jeu SQL du chat est séparé des mesures de recette.

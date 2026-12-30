@@ -1,6 +1,27 @@
-# Recette de reprise · ATL-008
+# Recette de reprise · ATL-009
 
-Ces contrôles s’exécutent depuis la racine d’une copie du dépôt. Ils utilisent une bibliothèque vide et ne demandent ni compte, ni PDF, ni historique de conversation. Ils ne modifient pas le site. Les dépendances de test ne servent pas à l’usage de l’Atlas.
+Ces contrôles s’exécutent depuis la racine d’une copie du dépôt. Ils démarrent avec une bibliothèque vide et ne demandent ni compte, ni PDF, ni historique de conversation. Ils ne modifient pas le site. Les dépendances de test ne servent pas à l’usage de l’Atlas.
+
+## Tout rejouer depuis une copie neuve
+
+Utiliser une copie de `main` avec l’historique Git, Python 3.10+ et Chromium installé selon la section 2. Depuis la racine, choisir un dossier neuf situé hors de la copie. Si `--sortie` est omis, le lanceur crée un dossier temporaire et indique son chemin.
+
+```sh
+python tests/recette.py --sortie ../bilan-atlas
+python tests/bulletin.py ../bilan-atlas/bilan.json
+```
+
+Le premier script [lance les douze suites](tests/recette.py), produit un journal par suite et un bilan JSON. Option `--jobs 2` pour deux suites simultanées si la machine le permet. Le lancement séquentiel par défaut réduit les risques de délais dépassés. Une erreur laisse un code non nul. Lire le journal indiqué et rechercher `ECHEC` pour obtenir la largeur, la destination et le geste en cause. Un défaut de configuration ou une interruption laisse un bilan incomplet. Les captures avant et après un écart visuel sont écrites dans le dossier du bilan. Garder les sorties hors du site public.
+
+Sans historique Git, fournir `--reference CHEMIN/index.html` avec le fichier exact du [jalon ATL-008](https://github.com/ugadavid/phd/blob/c22ec07015ac3e6877ca34d8261151a0a817cbdd/index.html). Le lanceur contrôle son SHA-256 avant toute exécution. Pour changer de référence, valider d’abord les écarts et mettre à jour la révision et l’empreinte dans le lanceur. Ne pas prendre automatiquement la version en cours comme référence.
+
+Le second script vérifie le bulletin publié pour ce jalon. Pour le régénérer, relire les descriptions, adapter la date et les repères du modèle si nécessaire, puis ajouter `--write`. Les résultats incomplets ou associés à une autre empreinte du site sont refusés. Les tests de la page vérifient les filtres, le cas vide, le clavier, le gag SQL et le pixel. Le bulletin précédent reste celui de la version indiquée tant qu’une nouvelle recette complète n’a pas été validée.
+
+### Compléments d’ATL-009
+
+- [Matrice](tests/parcours.py) · 42 destinations par largeur, 1 440 et 390 px. Un chemin réel pour chaque ligne, suivi d’un contrôle des noms des commandes usuelles exposées à Chromium et d’un contrôle de largeur du document. L’ordre du catalogue permet notamment de relire dans le carnet l’essai réalisé au labo. Pour une nouvelle destination, créer le scénario et la ligne de [bulletin](tests/bulletin.py).
+- [Données](tests/donnees.py) · Vérifications de structure et de cohérence, menus à 930 et 931 px, recherche, fenêtre d’aide, PDF synthétique généré en mémoire, refus d’un fichier invalide, note relue dans IndexedDB, export et suppression annulée puis confirmée.
+- [Images](tests/visuel.py) · Huit vues par largeur en mouvement réduit. Comparaison exacte des captures PNG. Pour les deux en-têtes dynamiques, vérifier le numéro attendu puis remplacer seulement sa valeur visible dans les copies de contrôle. Ajouter les sept captures de Reviewer 2 par largeur via sa commande avec référence.
 
 ## 1. Contrôle sans réseau
 
@@ -86,4 +107,4 @@ Retirer ensuite uniquement la copie de référence créée pour cet essai. Les s
 
 ## Périmètre
 
-Ces contrôles forment le socle de reprise. Le passage par un bouton ne prouve pas chacune des fonctions qu’il ouvre. Ces contrôles ne qualifient ni les contenus scientifiques, ni tous les scénarios, ni un serveur de comptage réel, ni les appareils physiques. La matrice complète, les profils futurs et les régressions visuelles relèvent d’ATL-009.
+Ces contrôles forment le socle de reprise. Le passage par un bouton ne prouve pas chacune des fonctions qu’il ouvre. Ces contrôles ne qualifient ni les contenus scientifiques, ni tous les scénarios, ni un serveur de comptage réel, ni les appareils physiques. Un scénario par destination ne couvre pas toutes les variantes. Le contrôle automatisé des noms et du clavier ne vaut pas audit complet d’accessibilité. Les voix, la traduction Chrome et les appareils réels restent à essayer séparément.

@@ -9,7 +9,7 @@ Les conditions en vigueur sont celles des établissements et de l’appel offici
 
 ## Reprendre ou maintenir le projet
 
-**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-008](missions/ATL-008.md), l’Atlas passe en alpha-0.30.0.0. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
+**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-009](missions/ATL-009.md), l’Atlas passe en alpha-0.30.0.1. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
 
 - [Sources et assemblage](ARCHITECTURE.md#assemblage) pour les contributeurs. Le fichier `index.html` reste autonome. Dans le catalogue, cliquer sur le pilote pour retrouver le fichier qui gère une destination.
 - [Les 294 usages de l’Atlas](CATALOGUE.md) et [les 19 interventions du Pr. Miaou](CATALOGUE.md#miaou).
@@ -36,6 +36,12 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## Le contrôle qualité · alpha-0.30.0.1
+
+**[Bulletin de recette du Pr. Miaou](https://ugadavid.github.io/phd/recette.html)** · Accessible aussi depuis F1 → Outils. Ce rapport indépendant permet de chercher un geste par mot ou par rubrique. Il détaille un scénario par destination à deux largeurs et les suites complémentaires. Le cachet SQL du chat ouvre un exercice fictif. Le site autonome reste utilisable séparément. Comme le bulletin est une page distincte, l’ouvrir peut compter une visite.
+
+Lancer `python tests/recette.py --sortie ../bilan-atlas` pour rejouer la recette depuis une copie Git avec historique et Chromium installé. Consulter [la procédure](TESTS.md) pour les prérequis, le diagnostic et la référence visuelle. Les journaux, les captures de différences et le JSON restent locaux.
 
 ## Visite universitaire · alpha-0.30.0.0
 

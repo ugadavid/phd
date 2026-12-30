@@ -20,4 +20,5 @@ Chaque GO explicite pour une mission de l’Atlas inclut la publication de ses l
 - Inventaire de référence · [CATALOGUE.md](CATALOGUE.md) et [FONCTIONNALITES.md](FONCTIONNALITES.md).
 - Historique · [CHANGELOG.md](CHANGELOG.md).
 - Premier contrôle depuis la racine · `python tests/reprise.py`.
+- Recette générale · `python tests/recette.py --sortie ../bilan-atlas` depuis une copie Git avec historique. Pour vérifier ou renouveler le bulletin, suivre [TESTS.md](TESTS.md). Ne jamais publier les journaux bruts. Le bulletin est un constat de version daté.
 - Vérification en navigateur · `python tests/navigation.py`, `python tests/reviewer.py`, `python tests/encyclopedie.py`, `python tests/coulisses.py`, `python tests/profils.py` puis `python tests/apercu.py` et `python tests/visite.py` après installation des dépendances de test.

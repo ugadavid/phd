@@ -1,4 +1,4 @@
-# Catalogue de l’Atlas · alpha-0.30.0.0
+# Catalogue de l’Atlas · alpha-0.30.0.1
 
 **294 usages** dans 42 destinations, dont **19 [interventions du Pr. Miaou](#miaou)** dans 18 destinations.
 

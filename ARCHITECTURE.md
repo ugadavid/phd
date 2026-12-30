@@ -1,6 +1,6 @@
 # Carte technique de l’Atlas
 
-**Repère ATL-008 · alpha-0.30.0.0**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
+**Repère ATL-009 · alpha-0.30.0.1**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
 
 **Attention à l’ordre des données.** Au démarrage, chaque fiche reçoit son numéro depuis sa position dans le tableau `docs`. Des tableaux parallèles attribuent les universités, les séjours et les scénarios. Trier les données sources pour modifier l’affichage pourrait associer une note, un PDF ou une expérience au mauvais doctorat. Trier une copie destinée à la vue et vérifier la correspondance des quinze identifiants.
 
@@ -80,6 +80,12 @@ Chercher les symboles ci-dessous avec la recherche dans le fichier. Éviter de c
 Le [parcours](_src/modules/visite/atelier.js) suit `coSeven`. Les vues puisent dans `docs`, `filmScenes`, `geo`, `trips`, `science` et `shelf`. Le dernier écran réemploie `labCurve`. Conserver les indices des méthodes et contrôler la notice `7j` si les sources évoluent. [Les dessins](_src/modules/visite/scene.js) et [les styles](_src/modules/visite/style.css) restent autonomes.
 
 Le fragment `#visite` ou `#visite-2` à `#visite-7` sans modèle initialise le profil universitaire avant la lecture des espaces personnels. L’invitation explicite contient `?profil=universite` pour que le profil survive aux détours. Hors de ce modèle, `vuHome` propose une ouverture séparée. L’historique retient le numéro de l’étape, les manipulations restent en mémoire. L’invitation ne sérialise rien de cet état.
+
+## Recette et bulletin
+
+[Le lanceur](tests/recette.py) regroupe les scripts en sous-processus depuis la racine. [La matrice](tests/parcours.py) parcourt les identifiants du catalogue et observe les commandes dans l’arbre d’accessibilité Chromium. [Données et clavier](tests/donnees.py) vérifie les renvois et ouvre un PDF de test produit en mémoire. [Comparaison](tests/visuel.py) reçoit deux fichiers et utilise les mêmes conditions d’affichage.
+
+Le [générateur](tests/bulletin.py) vérifie la réussite des douze suites, la référence, les deux listes ordonnées et l’empreinte du HTML. Il assemble [le modèle](tests/bulletin.html.in) et les descriptions relues des gestes dans `recette.html`. Il vérifie le rendu avant écriture. Aucun journal, chemin local, brouillon ou document de test n’entre dans cette page publique. F1 pointe vers l’adresse Pages pour que la copie autonome continue de fonctionner seule. Le bulletin conserve le même pixel unique par chargement et ne relance aucun appel sur filtrage.
 
 ## Source du catalogue
 

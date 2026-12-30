@@ -46,7 +46,7 @@
 <footer><div class="wrap"><span>Atlas indépendant · HODACE 2027 · Sources consultées le 28 décembre 2026</span><a href="https://www.hodace-msca-dn.eu/call-applications" target="_blank" rel="noopener">Université Grenoble Alpes · Appel HODACE</a></div></footer>
 <dialog id="modal" aria-labelledby="modalTitle"></dialog><div class="toast" role="status"></div>
 {{@pdfjs/licence.html}}
-<script>const docs={{@donnees/doctorats.json}}, $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],call="https://www.hodace-msca-dn.eu/call-applications",version="alpha-0.30.0.0";
+<script>const docs={{@donnees/doctorats.json}}, $=s=>document.querySelector(s),all=s=>[...document.querySelectorAll(s)],call="https://www.hodace-msca-dn.eu/call-applications",version="alpha-0.30.0.1";
 {{@modules/coulisses/cadre.js}}
 {{@modules/coulisses/visite.js}}
 {{@donnees/index-pages.js}}

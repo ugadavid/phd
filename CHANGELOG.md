@@ -1,6 +1,10 @@
 # Historique de l’Atlas
 
-## 30 décembre 2026 · ATL-008 · alpha-0.30.0.0
+## 30 décembre 2026 · ATL-009 · alpha-0.30.0.1
+
+[Recette générale](missions/ATL-009.md) et [Bulletin de recette du Pr. Miaou](https://ugadavid.github.io/phd/recette.html). Relecture des 42 destinations sur deux formats, tests de données, clavier, PDF fictif et comparaison des images. Correction des noms accessibles des deux curseurs du labo universitaire, lien vers le bulletin depuis F1.
+
+## 30 décembre 2026 · [ATL-008](https://github.com/ugadavid/phd/commit/c22ec07015ac3e6877ca34d8261151a0a817cbdd) · alpha-0.30.0.0
 
 [Visite universitaire](missions/ATL-008.md) en sept étapes autour des DC7 et DC8. Douze usages, dont le plan de salle du Pr. Miaou. Lien à copier, accès F1, retours depuis les outils et manipulation de contours de voix.
 
