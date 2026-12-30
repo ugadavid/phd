@@ -1,6 +1,6 @@
 # Feuille de route de l’Atlas
 
-**30 décembre 2026 · référence alpha-0.24.0.0**. ATL-001 constitue le dossier de reprise. Les huit autres missions sont des propositions ordonnées. Les objectifs, exemples et scénarios ci-dessous ne valent ni réalisation ni autorisation de mise en ligne.
+**30 décembre 2026 · référence alpha-0.25.0.0**. ATL-001 et ATL-002 sont réalisées. Les sept missions suivantes restent des propositions. Les scénarios futurs ne valent pas autorisation de mise en ligne.
 
 ## Les neuf missions
 
@@ -18,9 +18,9 @@
 
 ## Une source commune pour le guide et les commandes
 
-L’[inventaire initial](FONCTIONNALITES.md) sert de témoin. Pour ATL-002, partir des usages observés. Pour chaque entrée, relever identifiant stable, titre, famille, icône, résumé, responsable dans le code, action et paramètres, adresses et variantes, points d’entrée, dépendances requises ou facultatives, données lues et écrites, durée de conservation, réglages, aide, exemples, version et tests. Séparer contenu public, simulation, données de visite et réglages éditoriaux.
+Le [catalogue ATL-002](CATALOGUE.md) recense les usages et produit les [tables du menu](FONCTIONNALITES.md). Pour chaque entrée, relever identifiant stable, titre, famille, icône, résumé, responsable dans le code, action et paramètres, adresses et variantes, points d’entrée, dépendances requises ou facultatives, données lues et écrites, durée de conservation, réglages, aide, exemples, version et tests. Séparer contenu public, simulation, données de visite et réglages éditoriaux.
 
-Le même catalogue pourrait alimenter menu, fiches, Encyclopédie, Coulisses, aide contextuelle, documentation technique et contrôles. Vérifier notamment `bxTab` avec les valeurs 2 et 3, les deux usages de `#bibliographie`, et les 18 ou 19 boutons de chaque fiche. Le profil de présentation concerne également les chemins qui n’ont pas d’URL propre.
+Le catalogue pilote déjà le menu, la documentation technique et des contrôles. Il pourrait ensuite alimenter les fiches, l’Encyclopédie, les Coulisses et l’aide contextuelle. Vérifier notamment `bxTab` avec les valeurs 2 et 3, les deux usages de `#bibliographie`, et les 18 ou 19 boutons de chaque fiche. Le profil de présentation concerne également les chemins qui n’ont pas d’URL propre.
 
 ## L’Encyclopédie de l’Atlas
 

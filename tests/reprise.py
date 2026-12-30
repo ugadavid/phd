@@ -1,12 +1,13 @@
 """Contrôle du dossier de reprise, sans navigateur ni accès réseau."""
 from html.parser import HTMLParser
 import json
+from catalogue import verify
 from pathlib import Path
 import re
 from urllib.parse import unquote, urlsplit
 
 ROOT = Path(__file__).resolve().parents[1]
-GUIDES = "README REPRISE AGENTS DECISIONS ARCHITECTURE FONCTIONNALITES ROADMAP CHANGELOG TESTS"
+GUIDES = "README REPRISE AGENTS DECISIONS ARCHITECTURE FONCTIONNALITES ROADMAP CHANGELOG TESTS CATALOGUE"
 
 
 def require(ok, label):
@@ -47,12 +48,7 @@ def main():
         d["url"].rsplit("/", 1)[-1].startswith(f"{i:02d}_")
         for i, d in enumerate(docs, 1)), "Ordre des 15 sources DC")
     require(sum(len(d["keywords"]) for d in docs) == 79, "Index de 79 pages")
-    menu = html.split("const guideGroups=[", 1)[1].split("\n];", 1)[0]
-    entries = re.findall(r"^  \['([^']+)','[^']+','([^']+)','[^']+'(?:,(\d+))?\]", menu, re.M)
-    expected = [(name, act + (":" + val if val else "")) for act, name, val in entries]
-    observed = re.findall(r"^\| ([^|]+) \| [^|]+ \| `([^`]+)` \|", guides["FONCTIONNALITES"], re.M)
-    require(len(expected) == len(set(expected)) == 32 and expected == observed,
-            "Inventaire et menu différents")
+    verify()
     require(re.findall(r"^\| \*\*(ATL-\d{3}) ·", guides["ROADMAP"], re.M)
             == [f"ATL-{i:03d}" for i in range(1, 10)], "Missions ATL-001 à 009")
     changes = re.findall(r"/phd/commit/([a-f0-9]{40})\)", guides["CHANGELOG"])

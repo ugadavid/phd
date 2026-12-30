@@ -1,4 +1,4 @@
-# Recette de reprise · ATL-001
+# Recette de reprise · ATL-002
 
 Ces contrôles s’exécutent depuis la racine d’une copie du dépôt. Ils utilisent une bibliothèque vide et ne demandent ni compte, ni PDF, ni historique de conversation. Ils ne modifient pas le site. Les dépendances de test ne servent pas à l’usage de l’Atlas.
 
@@ -10,7 +10,13 @@ Avec Python 3.10 ou plus récent, lancer la commande suivante.
 python tests/reprise.py
 ```
 
-Le test lit les neuf documents Markdown de référence et les chemins locaux indiqués dans leurs liens. Il vérifie la version, les identifiants des projets, les 79 pages indexées, le relevé des 32 accès dans l’ordre du menu, les neuf missions, la présence de l’historique initial et l’image de fréquentation. Il ne consulte pas les liens externes. Il dépend de la structure actuelle du menu et du tableau dans [FONCTIONNALITES.md](FONCTIONNALITES.md). Lors d’une évolution volontaire, adapter les repères au nouveau contrat après vérification.
+Le test lit les dix documents Markdown de référence et les chemins locaux indiqués dans leurs liens. Il vérifie la version, les identifiants des projets, les 79 pages indexées, le relevé des 32 accès dans l’ordre du menu, les neuf missions, la présence de l’historique initial et l’image de fréquentation. Il ne consulte pas les liens externes. Il dépend de la structure actuelle du menu et du tableau dans [FONCTIONNALITES.md](FONCTIONNALITES.md). Lors d’une évolution volontaire, adapter les repères au nouveau contrat après vérification.
+
+### Contrôler ou actualiser le catalogue
+
+`python tests/catalogue.py` vérifie les identifiants, les groupes, les paramètres, les références entre destinations, les cycles de prérequis et la présence des repères hors catalogue. La comparaison des fichiers générés signale toute divergence. Ce contrôle est inclus dans `reprise.py`.
+
+Pour modifier l’inventaire, éditer `catalogueAtlas` dans [index.html](index.html), exécuter `python tests/catalogue.py --write`, puis examiner [CATALOGUE.md](CATALOGUE.md) et les quatre tableaux de [FONCTIONNALITES.md](FONCTIONNALITES.md). Le reste du second document est conservé. Ne jamais corriger uniquement les tableaux générés. Vérifier les nouvelles fonctions dans leur contexte et mettre à jour les essais.
 
 ## 2. Contrôle dans Chromium
 
@@ -29,6 +35,7 @@ Le script lance un serveur temporaire sur `127.0.0.1` et un port libre. Il ouvre
 - Sur chaque largeur, ouvrir DC9, compter les raccourcis, passer au manuscrit de Reviewer 2 et vérifier les deux résultats SQL.
 - Revenir à la fiche, ouvrir les 14 ponts de DC9 parmi les 105 duos et revenir à la fiche avec Retour.
 - Vérifier une tentative pour le pixel invisible, aucune autre pendant cette navigation, puis une nouvelle tentative au rechargement. Contrôler l’absence d’en-têtes Referer et Cookie sur la requête.
+- Comparer les actions des boutons générés sur les quinze fiches aux passerelles du catalogue, y compris les exceptions DC6 et DC12. Ouvrir F1 et retrouver le lien du catalogue sans le suivre.
 - Parcourir les 32 accès en repartant de l’accueil pour chacun, vérifier les fragments initiaux et distinguer les vues qui partagent la même adresse. Un chargement complet par entrée est volontaire. Le service de comptage ne reçoit rien.
 
 Le script termine avec deux lignes de réussite. En cas d’échec, relever la commande, la version, la largeur, l’accès et le premier message d’erreur. Pour un menu différent, comparer `guideGroups` au relevé. Pour un défaut de Retour, inspecter `frame`, `signature` et `replay` avant toute correction. Ne pas supprimer les données réelles pour remettre le test au vert.
@@ -47,4 +54,4 @@ Le script termine avec deux lignes de réussite. En cas d’échec, relever la c
 
 ## Périmètre
 
-Les deux scripts forment le socle de reprise. Le passage par un bouton ne prouve pas chacune des fonctions qu’il ouvre. Ces contrôles ne qualifient ni les contenus scientifiques, ni tous les scénarios, ni un serveur de comptage réel, ni les appareils physiques. La matrice complète, les profils futurs et les régressions visuelles relèvent d’ATL-009.
+Les trois scripts forment le socle de reprise. Le passage par un bouton ne prouve pas chacune des fonctions qu’il ouvre. Ces contrôles ne qualifient ni les contenus scientifiques, ni tous les scénarios, ni un serveur de comptage réel, ni les appareils physiques. La matrice complète, les profils futurs et les régressions visuelles relèvent d’ATL-009.

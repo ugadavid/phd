@@ -9,7 +9,9 @@ Les conditions en vigueur sont celles des établissements et de l’appel offici
 
 ## Reprendre ou maintenir le projet
 
-**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Le jalon documentaire ATL-001 accompagne la version alpha-0.24.0.0 de l’application.
+**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec ATL-002, l’Atlas passe en alpha-0.25.0.0. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
+
+- [Les 239 usages de l’Atlas](CATALOGUE.md) et [les 14 interventions du Pr. Miaou](CATALOGUE.md#miaou).
 
 - [Inventaire des 32 accès](FONCTIONNALITES.md) et [carte du code et des données](ARCHITECTURE.md).
 - [Consignes de contribution](AGENTS.md), [décisions](DECISIONS.md) et [tests reproductibles](TESTS.md).

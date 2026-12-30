@@ -1,4 +1,4 @@
-"""Vérification en navigateur de la reprise ATL-001. Voir TESTS.md."""
+"""Vérification en navigateur des menus et passerelles de l’Atlas. Voir TESTS.md."""
 import os
 import re
 import threading
@@ -65,6 +65,19 @@ def run(browser, url, width):
         return p.length===1 && p[0].referrerPolicy==='no-referrer' && !p[0].getClientRects().length}"""), "Pixel invisible")
 
     page.goto(url + "?menu")
+    links = ev("""() => docs.map(d => {
+        const box = document.createElement('div')
+        box.innerHTML = bridges(d)
+        return Array.from(box.querySelectorAll('button'), b => b.dataset.act)
+    })""")
+    bridges = ev("catalogueAtlas.destinations.find(d=>d.id==='fiche').passerelles")
+    for n, actual in enumerate(links, 1):
+        expected = [x['action'] for x in bridges if not x['dc'] or n in x['dc']]
+        require(actual == expected and len(actual) == (19 if n in (6, 12) else 18),
+                ("Passerelles", n, actual, expected))
+    page.keyboard.press("F1")
+    page.locator('a[href="https://github.com/ugadavid/phd/blob/main/CATALOGUE.md"]').wait_for()
+    page.keyboard.press("Escape")
     groups = ev("guideGroups")
     require([len(g[4]) for g in groups] == [14, 11, 3, 4], "Structure du menu")
     guide = (ROOT / "FONCTIONNALITES.md").read_text(encoding="utf-8")
