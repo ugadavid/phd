@@ -147,13 +147,13 @@ const kgBtn=(a,t,id=0,c='outline',extra='')=>b('kg'+a,t,c,tagAttr(id)+' '+extra)
 const kgKey='hodace.verger.v1';
 let kgOK=true,kgBranch=0,kgDC=0,kgPlan=false,kgLeaf=-1,kgJoke=0;
 function kgLoad(){
- let a;try{a=JSON.parse(localStorage.getItem(kgKey));kgOK=true}catch{kgOK=false}
+ let a;try{a=JSON.parse(atlasLocal.getItem(kgKey));kgOK=true}catch{kgOK=false}
  return kgLeaves.map(l=>[1,2,3].includes(a?.[l.id])?a[l.id]:0)
 }
 let kgBook=kgLoad();
 function kgSave(){
- try{if(kgBook.some(Boolean))localStorage.setItem(kgKey,JSON.stringify(kgBook));else localStorage.removeItem(kgKey);
- kgOK=localStorage.getItem(kgKey)===(kgBook.some(Boolean)?JSON.stringify(kgBook):null)}catch{kgOK=false}
+ try{if(kgBook.some(Boolean))atlasLocal.setItem(kgKey,JSON.stringify(kgBook));else atlasLocal.removeItem(kgKey);
+ kgOK=atlasLocal.getItem(kgKey)===(kgBook.some(Boolean)?JSON.stringify(kgBook):null)}catch{kgOK=false}
 }
 window.addEventListener('storage',e=>{
  if(e.key!==kgKey&&e.key!==null)return;

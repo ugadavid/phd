@@ -1,4 +1,4 @@
-# Recette de reprise · ATL-005
+# Recette de reprise · ATL-006
 
 Ces contrôles s’exécutent depuis la racine d’une copie du dépôt. Ils utilisent une bibliothèque vide et ne demandent ni compte, ni PDF, ni historique de conversation. Ils ne modifient pas le site. Les dépendances de test ne servent pas à l’usage de l’Atlas.
 
@@ -32,13 +32,16 @@ python tests/navigation.py
 python tests/reviewer.py
 python tests/encyclopedie.py
 python tests/coulisses.py
+python tests/profils.py
 ```
 
 Pour réutiliser un exécutable Chromium compatible installé localement, renseigner la variable d’environnement `CHROMIUM_PATH` avec son chemin et omettre l’installation du navigateur. Les essais ATL-001 ont utilisé Playwright Python 1.62.0 et Chromium disponible sur le poste de test. L’installation à neuf sur un autre système reste à vérifier.
 
+[Profils](tests/profils.py) vérifie les sept modèles, la copie automatique et son repli, les noms et les conflits, les échanges JSON, la reprise, le refus du stockage et le lien DC9 dans deux contextes. Intercepter le pixel et vérifier qu’aucune base PDF ne s’ouvre en visite. Contrôler aussi le survol du facteur sur écran étroit. Le sélecteur doit rester stable.
+
 [Coulisses](tests/coulisses.py) vérifie DC9 et la conservation de la lettre, les restrictions de menu et de fiche, les liens fermés, le retour arrière, le rechargement, la recherche, la suspension des dépendances, les onglets, les sources ADN, les sept entrées et un refus d’écriture simulé. Le stockage de test est jetable. Vérifier également l’accès par F1, le mode compact et l’absence de données réelles dans les exemples.
 
-[Encyclopédie](tests/encyclopedie.py) ouvre directement le fichier autonome à 1 440 et 390 px, avec interception du pixel. Il contrôle les notices, les 273 rendus de chapitres par largeur, les recherches séparées, le parcours DBA, la révision fictive, Retour, la pause, la carte, le menu d’aide, les fragments et les traces de recherche. Le contrôle de largeur ne remplace pas une inspection visuelle. Tester aussi le passage entre les vues à la souris et au clavier.
+[Encyclopédie](tests/encyclopedie.py) ouvre directement le fichier autonome à 1 440 et 390 px, avec interception du pixel. Il contrôle les notices, les 280 rendus de chapitres par largeur, les recherches séparées, le parcours DBA, la révision fictive, Retour, la pause, la carte, le menu d’aide, les fragments et les traces de recherche. Le contrôle de largeur ne remplace pas une inspection visuelle. Tester aussi le passage entre les vues à la souris et au clavier.
 
 Le script de navigation lance un serveur temporaire sur `127.0.0.1` et un port libre. Il ouvre des profils de test séparés à **1 440 et 390 px**, avec réduction des animations. Il bloque les requêtes vers l’extérieur avant l’ouverture de l’Atlas. Il signale les destinations externes inattendues et les erreurs JavaScript non interceptées.
 

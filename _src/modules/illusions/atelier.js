@@ -318,15 +318,15 @@ function ilValid(i,a){
 }
 function ilGet(i){
  if(ilArchive[i]===undefined){
- try{const a=JSON.parse(localStorage.getItem(ilKey(i))||'null');ilArchive[i]=ilValid(i,a)?a:null;if(a&&!ilArchive[i])ilBad.add(i)}
+ try{const a=JSON.parse(atlasLocal.getItem(ilKey(i))||'null');ilArchive[i]=ilValid(i,a)?a:null;if(a&&!ilArchive[i])ilBad.add(i)}
  catch{ilBad.add(i);ilArchive[i]=null}
  }
  return ilArchive[i]
 }
 function ilSave(i){
  const s=ilArchive[i]?JSON.stringify(ilArchive[i]):null;
- try{if(s)localStorage.setItem(ilKey(i),s);else localStorage.removeItem(ilKey(i));
- if(localStorage.getItem(ilKey(i))!==s)throw Error();ilBad.delete(i)}
+ try{if(s)atlasLocal.setItem(ilKey(i),s);else atlasLocal.removeItem(ilKey(i));
+ if(atlasLocal.getItem(ilKey(i))!==s)throw Error();ilBad.delete(i)}
  catch{ilBad.add(i)}
 }
 const ilDone=()=>ilList.filter(d=>ilGet(d.i));

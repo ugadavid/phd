@@ -54,7 +54,7 @@ const sxBtn=(a,t,c='outline',id=0,attrs='')=>b('sx'+a,t,c,tagAttr(id)+' '+attrs)
 const sxLabel=(k,id)=>[sxIdeas[id][0],sxParts[id][0],sxParts[id][2]][k];
 function sxSave(){
  const value=JSON.stringify(sxD()),key=sxKey+'.'+sxN;
- try{localStorage.setItem(key,value);if(localStorage.getItem(key)!==value)throw Error();
+ try{atlasLocal.setItem(key,value);if(atlasLocal.getItem(key)!==value)throw Error();
  sxStatus[sxN]='Enregistré dans ce navigateur'}
  catch{sxStatus[sxN]='Écriture locale impossible. Copie ou télécharge ton projet avant de fermer.'}
  const t=$('#sxSave');if(t)t.textContent=sxStatus[sxN]

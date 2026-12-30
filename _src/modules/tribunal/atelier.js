@@ -206,7 +206,7 @@ function jtRecord(x){
 function jtGet(n){
  if(!jtRecords.has(n)){
  let x;
- try{x=JSON.parse(localStorage.getItem(jtKey(n))||'{}')}catch{jtMemory.add(n)}
+ try{x=JSON.parse(atlasLocal.getItem(jtKey(n))||'{}')}catch{jtMemory.add(n)}
  const sealed=jtRecord(x?.sealed);
  jtRecords.set(n,{draft:jtRecord(x?.draft),sealed:sealed.mask&&sealed.vote!==null?sealed:null})
  }
@@ -217,8 +217,8 @@ const jtWarn=()=>jtMemory.size?'Stockage indisponible pour '+[...jtMemory].map(n
 function jtSave(clear=false){
  try{
  const key=jtKey(jtN),str=clear?null:JSON.stringify(jtGet(jtN));
- if(clear)localStorage.removeItem(key);else localStorage.setItem(key,str);
- if(localStorage.getItem(key)!==str)throw Error();
+ if(clear)atlasLocal.removeItem(key);else atlasLocal.setItem(key,str);
+ if(atlasLocal.getItem(key)!==str)throw Error();
  jtMemory.delete(jtN)
  }catch{jtMemory.add(jtN)}
  if($('#jtWarn'))$('#jtWarn').textContent=jtWarn()

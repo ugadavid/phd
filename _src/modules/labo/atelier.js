@@ -57,7 +57,7 @@ for(const [id,r] of Object.entries(labBook)){
 const labRun=id=>labBook[id]||(labBook[id]=labNew());
 const labDone=()=>docs.filter(d=>labBook[d.id]?.phase===2);
 function labSave(){
- try{localStorage.setItem(labKey,JSON.stringify(labBook));labStoreOK=localStorage.getItem(labKey)===JSON.stringify(labBook)}catch{labStoreOK=false}
+ try{atlasLocal.setItem(labKey,JSON.stringify(labBook));labStoreOK=atlasLocal.getItem(labKey)===JSON.stringify(labBook)}catch{labStoreOK=false}
  if($('#lbAlert'))$('#lbAlert').textContent=labStoreOK?'':'Stockage local indisponible. Le carnet reste dans cet onglet seulement.'
 }
 function labStop(){

@@ -45,11 +45,11 @@ function validAnswers(x){
 if(validAnswers(cachedProfile)){answers={...blankProfile(),...cachedProfile};rememberQuiz=true;quizPage=answers.step}
 function saveAnswers(){
  if(!rememberQuiz||rewinding)return;
- try{answers.step=quizPage;let ser=JSON.stringify(answers);localStorage.setItem(rankStore,ser);if(localStorage.getItem(rankStore)!==ser)throw Error()}
+ try{answers.step=quizPage;let ser=JSON.stringify(answers);atlasLocal.setItem(rankStore,ser);if(atlasLocal.getItem(rankStore)!==ser)throw Error()}
  catch{rememberQuiz=false;let warn=$('#quizStatus');if($('#keepQuiz'))$('#keepQuiz').checked=false;if(warn)warn.textContent='Sauvegarde impossible. Tes réponses restent dans cet onglet.'}
 }
 function unstore(){
- try{localStorage.removeItem(rankStore);if(localStorage.getItem(rankStore)!==null)throw Error();rememberQuiz=false;return true}
+ try{atlasLocal.removeItem(rankStore);if(atlasLocal.getItem(rankStore)!==null)throw Error();rememberQuiz=false;return true}
  catch{$('#quizStatus').textContent='Impossible de vérifier la suppression dans ce navigateur.';return false}
 }
 const grades=['Non repéré','Secondaire','Important','Central'];

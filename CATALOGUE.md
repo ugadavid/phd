@@ -1,6 +1,6 @@
-# Catalogue de l’Atlas · alpha-0.27.0.0
+# Catalogue de l’Atlas · alpha-0.28.0.0
 
-**260 usages** dans 39 destinations, dont **16 [interventions du Pr. Miaou](#miaou)** dans 15 destinations.
+**270 usages** dans 40 destinations, dont **17 [interventions du Pr. Miaou](#miaou)** dans 16 destinations.
 
 [Ouvrir l’Atlas](https://ugadavid.github.io/phd/) · [Menu et adresses](FONCTIONNALITES.md) · [Passerelles des fiches](#passerelles) · [Guide](README.md)
 
@@ -12,7 +12,7 @@
 | S’orienter | 11 | 103 | 7 |
 | Bibliothèque | 4 | 26 | 1 |
 | Ma sélection | 4 | 10 | 0 |
-| Hors menu | 6 | 34 | 1 |
+| Hors menu | 7 | 44 | 2 |
 
 ### Comment compter ?
 
@@ -30,7 +30,7 @@ Les variantes, formats d’un même export, dessins, répliques automatiques, op
 
 **Ma sélection** · [Mes favoris](#favoris) (1) · [Comparer](#comparaison) (6) · [Mes lectures](#lectures) (1) · [Mon carnet du labo](#carnet) (2)
 
-**Hors menu** · [Fiche d’un doctorat](#fiche) (3) · [Lecteur augmenté](#lecteur) (12) · [Navigation et réglages communs](#navigation) (6) · [Aide](#aide) (1) · [Candidater](#candidature) (2) · [Les Coulisses](#coulisses) (10)
+**Hors menu** · [Fiche d’un doctorat](#fiche) (3) · [Lecteur augmenté](#lecteur) (12) · [Navigation et réglages communs](#navigation) (6) · [Aide](#aide) (1) · [Candidater](#candidature) (2) · [Les Coulisses](#coulisses) (10) · [Profils et partage](#profils) (10)
 
 ## Miaou
 
@@ -54,6 +54,7 @@ Les interventions du professeur, regroupées pour les amateurs de SQL et de mous
 | [L’arbre des connaissances](#arbre) | Demander conseil au chat sur sa balançoire |
 | [L’Encyclopédie de l’Atlas](#encyclopedie) | Démêler les doublons du bibliothécaire en comptant les identifiants distincts |
 | [Les Coulisses](#coulisses) | Consulter le journal SQL du régisseur |
+| [Profils et partage](#profils) | Découvrir la tournée du facteur et ses adresses distinctes |
 
 ## Passerelles
 
@@ -94,7 +95,7 @@ La version situe l’outil dans l’histoire du site. Les repères du code aiden
 Chercher et filtrer les fiches.
 
 - **Vues** · Grille ou liste, trois filtres cumulables
-- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · [Les Coulisses](#coulisses)
+- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · [Les Coulisses](#coulisses) · [Profils et partage](#profils)
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Lecteur augmenté](#lecteur)
 - **Prérequis** · — · **Facultatifs** · [Mes favoris](#favoris) · [Comparer](#comparaison)
 - **Données** · Préférence grille ou liste locale, recherche et filtres de la vue
@@ -785,7 +786,7 @@ Trouver un outil et en essayer une démonstration.
 
 - **Vues** · Rayons, parcours, connexions, chronologie, cabinet du chat et fiches
 - **Accès** · Menu · [Aide](#aide) · `#encyclopedie`
-- **Vers** · [Les 15 doctorats](#accueil) · [Découverte](#decouverte) · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [L’évolution d’une langue](#neri) · [Les ponts inattendus](#ponts) · [Carte européenne](#carte) · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Ma vie de doctorant](#vie) · [Galaxie scientifique](#galaxie) · [Les frontières de la connaissance](#frontieres) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [Laboratoire virtuel](#labo) · [La fabrique d’expériences](#fabrique) · [Le détective scientifique](#enquetes) · [Le tribunal scientifique](#tribunal) · [Reviewer 2](#reviewer) · [Les accidents de la recherche](#accidents) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [Bibliographie](#biblio) · [Réseau de citations](#citations) · [Mes PDF](#pdf) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Mes lectures](#lectures) · [Mon carnet du labo](#carnet) · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · [Aide](#aide) · [Candidater](#candidature) · [Les Coulisses](#coulisses)
+- **Vers** · [Les 15 doctorats](#accueil) · [Découverte](#decouverte) · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [L’évolution d’une langue](#neri) · [Les ponts inattendus](#ponts) · [Carte européenne](#carte) · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Ma vie de doctorant](#vie) · [Galaxie scientifique](#galaxie) · [Les frontières de la connaissance](#frontieres) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [Laboratoire virtuel](#labo) · [La fabrique d’expériences](#fabrique) · [Le détective scientifique](#enquetes) · [Le tribunal scientifique](#tribunal) · [Reviewer 2](#reviewer) · [Les accidents de la recherche](#accidents) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [Bibliographie](#biblio) · [Réseau de citations](#citations) · [Mes PDF](#pdf) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Mes lectures](#lectures) · [Mon carnet du labo](#carnet) · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · [Aide](#aide) · [Candidater](#candidature) · [Les Coulisses](#coulisses) · [Profils et partage](#profils)
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Recherche en mémoire dans la page. Étapes publiques dans le parcours de l’onglet. Démonstrations fictives sans écriture dans les outils.
 - **Clavier** · Tab et Entrée, Échap pour effacer une recherche · Aide F1 et guide du dépôt
@@ -1061,8 +1062,8 @@ Bandeau, parcours et commandes partagées.
 Consulter le guide intégré.
 
 - **Vues** · Présentation, Raccourcis, Version et Outils
-- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Navigation et réglages communs](#navigation) · [Les Coulisses](#coulisses)
-- **Vers** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Les Coulisses](#coulisses)
+- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Navigation et réglages communs](#navigation) · [Les Coulisses](#coulisses) · [Profils et partage](#profils)
+- **Vers** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Les Coulisses](#coulisses) · [Profils et partage](#profils)
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Aucune saisie nécessaire
 - **Clavier** · F1 hors fenêtre modale · Repères fonctionnels du dépôt
@@ -1104,8 +1105,8 @@ Préparer un dossier et retrouver les liens officiels.
 Préparer le menu et les accès de ta présentation.
 
 - **Vues** · Modules, aperçu du menu, fiches DC et sources du portrait
-- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Aide](#aide) · `#coulisses`
-- **Vers** · [Les 15 doctorats](#accueil) · [Aide](#aide)
+- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Aide](#aide) · [Profils et partage](#profils) · `#coulisses`
+- **Vers** · [Les 15 doctorats](#accueil) · [Aide](#aide) · [Profils et partage](#profils)
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Réglages actifs et précédents dans localStorage sous hodace.coulisses.v1. Projet non appliqué en mémoire.
 - **Clavier** · F1 puis Outils, Tab et Entrée · F1 → Outils → Les Coulisses
@@ -1124,5 +1125,35 @@ Préparer le menu et les accès de ta présentation.
 | `coulisses.appliquer` | Appliquer ou annuler une présentation locale | `coCommit` |
 | `coulisses.retour` | Retrouver le réglage précédent ou l’Atlas intégral | `coRestore` |
 | `coulisses.regie` | 🐾 Consulter le journal SQL du régisseur | `coJoke` |
+
+[Retour au sommaire](#sommaire)
+
+## profils
+
+**Profils et partage** · Hors menu · outil · alpha-0.28.0.0
+
+Préparer un Atlas sur mesure à envoyer.
+
+- **Vues** · Sept modèles, profils nommés, liens et fichiers JSON
+- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Aide](#aide) · [Les Coulisses](#coulisses) · `#profils`
+- **Vers** · [Les Coulisses](#coulisses) · [Aide](#aide) · [Les 15 doctorats](#accueil)
+- **Prérequis** · — · **Facultatifs** · —
+- **Données** · Nom local dans le JSON. Accès et départ dans le lien. Visite temporaire isolée.
+- **Clavier** · Tab et Entrée, sélection du lien si copie manuelle · Profils et partage dans les Coulisses
+- **Pilote** · [`prRender`](_src/modules/coulisses/profils.js) · **Action** · `prHome` · **Icône** · `prMail`
+- **Essai** · Choisir le modèle universitaire et tester le lien sur DC9
+
+| Identifiant | Usage | Repères du code |
+|---|---|---|
+| `profils.modeles` | Choisir entre sept modèles de présentation | `prModels` |
+| `profils.creer` | Créer un profil à partir du menu actif | `prNew` |
+| `profils.dupliquer` | Dupliquer un modèle ou une sélection | `prDuplicate` |
+| `profils.nommer` | Nommer, renommer et supprimer un profil local | `prName` |
+| `profils.importer` | Contrôler un fichier JSON avant de conserver sa copie | `prImport` |
+| `profils.exporter` | Exporter le profil nommé en JSON | `prExport` |
+| `profils.depart` | Choisir un écran ou une fiche de départ | `prStart` |
+| `profils.copier` | Essayer et copier un lien de présentation sans données de travail | `prCopy` |
+| `profils.defaut` | Appliquer le profil comme menu de ce navigateur | `prApply` |
+| `profils.facteur` | 🐾 Découvrir la tournée du facteur et ses adresses distinctes | `prJoke` |
 
 [Retour au sommaire](#sommaire)

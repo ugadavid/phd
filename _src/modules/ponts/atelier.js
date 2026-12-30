@@ -869,7 +869,7 @@ const pnKey='hodace.ponts.1',pnStore=new Set(),pnVisited=new Set();
 let pnNotice='',pnView=0,pnA=6,pnB=9,pnFilter=0,pnSearch='',pnStop=false,pnStage=0,pnReopen=false;
 function pnRead(){
  try{
- const raw=JSON.parse(localStorage.getItem(pnKey)||'[]');
+ const raw=JSON.parse(atlasLocal.getItem(pnKey)||'[]');
  if(!Array.isArray(raw)||!raw.every(k=>pnBy.has(k)))throw Error();
  raw.forEach(k=>pnStore.add(k))
  }catch{pnNotice='Favoris locaux indisponibles ou illisibles. Copie tes ponts avant de partir.'}
@@ -878,7 +878,7 @@ pnRead();
 function pnSave(){
  try{
  const raw=JSON.stringify([...pnStore]);
- localStorage.setItem(pnKey,raw);if(localStorage.getItem(pnKey)!==raw)throw Error();
+ atlasLocal.setItem(pnKey,raw);if(atlasLocal.getItem(pnKey)!==raw)throw Error();
  pnNotice=''
  }catch{pnNotice='Écriture locale non confirmée. Tes changements restent en mémoire dans cet onglet. Copie tes ponts avant de partir.'}
 }

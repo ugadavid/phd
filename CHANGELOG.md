@@ -1,6 +1,10 @@
 # Historique de l’Atlas
 
-## 30 décembre 2026 · ATL-005 · alpha-0.27.0.0
+## 30 décembre 2026 · ATL-006 · alpha-0.28.0.0
+
+[Profils et partage](missions/ATL-006.md) ajoute sept modèles et dix usages. Départ par écran ou par doctorat, essais en visite isolée, adresse courte ou sur mesure, profils locaux, échanges JSON et menu par défaut. Les données de travail restent à part. Le Pr. Miaou prend la tournée du courrier.
+
+## 30 décembre 2026 · [ATL-005](https://github.com/ugadavid/phd/commit/4c5d577e894cb68ec631d0968e23e376a60c0b5f) · alpha-0.27.0.0
 
 [Les Coulisses](missions/ATL-005.md) ajoutent dix usages au catalogue. Réglages locaux par module, aperçus du menu et des fiches, quatre sources du portrait, sept entrées pour présenter l’Atlas, garde des anciens liens et rappel de l’état précédent. Aide F1 et guide actualisés. Aucune modification des données des ateliers ni de la configuration des autres visiteurs.
 

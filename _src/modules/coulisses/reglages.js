@@ -12,7 +12,7 @@ function coValid(s){
 let coWarning='',coRaw=null;
 function coRead(){
  try{
-  coRaw=localStorage.getItem(coKey);
+  coRaw=atlasLocal.getItem(coKey);
   if(coRaw===null)return;
   const r=JSON.parse(coRaw);
   if(coValid(r.active)&&coValid(r.last))return r;
@@ -77,6 +77,7 @@ function coGuard(e){
 }
 document.addEventListener('click',coGuard,true);
 window.addEventListener('storage',e=>{
+ if(prGuest)return;
  if(e.key===coKey||e.key===null){
   coWarning='Les réglages ont changé ailleurs. Recharge cet onglet pour les reprendre.';
   if(atlas==='coulisses')coRender()
@@ -86,12 +87,12 @@ function coCommit(){
  if(coSame(coDraft,coActive))return;
  const encoded=JSON.stringify({active:coDraft,last:coActive});
  try{
-  if(localStorage.getItem(coKey)!==coRaw){coWarning='Réglages modifiés ailleurs. Recharge cet onglet avant de continuer.';coRender();return}
-  localStorage.setItem(coKey,encoded);
-  if(localStorage.getItem(coKey)!==encoded)throw Error()
- }catch{coWarning='Échec de l’enregistrement local. La présentation active reste inchangée. Vérifie le stockage du navigateur et réessaie.';coRender();return}
+  if(atlasLocal.getItem(coKey)!==coRaw){coWarning='Réglages modifiés ailleurs. Recharge cet onglet avant de continuer.';render();return}
+  atlasLocal.setItem(coKey,encoded);
+  if(atlasLocal.getItem(coKey)!==encoded)throw Error()
+ }catch{coWarning='Échec de l’enregistrement local. La présentation active reste inchangée. Vérifie le stockage du navigateur et réessaie.';render();return}
  coRaw=encoded;coLast=coActive;coActive=coCopy(coDraft);coWarning='';
  if(mode==='favs'&&!coEnabled('favoris'))mode='home';
  if(!coEnabled('favoris'))onlyFav=false;
- coRefresh();render();finishWalk(false);tell('Présentation appliquée dans ce navigateur.')
+ coRefresh();render();finishWalk(false);tell(prGuest?'Menu appliqué pour cette visite.':'Présentation appliquée dans ce navigateur.')
 }

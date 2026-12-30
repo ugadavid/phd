@@ -2552,7 +2552,8 @@
         "navigation",
         "aide",
         "candidature",
-        "coulisses"
+        "coulisses",
+        "profils"
       ],
       "essai": "Chercher Reviewer 2 puis faire varier la décision fictive et revenir aux résultats",
       "fonctions": [
@@ -3511,7 +3512,8 @@
       "facultatifs": [],
       "liens": [
         "encyclopedie",
-        "coulisses"
+        "coulisses",
+        "profils"
       ],
       "essai": "Appuyer sur F1 puis retrouver le catalogue dans Outils",
       "fonctions": [
@@ -3585,7 +3587,8 @@
       "facultatifs": [],
       "liens": [
         "accueil",
-        "aide"
+        "aide",
+        "profils"
       ],
       "essai": "Rendre Reviewer 2 discret, vérifier DC9 et revenir au réglage précédent",
       "fonctions": [
@@ -3671,6 +3674,113 @@
         }
       ],
       "aide": "F1 → Outils → Les Coulisses",
+      "nature": "outil"
+    },
+    {
+      "id": "profils",
+      "titre": "Profils et partage",
+      "groupe": "hors-menu",
+      "icone": "prMail",
+      "resume": "Préparer un Atlas sur mesure à envoyer",
+      "action": "prHome",
+      "valeur": null,
+      "fragment": "#profils",
+      "repere": "alpha-0.28.0.0",
+      "pilote": "prRender",
+      "variantes": "Sept modèles, profils nommés, liens et fichiers JSON",
+      "clavier": "Tab et Entrée, sélection du lien si copie manuelle",
+      "donnees": "Nom local dans le JSON. Accès et départ dans le lien. Visite temporaire isolée.",
+      "requis": [],
+      "facultatifs": [],
+      "liens": [
+        "coulisses",
+        "aide",
+        "accueil"
+      ],
+      "essai": "Choisir le modèle universitaire et tester le lien sur DC9",
+      "fonctions": [
+        {
+          "id": "profils.modeles",
+          "usage": "Choisir entre sept modèles de présentation",
+          "indices": [
+            "prModels"
+          ],
+          "chat": false
+        },
+        {
+          "id": "profils.creer",
+          "usage": "Créer un profil à partir du menu actif",
+          "indices": [
+            "prNew"
+          ],
+          "chat": false
+        },
+        {
+          "id": "profils.dupliquer",
+          "usage": "Dupliquer un modèle ou une sélection",
+          "indices": [
+            "prDuplicate"
+          ],
+          "chat": false
+        },
+        {
+          "id": "profils.nommer",
+          "usage": "Nommer, renommer et supprimer un profil local",
+          "indices": [
+            "prName"
+          ],
+          "chat": false
+        },
+        {
+          "id": "profils.importer",
+          "usage": "Contrôler un fichier JSON avant de conserver sa copie",
+          "indices": [
+            "prImport"
+          ],
+          "chat": false
+        },
+        {
+          "id": "profils.exporter",
+          "usage": "Exporter le profil nommé en JSON",
+          "indices": [
+            "prExport"
+          ],
+          "chat": false
+        },
+        {
+          "id": "profils.depart",
+          "usage": "Choisir un écran ou une fiche de départ",
+          "indices": [
+            "prStart"
+          ],
+          "chat": false
+        },
+        {
+          "id": "profils.copier",
+          "usage": "Essayer et copier un lien de présentation sans données de travail",
+          "indices": [
+            "prCopy"
+          ],
+          "chat": false
+        },
+        {
+          "id": "profils.defaut",
+          "usage": "Appliquer le profil comme menu de ce navigateur",
+          "indices": [
+            "prApply"
+          ],
+          "chat": false
+        },
+        {
+          "id": "profils.facteur",
+          "usage": "Découvrir la tournée du facteur et ses adresses distinctes",
+          "indices": [
+            "prJoke"
+          ],
+          "chat": true
+        }
+      ],
+      "aide": "Profils et partage dans les Coulisses",
       "nature": "outil"
     }
   ]

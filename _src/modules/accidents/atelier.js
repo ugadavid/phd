@@ -283,7 +283,7 @@ let acN=7,acPage=0,acMemory=false;
 function acLoad(n){
  if(!acGames.has(n)){
  let a=[];
- try{a=JSON.parse(localStorage.getItem(acKey(n))||'[]')}catch{acMemory=true}
+ try{a=JSON.parse(atlasLocal.getItem(acKey(n))||'[]')}catch{acMemory=true}
  acGames.set(n,Array.isArray(a)?acSim(n,a.slice(0,36)).log.map(x=>x.choice):[])
  }
  return acGames.get(n)
@@ -292,8 +292,8 @@ function acSave(path){
  acGames.set(acN,path);
  try{
  const key=acKey(acN),json=JSON.stringify(path);
- if(path.length)localStorage.setItem(key,json);else localStorage.removeItem(key);
- acMemory=localStorage.getItem(key)!==(path.length?json:null)
+ if(path.length)atlasLocal.setItem(key,json);else atlasLocal.removeItem(key);
+ acMemory=atlasLocal.getItem(key)!==(path.length?json:null)
  }catch{acMemory=true}
 }
 window.addEventListener('storage',e=>{

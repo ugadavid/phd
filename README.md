@@ -9,10 +9,10 @@ Les conditions en vigueur sont celles des établissements et de l’appel offici
 
 ## Reprendre ou maintenir le projet
 
-**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-005](missions/ATL-005.md), l’Atlas passe en alpha-0.27.0.0. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
+**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-006](missions/ATL-006.md), l’Atlas passe en alpha-0.28.0.0. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
 
 - [Sources et assemblage](ARCHITECTURE.md#assemblage) pour les contributeurs. Le fichier `index.html` reste autonome. Dans le catalogue, cliquer sur le pilote pour retrouver le fichier qui gère une destination.
-- [Les 260 usages de l’Atlas](CATALOGUE.md) et [les 16 interventions du Pr. Miaou](CATALOGUE.md#miaou).
+- [Les 270 usages de l’Atlas](CATALOGUE.md) et [les 17 interventions du Pr. Miaou](CATALOGUE.md#miaou).
 
 - [Inventaire des 33 accès](FONCTIONNALITES.md) et [carte du code et des données](ARCHITECTURE.md).
 - [Consignes de contribution](AGENTS.md), [décisions](DECISIONS.md) et [tests reproductibles](TESTS.md).
@@ -37,6 +37,18 @@ Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
 
+## Profils et partage · alpha-0.28.0.0
+
+Pour un premier envoi, copie [la présentation universitaire](https://ugadavid.github.io/phd/?profil=universite). Pour ouvrir directement une fiche, essaie par exemple [DC9 dans cette présentation](https://ugadavid.github.io/phd/?profil=universite#DC9).
+
+1. Ouvre [Profils et partage](https://ugadavid.github.io/phd/#profils) via **F1 → Outils** ou les Coulisses. Choisis Université, Recherche, Candidat, Pédagogie, Démonstration, Atlas intégral ou Atelier. Le nombre indique les entrées au menu, accueil compris.
+2. **Ouvrir sur** règle le départ de ton lien, parmi les 15 fiches et les écrans disponibles avec une adresse propre. **Essayer le lien** ouvre un nouvel onglet. **Copier le lien** prépare l’adresse publique à coller dans ton message. Si la copie automatique échoue, utilise Ctrl+C ou ⌘ C sur la sélection. Aucun envoi automatique.
+3. Pour adapter un modèle, choisis **Modifier les accès**, fais tes changements puis **Reprendre le profil**. Tu peux aussi partir des Coulisses et choisir **Partager cette sélection**. Ces opérations laissent ton menu actuel intact. Un départ fermé par la modification revient à l’accueil.
+4. **Créer** part de ton menu actif. **Dupliquer** enregistre une copie indépendante à renommer. **Enregistrer sous…** garde un brouillon. Pour un profil existant, utilise **Renommer / enregistrer** après avoir changé les accès ou le départ. **Utiliser comme menu par défaut** applique seulement le menu à ton navigateur, en conservant les autorisations du portrait ADN. Pour revenir en arrière, utilise les Coulisses.
+5. Pour reprendre sur un autre ordinateur, **Exporter en JSON** conserve les accès, le départ et le **nom**. Vérifie ce nom avant tout échange. **Importer un JSON** prépare une copie dont tu confirmes le nom. Le fichier ne contient aucune réponse. Supprimer un profil laisse intacts les liens déjà envoyés.
+
+Un lien court suit les évolutions du modèle public. Une sélection personnalisée encode les accès dans l’adresse. Toute personne ayant le lien peut le transmettre. L’adresse peut figurer dans l’historique et les journaux de l’hébergeur. Elle ne contient ni le nom personnel du profil, ni les réponses, ni les PDF. Le destinataire commence avec une session vierge. Ses essais temporaires disparaissent au rechargement. Pour retrouver son Atlas habituel, il lui suffit de rouvrir [l’adresse ordinaire](https://ugadavid.github.io/phd/). Le mode Atelier reste public.
+
 ## Les Coulisses · alpha-0.27.0.0
 
 Ouvre **Aide → Outils → Les Coulisses** (F1 hors fenêtre modale) ou [entre directement dans la régie](https://ugadavid.github.io/phd/#coulisses). Le lien ouvre les réglages de ton navigateur. Aucune modification ne s’impose aux autres visiteurs.
@@ -48,7 +60,7 @@ Ouvre **Aide → Outils → Les Coulisses** (F1 hors fenêtre modale) ou [entre 
 5. Dans **ADN**, quatre cases autorisent séparément la reprise locale des réponses au questionnaire, de l’aventure à l’aveugle, des lectures et du carnet du labo par le portrait. Même un outil fermé peut fournir ses données. Les exemples et les bilans que tu colles restent disponibles.
 6. **Appliquer** enregistre sur ce navigateur. **Annuler** écarte les changements en attente. **Réglage précédent** rappelle la dernière configuration remplacée, à confirmer avec **Appliquer**. **Atlas intégral** rétablit les accès. Les deux raccourcis de présentation conservent les cases ADN.
 
-Le tableau affiche les 33 entrées possibles, dont 32 réglables et l’accueil permanent. Les six outils communs restent hors du menu. Le lecteur suit Mes PDF. Les compteurs du guide reflètent les destinations actives. Une configuration locale ne rend rien confidentiel. Les réponses et favoris déjà présents peuvent rester visibles. Utilise un profil de navigateur vierge pour une démonstration sans données personnelles.
+Le tableau affiche les 33 entrées possibles, dont 32 réglables et l’accueil permanent. Les sept outils communs restent hors du menu. Le lecteur suit Mes PDF. Les compteurs du guide reflètent les destinations actives. Une configuration locale ne rend rien confidentiel. Les réponses et favoris déjà présents peuvent rester visibles. Utilise **Essayer le lien** pour lancer une présentation vierge.
 
 En cas d’erreur d’écriture, le réglage actif est conservé. Si un autre onglet a changé la configuration, recharge la page avant de continuer. Un fichier local ouvert directement et le site Pages peuvent avoir des stockages distincts. Le chat au casque tient son propre journal SQL fictif.
 

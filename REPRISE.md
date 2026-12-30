@@ -1,6 +1,6 @@
 # Reprendre l’Atlas HODACE
 
-**Point de reprise du 30 décembre 2026 · ATL-005 · alpha-0.27.0.0**
+**Point de reprise du 30 décembre 2026 · ATL-006 · alpha-0.28.0.0**
 
 Pour reprendre sans le fil d’origine, lire d’abord le bloc ci-dessous. Le [site](https://ugadavid.github.io/phd/) aide à explorer quinze doctorats et à essayer des activités de recherche. C’est un guide indépendant. Les conditions officielles relèvent des établissements et de l’appel HODACE.
 
@@ -16,8 +16,9 @@ Pour reprendre sans le fil d’origine, lire d’abord le bloc ci-dessous. Le [s
 - **[ATL-003](missions/ATL-003.md)** · Sources séparées, pilote Reviewer 2 et assemblage reproductible. Éditer [_src](_src/) et reconstruire [index.html](index.html). Les 37 destinations de ce jalon renvoyaient à leur code. Les contrôles de [TESTS.md](TESTS.md) couvrent aussi le fichier autonome.
 - **[ATL-004](missions/ATL-004.md)** · [Encyclopédie interactive](https://ugadavid.github.io/phd/#encyclopedie) dans Bibliothèque et F1. 33 entrées et cinq outils hors menu, 250 usages dont 15 interventions du chat. Compléter les notices à chaque ajout et rejouer `python tests/encyclopedie.py`.
 - **[ATL-005](missions/ATL-005.md)** · [Régie locale](https://ugadavid.github.io/phd/#coulisses) dans F1. 33 entrées et six destinations hors menu, 260 usages dont 16 interventions du chat. Réglages par navigateur. Rejouer `python tests/coulisses.py` et vérifier les accès depuis un profil vierge puis restreint.
+- **[ATL-006](missions/ATL-006.md)** · [Profils et partage](https://ugadavid.github.io/phd/#profils) depuis F1 et les Coulisses. Sept modèles, sept outils communs hors menu et 33 entrées possibles, 270 usages dont 17 avec le chat. Rejouer `python tests/profils.py`. Une URL avec `profil` doit démarrer sans données personnelles, même avec un lien inconnu.
 - **Règle de clôture** · Chaque GO Atlas inclut la publication sur Pages après essais réussis. En cas d’échec, commit et push sur une branche séparée. Voir [AGENTS.md](AGENTS.md).
-- **Suite proposée** · ATL-006, Profils et partage. Les quatre missions suivantes attendent chacune leur GO.
+- **Suite proposée** · ATL-007, Prévisualisation et dépendances. Les trois missions suivantes attendent chacune leur GO.
 
 ## Repartir d’une copie propre
 
@@ -25,7 +26,7 @@ Pour reprendre sans le fil d’origine, lire d’abord le bloc ci-dessous. Le [s
 2. Depuis la racine, exécuter `python tests/reprise.py`. Pour la vérification en navigateur, suivre [TESTS.md](TESTS.md). Elle bloque les appels externes, dont la mesure de fréquentation.
 3. Pour une visite manuelle, ouvrir `index.html` ou lancer `python -m http.server 8000 --bind 127.0.0.1` puis visiter `http://127.0.0.1:8000/#DC9`. Arrêter le serveur avec Ctrl+C. Une ouverture manuelle connectée peut compter une visite. La consultation ne demande ni serveur applicatif ni outil de compilation. Pour modifier et réassembler le site, consulter [Architecture](ARCHITECTURE.md#assemblage).
 4. Sur la fiche DC9, ouvrir **Reviewer 2**, puis **Le carnet SQL du Pr. Miaou**. Le résultat passe de 1 à 0 en essayant `COUNT(p.id)`. Revenir à la fiche via **Fiche DC9**, ouvrir **Ses 14 ponts**, puis utiliser **Retour**. Vérifier la version dans l’aide.
-5. Pour comparer à l’état de référence, `git hash-object index.html` donnait `e7bab85bd25b3b6aabaafa8ad8e42857931a6b80` au jalon ATL-005, avec les fins de ligne du dépôt. Une différence appelle une lecture du diff et de l’historique. Elle ne justifie jamais un retour automatique en arrière.
+5. Pour comparer à l’état de référence, `git hash-object index.html` donnait `134e12a987ff09baf40670c24907d251c31e0aa8` au jalon ATL-006, avec les fins de ligne du dépôt. Une différence appelle une lecture du diff et de l’historique. Elle ne justifie jamais un retour automatique en arrière.
 
 ## Quel document ouvrir ensuite ?
 

@@ -9,7 +9,7 @@ function rvValid(d){
 function rvFile(n=rvN){
  if(!rvFiles[n]){
  try{
- const raw=localStorage.getItem(rvKey(n)),d=raw===null?rvEmpty():JSON.parse(raw);
+ const raw=atlasLocal.getItem(rvKey(n)),d=raw===null?rvEmpty():JSON.parse(raw);
  if(!rvValid(d))throw Error();
  rvFiles[n]=d
  }catch{rvBad.add(n);rvFiles[n]=rvEmpty()}
@@ -19,7 +19,7 @@ function rvFile(n=rvN){
 function rvSave(n=rvN,remove=false){
  try{
  const s=remove?null:JSON.stringify(rvFile(n));
- if(remove)localStorage.removeItem(rvKey(n));else localStorage.setItem(rvKey(n),s);
- if(localStorage.getItem(rvKey(n))!==s)throw Error();rvBad.delete(n)
+ if(remove)atlasLocal.removeItem(rvKey(n));else atlasLocal.setItem(rvKey(n),s);
+ if(atlasLocal.getItem(rvKey(n))!==s)throw Error();rvBad.delete(n)
  }catch{rvBad.add(n)}
 }

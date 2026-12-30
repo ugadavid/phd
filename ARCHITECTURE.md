@@ -1,6 +1,6 @@
 # Carte technique de l’Atlas
 
-**Repère ATL-005 · alpha-0.27.0.0**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
+**Repère ATL-006 · alpha-0.28.0.0**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
 
 **Attention à l’ordre des données.** Au démarrage, chaque fiche reçoit son numéro depuis sa position dans le tableau `docs`. Des tableaux parallèles attribuent les universités, les séjours et les scénarios. Trier les données sources pour modifier l’affichage pourrait associer une note, un PDF ou une expérience au mauvais doctorat. Trier une copie destinée à la vue et vérifier la correspondance des quinze identifiants.
 
@@ -19,6 +19,14 @@
 | [Commun](_src/commun/) | Accueil, illustrations communes, aide, menu, routage, historique, passerelles et styles partagés. |
 | [Modules](_src/modules/) | Dossiers par domaine. Plusieurs destinations peuvent partager un même domaine. |
 | [PDF.js](_src/pdfjs/) | Moteur déjà embarqué et licence. Conserver les charges encodées intactes. |
+
+### Profils et partage
+
+Le [choix du stockage](_src/modules/coulisses/visite.js) précède toute lecture. Une adresse contenant le paramètre `profil` remplace les adaptateurs `atlasLocal` et `atlasSession` par deux mémoires volatiles, y compris si le lien est incorrect. Le lecteur ne démarre pas IndexedDB en visite. Les prochaines fonctionnalités doivent passer par les adaptateurs et isoler tout autre stockage persistant. Une page sans ce paramètre conserve ses clés existantes.
+
+Les [modèles publics](_src/donnees/profils.json) et leur défaut sont assemblés dans la page. [Partage](_src/modules/coulisses/partage.js) valide un identifiant ou `v1~visibles~discrets~passerellesMasquées`, avec le point pour séparer les identifiants. Accueil permanent, autres modules absents désactivés, dépendances calculées comme dans les Coulisses. Les quatre autorisations ADN sont exclues. Le fragment de départ produit par l’éditeur vient d’une liste de destinations publiques. Les liens personnels sont reconstruits depuis une racine fixe. Seul l’essai utilise la racine en cours.
+
+[Éditeur](_src/modules/coulisses/profils.js) et [facteur](_src/modules/coulisses/facteur.js) sont accessibles depuis les Coulisses, le guide, F1 et `#profils`. La clé `hodace.presentation.v1` contient jusqu’à 100 fiches nommées, séparées du menu actif. L’import limite les fichiers à 8 Kio et accepte seulement `format`, `nom`, `selection` et `depart`. Contrôle du schéma, des identifiants, du départ et des changements concurrents avant écriture. Si la configuration des modèles évolue, rejouer les liens et les fichiers existants.
 
 ### Coulisses
 
@@ -64,12 +72,12 @@ Chercher les symboles ci-dessous avec la recherche dans le fichier. Éviter de c
 Le [catalogue source](_src/donnees/catalogue.json) associé à `const catalogueAtlas=` reste embarqué dans le fichier autonome. Il n’y a aucun téléchargement de données à l’ouverture. Le lien du guide externe se trouve dans `help`. Les identifiants de destination restent stables quand un libellé évolue. Un usage appartient à une seule destination, sous la forme `destination.usage`.
 
 - **groupes** · L’ordre du tableau fixe celui des rubriques. Les couleurs et icônes sont conservées.
-- **destinations** · L’ordre à l’intérieur de chaque groupe fixe celui de ses accès. `hors-menu` exclut les cinq destinations transversales de la projection. Le couple `action` et `valeur` distingue les vues. Le fragment indique un exemple d’adresse et peut être vide ou partagé.
+- **destinations** · L’ordre à l’intérieur de chaque groupe fixe celui de ses accès. `hors-menu` exclut les sept destinations transversales de la projection. Le couple `action` et `valeur` distingue les vues. Le fragment indique un exemple d’adresse et peut être vide ou partagé.
 - **fonctions** · Chaque ligne décrit un objectif. `indices` donne les chaînes à chercher dans le code ou dans le balisage. `chat` signale une action impliquant le personnage. Le pilote de la destination situe le traitement principal, parfois partagé.
 - **liens** · Les entrées inverses sont calculées à partir des liaisons déclarées. `passerelles` consigne l’ordre, l’action et les exceptions par DC dans `bridges`. Un tableau `dc` vide vise tous les doctorats.
 - **requis** et **facultatifs** · Les dépendances désignent les données ou services associés à un outil. Elles sont distinctes de ses liens de navigation et des bibliothèques communes. Un cycle de prérequis fait échouer le contrôle.
 
-Après modification, suivre [TESTS.md](TESTS.md). Le catalogue documente les accès indirects. Seul le menu utilise déjà ses entrées pour le rendu. Le routage, les passerelles et la disponibilité des fonctions conservent leurs gestionnaires actuels. Aucun profil de visibilité n’est activé.
+Après modification, suivre [TESTS.md](TESTS.md). Le catalogue documente les accès indirects. Le menu, le guide et la régie utilisent ses entrées. Tester les routes spécifiques avec un profil restreint.
 
 ## Qui fait quoi dans le code ?
 

@@ -45,13 +45,13 @@ function validDays(s,legacy=false){
  &&Array.isArray(s.order)&&s.order.length===20&&s.order.every(row=>seq(row,4)&&row.length===4)&&chapters.every((_,k)=>lanes.every(j=>new Set(s.order.slice(k*4,k*4+4).map(r=>r[j])).size===4))
 }
 function resumeDays(){
- try{let s=JSON.parse(sessionStorage.getItem(blindKey));if(validDays(s))return s}catch{}
+ try{let s=JSON.parse(atlasSession.getItem(blindKey));if(validDays(s))return s}catch{}
  return startDays()
 }
 let bd=resumeDays();
 function saveDays(){
  let ok=false;
- try{let raw=JSON.stringify(bd);sessionStorage.setItem(blindKey,raw);ok=sessionStorage.getItem(blindKey)===raw}catch{}
+ try{let raw=JSON.stringify(bd);atlasSession.setItem(blindKey,raw);ok=atlasSession.getItem(blindKey)===raw}catch{}
  let msg=$('#blindLocal');
  if(msg)msg.textContent=ok?'Reprise automatique dans cet onglet. Aucun envoi de tes réponses.':'Sauvegarde indisponible. Garde cette page ouverte pour conserver tes choix.'
 }
@@ -101,7 +101,7 @@ const fogLabel='J’ai du mal à me projeter';
 function passLabel(s,i){return s.fog[i]?fogLabel:'Sans préférence'}
 function oldNotebook(){
  let prior;
- try{prior=JSON.parse(sessionStorage.getItem('phd.hodace.blind.v1'))}catch{return ''}
+ try{prior=JSON.parse(atlasSession.getItem('phd.hodace.blind.v1'))}catch{return ''}
  if(!validDays(prior,true)||!prior.marks.some(Boolean))return '';
  return `<details class="oldNotes"><summary>Relire mes choix de la première édition</summary>
  <p>Tes premiers choix restent dans cet onglet. Le nouveau récit commence avec une page blanche. Seuls tes choix dans cette édition compteront.</p>

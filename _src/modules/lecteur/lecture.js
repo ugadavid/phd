@@ -30,7 +30,7 @@ async function parseLocal(file,keep){
 async function importMany(files,request,page){
  if(loadingFiles||!files.length)return;
  if(files.length>15){report.splice(0,report.length,'Choisis au plus 15 fichiers par import.');listLibrary();return}
- loadingFiles=true;let keep=$('#retain').checked;report.length=0;let accepted=[];
+ loadingFiles=true;let keep=!prGuest&&$('#retain').checked;report.length=0;let accepted=[];
  for(const file of files){
  report.push('Lecture de '+file.name+'…');listLibrary();
  try{

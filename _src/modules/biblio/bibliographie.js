@@ -226,7 +226,7 @@ function bAction(act,id,el){
  case 'bxReset':return bChange({...defaultB(),tab:bs.tab});
  case 'bxSave':{
  if(stackB.has(v))stackB.delete(v);else stackB.add(v);
- let saved=true;try{localStorage.setItem(bibKey,JSON.stringify([...stackB]))}catch{saved=false}
+ let saved=true;try{atlasLocal.setItem(bibKey,JSON.stringify([...stackB]))}catch{saved=false}
  if(bs.tab===3&&!bs.item&&!bs.writer)bResults();
  else {el.outerHTML=bMark(shelf[v]);modal.querySelector('[data-act=bxSave][data-val="'+v+'"]')?.focus({preventScroll:true})}
  $('#bNum').textContent=stackB.size;

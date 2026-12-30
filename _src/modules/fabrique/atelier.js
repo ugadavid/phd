@@ -143,7 +143,7 @@ const fxClean=c=>Object.fromEntries(Object.keys(fxDefaults()).map(k=>[k,c[k]]));
 let fxDC=7,fxPage=0,fxStamp=0,fxOK=true,fxTrim=false,fxSays=0,fxArchive=[],fxDraft={},fxMissing=false;
 function fxLoad(){
  let data;
- try{data=JSON.parse(localStorage.getItem(fxKey))}catch{fxOK=false;return}
+ try{data=JSON.parse(atlasLocal.getItem(fxKey))}catch{fxOK=false;return}
  fxDraft={};fxArchive=[];fxOK=true;
 
  for(const {id} of fxCases)if(fxValid(id,data?.draft?.[id]))fxDraft[id]=fxClean(data.draft[id]);
@@ -160,7 +160,7 @@ window.addEventListener('storage',e=>{
 function fxSave(){
  try{
  const raw=JSON.stringify({draft:fxDraft,runs:fxArchive});
- localStorage.setItem(fxKey,raw);fxOK=localStorage.getItem(fxKey)===raw
+ atlasLocal.setItem(fxKey,raw);fxOK=atlasLocal.getItem(fxKey)===raw
  }catch{fxOK=false}
  if($('#fxWarn'))$('#fxWarn').hidden=fxOK
 }

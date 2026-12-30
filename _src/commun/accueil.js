@@ -1,8 +1,8 @@
 const q=$('#q'),modal=$('#modal'),cards=$('#cards'),filters=['axis','country','uni'],label=['Tous les axes','Tous les pays','Universités'],key='phd.hodace.1';
-function read(key){try{return JSON.parse(localStorage.getItem(key))}catch{return null}}
+function read(key){try{return JSON.parse(atlasLocal.getItem(key))}catch{return null}}
 let fav=read(key)||[],compare=[],view=read(key+'view')==='list'?'list':'grid',mode='home',current=0,timer;
 function tell(t){clearTimeout(timer);$('.toast').textContent=t;timer=setTimeout(()=>$('.toast').textContent='',3000)}
-function persist(k,v){try{localStorage.setItem(k,JSON.stringify(v));if(JSON.stringify(read(k))!==JSON.stringify(v))throw Error()}catch{tell('Stockage indisponible. Choix conservé pour cette session seulement.')}}
+function persist(k,v){try{atlasLocal.setItem(k,JSON.stringify(v));if(JSON.stringify(read(k))!==JSON.stringify(v))throw Error()}catch{tell('Stockage indisponible. Choix conservé pour cette session seulement.')}}
 const norm=s=>s.toLowerCase().replace(/œ/g,'oe').normalize('NFD').replace(/\p{M}/gu,'').replace(/[^a-z0-9]+/g,' ').trim();
 const terms=()=>[...new Set(norm(q.value).replace(/\bdc +0?(\d{1,2})\b/g,'dc$1').split(' ').filter(Boolean))];
 function matches(s,t){return t.length>3?s.includes(t):(' '+s+' ').includes(' '+t+' ')}

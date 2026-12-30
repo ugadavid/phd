@@ -20,7 +20,7 @@ function coRows(){
   const list=rows.filter(m=>m.groupe===g.id);
   if(!list.length)return '';
   return `<section style="--coInk:${g.encre};--coTint:${g.fond}"><h2>${icon(g.icone)}${g.titre} <small>${list.length}</small></h2>${list.map(m=>{
-   const id=m.id,missing=coMissing(m,coDraft),has=coBridge.some(b=>b.vers===id),dirty=coChanged(id),on=coEnabled(id,coDraft);
+   const id=m.id,missing=coMissing(m,coDraft),has=coBridge.some(b=>b.vers===id),dirty=coChanged(id,coDraft,prEditing?prDraft:coActive),on=coEnabled(id,coDraft);
    const desc=missing.length&&coMode(id,coDraft)!=='off'?'En attente de '+missing.map(coTitle).join(', '):m.resume;
    return `<article class="coModule ${dirty?'coDirty':''}" data-module="${id}">
    <div class="coInfo"><span>${enBadge(m)}</span><div><h3>${m.titre}${dirty?' <em>modifié</em>':''}</h3><p class="${missing.length&&coMode(id,coDraft)!=='off'?'coWarn':''}">${desc}</p></div></div>
@@ -33,7 +33,8 @@ function coRows(){
 function coSide(){
  const s=coDraft,blocked=coConflicts(s);
  const links=coBridge.filter(b=>(!b.dc.length||b.dc.includes(coDC))&&coInDetail(b.vers,s));
- const tabs=[['menu','Menu'],['dc','Fiches DC'],['dna','ADN']];
+ const tabs=[['menu','Menu'],['dc','Fiches DC']];
+ if(!prEditing)tabs.push(['dna','ADN']); // Les autorisations ADN sont personnelles.
  const preview=coPreview==='menu'?coGroups.map(g=>{
   const ids=coMenu.filter(m=>m.groupe===g.id&&coShown(m.id,s));
   return ids.length?`<details ${coGroup===g.id?'open':''}><summary style="color:${g.encre}">${icon(g.icone)}${g.titre}<small>${ids.length}</small></summary>${ids.map(m=>'<p>'+m.titre+'</p>').join('')}</details>`:''
@@ -48,21 +49,24 @@ function coSide(){
  <p>Les cases « Sur les fiches » règlent les passerelles des doctorats. Les six outils communs restent hors du menu. Le lecteur suit Mes PDF.</p><p>« Garder 7 entrées » prépare la visite universitaire. « Atlas intégral » réactive les accès. Les deux conservent les choix de sources ADN. Vérifie l’aperçu puis clique sur Appliquer. Pour sortir, clique sur le logo HODACE.</p></details>`
 }
 function coBar(){
- const n=coDelta(coDraft,coActive),different=coLast&&coDelta(coLast,coActive);
- return `<div class="coBarInner"><div role="status"><b>${n?n+' module'+(n>1?'s':'')+' à modifier':'Présentation active'}</b><small>${coLabel(coActive)} · ${coCount(coActive,coShown)} au menu</small></div>
+ const n=coDelta(coDraft,prEditing?prDraft:coActive),different=coLast&&coDelta(coLast,coActive);
+ return `<div class="coBarInner"><div role="status"><b>${n?n+' module'+(n>1?'s':'')+' à modifier' :prEditing?'Profil en préparation':'Présentation active'}</b><small>${coLabel(coActive)} · ${coCount(coActive,coShown)} au menu</small></div>
  ${coButton('Restore',icon('west')+' Réglage précédent','','coSecondary',different?'':'disabled')}
  ${coButton('Discard','Annuler','','',n?'':'disabled')}
- ${coButton('Apply','Appliquer '+icon('east'),'','coPrimary',n?'':'disabled')}</div>`
+ ${prEditing?prBtn('Draft','Reprendre le profil','','coPrimary'):coButton('Apply','Appliquer '+icon('east'),'','coPrimary',n?'':'disabled')}</div>`
 }
 function coRender(focus=''){
  host.className='coHost';
  host.innerHTML=`<div class="coWrap ${coStill?'coStill':''}">
  <section class="coHero">
- <div class="coTop"><div class="coMini"><i></i> Régie locale · ${version}</div><h1 tabindex="-1" id="coTitle">Les <em>Coulisses</em></h1>
+ <div class="coTop"><div class="coMini"><i></i> ${prEditing?'Préparation du profil':prGuest?'Régie temporaire':'Régie locale'} · ${version}</div><h1 tabindex="-1" id="coTitle">Les <em>Coulisses</em></h1>
  <p>Choisis ce que tu veux montrer dans ce navigateur. Les autres visiteurs gardent leur Atlas.</p>
  <div class="coTools">${coButton('Seven',icon('enPlay')+' Garder 7 entrées','','coPrimary','title="Préparer les sept étapes universitaires"')}${coButton('Reset','Atlas intégral','','coSecondary')}</div></div>
  ${coButton('Cat',coScene(),'','coArt','aria-label="Demander le journal SQL au régisseur" title="Le journal de bord du Pr. Miaou"')}
  ${coButton('Motion',icon(coStill?'enPlay':'enPause'),'','coMotion','aria-label="Animer le décor" '+coPressed(!coStill))}</section>
+ <div class="prEntry">${prBtn('Home',icon('prMail')+' Profils et partage','','coSecondary')}
+ <span>${prEditing?'Ajuste les accès puis reprends le profil sans modifier le menu actif.':'Sept modèles ou ta propre sélection, à tester et à envoyer.'}</span>
+ ${prBtn('Draft',prEditing?'Reprendre le profil':'Partager cette sélection','','coPrimary')}</div>
  ${coCat?`<aside class="coJoke"><b>Pr. Miaou · Régisseur</b> « J’ai bien attribué les droits à tout le monde. »<code>GRANT SELECT ON croquettes TO PUBLIC</code>« Ils sont quatorze à lire le menu. Qui a accordé le DELETE ? » ${coButton('Cat','Fermer')}</aside>`:''}
  ${coWarning?'<p role="alert" class="coAlert coWarn">'+coWarning+'</p>':''}
  <div id="coSummary">${coSummary()}</div>
@@ -71,11 +75,12 @@ function coRender(focus=''){
  <select aria-label="Rubrique" id="coGroup">${options([['','Toutes les rubriques'],...coGroups.map(g=>[g.id,g.titre])],coGroup)}</select>
  ${coButton('Clear','Effacer')}</div><div id="coRows">${coRows()}</div></div>
  <aside class="coSide">${coSide()}</aside></div>
- <p class="coNote">Les nombres décrivent le projet de présentation. Aucun profil n’est envoyé au serveur. Masquer un outil ne protège pas son contenu. Les réglages s’appliquent ici et aux prochaines ouvertures dans ce navigateur.</p>
+ <p class="coNote">Les nombres décrivent le projet de présentation. Les noms et les données de travail restent hors des liens. Masquer un outil ne protège pas son contenu. ${prGuest?'Les réglages disparaissent au rechargement.':'Les réglages appliqués seront repris aux prochaines ouvertures dans ce navigateur.'}</p>
  <div class="coBar">${coBar()}</div></div>`;
  if(focus)host.querySelector(focus)?.focus({preventScroll:true})
 }
 function coOpen(){
+ prEditing=false;
  rememberHere();coDraft=coCopy(coActive);coQ=coGroup=coFilter='';coPreview='menu';coCat=false;
  setAtlas('coulisses');finishWalk();$('#coTitle').focus({preventScroll:true})
 }
@@ -97,8 +102,8 @@ function coAction(a,el){
   coPreview=k;host.querySelector('.coSide').innerHTML=coSide();
   host.querySelector('[data-act=coPreview][data-key="'+k+'"]').focus({preventScroll:true});return
  }
- if(a==='coDiscard')coDraft=coCopy(coActive);
- if(a==='coRestore'&&coLast)coDraft=coCopy(coLast);
+ if(a==='coDiscard')coDraft=coCopy(prEditing?prDraft:coActive);
+ if(a==='coRestore'&&coLast){coDraft=coCopy(coLast);if(prEditing)coDraft.mute=[...coActive.mute]}
  if(a==='coReset'||a==='coSeven'){
   coDraft={...coBlank(),mute:[...coDraft.mute]};coQ=coGroup=coFilter='';coPreview='menu';
   if(a==='coSeven')for(const m of coModules)if(!coSeven.includes(m.id))coDraft.modes[m.id]='off'

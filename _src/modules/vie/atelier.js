@@ -176,12 +176,12 @@ function mvDuo(){
 const mvKey='hodace.vie.budgets.1',mvBlank=()=>Array(6).fill('');
 function mvRead(){
  let cache;
- try{cache=JSON.parse(sessionStorage.getItem(mvKey))}catch{}
+ try{cache=JSON.parse(atlasSession.getItem(mvKey))}catch{}
  return mvData.map((_,i)=>mvBlank().map((_,j)=>typeof cache?.[i]?.[j]==='string'?cache[i][j].slice(0,12):''))
 }
 let mvCash=mvRead();
 function mvSave(){
- try{sessionStorage.setItem(mvKey,JSON.stringify(mvCash));return sessionStorage.getItem(mvKey)===JSON.stringify(mvCash)}catch{return false}
+ try{atlasSession.setItem(mvKey,JSON.stringify(mvCash));return atlasSession.getItem(mvKey)===JSON.stringify(mvCash)}catch{return false}
 }
 const mvCents=v=>{
  let s=v.trim().replace(/[\u00a0\u202f]/g,' ').replace(',','.');

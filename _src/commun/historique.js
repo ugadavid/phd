@@ -1,6 +1,6 @@
 const walkKey='hodace.path.v1.',previous=history.state?.hodaceWalk;
 let walk=previous?.key||crypto.randomUUID(),at=previous?.n||0,steps=[],rewinding=false,requestPage=1,readyWalk=false;
-try{if(previous)steps=JSON.parse(sessionStorage.getItem(walkKey+walk))||[]}catch{}
+try{if(previous)steps=JSON.parse(atlasSession.getItem(walkKey+walk))||[]}catch{}
 if(!steps[at]){steps=[];at=0}
 history.scrollRestoration='manual';
 const nowLayer=()=>!modal.open?'':reader?'lecture':current?'fiche':$('#collection')?'biblio':$('#modalTitle').textContent;
@@ -27,6 +27,7 @@ function caption(f){
  if(f.pane===bName)return bCaption(f.bState);if(f.pane===blindName)return f.round!==bd.stamp?'À l’aveugle':f.stage===20?'À l’aveugle · Bilan':'À l’aveugle · '+numDay(f.stage);if(f.pane==='Orientation')return 'Orientation · '+qsteps[f.stage??0];if(f.pane==='fiche')return 'Synthèse · DC'+f.id;
  if(f.pane==='biblio')return 'Mes PDF'+(f.id?' · DC'+f.id:'');
  if(f.pane)return f.pane;
+ if(f.atlas==='profils')return 'Profils et partage';
  if(f.atlas==='coulisses')return 'Les Coulisses';
  if(f.atlas==='encyclopedie')return enCaption(f.enState);
  if(f.atlas==='reviewer')return 'Reviewer 2 · DC'+f.reviewerState[0]+' · '+rvSteps[f.reviewerState[1]];
@@ -69,7 +70,7 @@ function keepWalk(){
  // Only public catalogue choices survive reload. A private query or draft lives in memory.
  try{
  let clean=steps.map(({q,dock,mark,stamp,opened,pick,...s})=>({...s,enState:s.enState?{...s.enState,query:''}:null,bState:s.bState?{...s.bState,query:""}:null,dock:dock&&dock.type!=='edit'?{type:dock.type,y:dock.y,meaning:dock.meaning,query:''}:null}));
- sessionStorage.setItem(walkKey+walk,JSON.stringify(clean))
+ atlasSession.setItem(walkKey+walk,JSON.stringify(clean))
  }catch{}
 }
 function address(f){
@@ -174,7 +175,7 @@ function replay(f){
  else if(f.pane==='HODACE 2027')apply();
  if(modal.open&&f.pane!=='lecture')modal.scrollTop=f.my;
  paintWalk();
- if(atlas&&atlas!=='coulisses'&&atlas!=='encyclopedie'&&atlas!=='reviewer'&&atlas!=='ponts'&&atlas!=='neri'&&atlas!=='illusions'&&atlas!=='brain'&&atlas!=='court'&&atlas!=='accidents'&&atlas!=='frontiers'&&atlas!=='press'&&atlas!=='factory'&&atlas!=='tree'&&atlas!=='detective'&&atlas!=='life'&&atlas!=='time'&&atlas!=='xvi'&&atlas!=='people'&&atlas!=='dna'&&atlas!=='trails'&&atlas!=='lab'){$('.viewport').scrollTo(f.vx,f.vy);$('.inspector').scrollTop=f.sy;if($('.times'))$('.times').scrollLeft=f.tx}
+ if(atlas&&atlas!=='profils'&&atlas!=='coulisses'&&atlas!=='encyclopedie'&&atlas!=='reviewer'&&atlas!=='ponts'&&atlas!=='neri'&&atlas!=='illusions'&&atlas!=='brain'&&atlas!=='court'&&atlas!=='accidents'&&atlas!=='frontiers'&&atlas!=='press'&&atlas!=='factory'&&atlas!=='tree'&&atlas!=='detective'&&atlas!=='life'&&atlas!=='time'&&atlas!=='xvi'&&atlas!=='people'&&atlas!=='dna'&&atlas!=='trails'&&atlas!=='lab'){$('.viewport').scrollTo(f.vx,f.vy);$('.inspector').scrollTop=f.sy;if($('.times'))$('.times').scrollLeft=f.tx}
  window.scrollTo(f.x,f.y)
  }finally{rewinding=false}
 }
@@ -189,6 +190,7 @@ function browseClick(e){
  if(!el||el.closest('.walkmenu'))return;
  if(el.tagName==='A'&&(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0))return;
  let a=el.dataset.act;
+ if(a&&/^pr[A-Z]/.test(a))return prAction(a,el);
  if(a&&/^co[A-Z]/.test(a))return coAction(a,el);
  if(a?.startsWith('vt'))return vtAction(a,el);
  if(vtFlying)vtStop();

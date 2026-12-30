@@ -10,6 +10,7 @@ function database(){
  return dbp
 }
 async function dbOp(action,value){
+ if(prGuest)throw Error('Visite temporaire');
  const db=await database();return new Promise((ok,no)=>{
  const trans=db.transaction('docs',action.startsWith('get')?'readonly':'readwrite'),os=trans.objectStore('docs');
  const req=value===undefined?os[action]():os[action](value);
@@ -20,6 +21,7 @@ async function storeCopy(x){
  if(!check||check.stamp!==x.stamp||check.pages.length!==x.pages.length||check.file.size!==x.file.size)throw Error('Échec de la relecture')
 }
 async function bootLibrary(){
+ if(prGuest)return;
  try{for(const r of await dbOp('getAll')){
  if(Number.isInteger(r.id)&&docs[r.id-1]&&r.file instanceof Blob&&Array.isArray(r.pages)&&r.pages.every(p=>Array.isArray(p)&&p.every(z=>typeof z.text==='string')))savedDocs.set(r.id,r)
  }}catch{report.push('Stockage local indisponible. La lecture reste possible pendant cette session.')}
@@ -34,6 +36,11 @@ function manage(request=0,page=1){requestPage=page;if(!request)landmark=null;
  current=0;originDoc=request;
  let d=docs[request-1];
  show('Bibliothèque locale','<h2>'+(d?'Ouvrir le texte de '+d.code:'Mes PDF HODACE')+'</h2><p>Depuis '+sourceLink()+', télécharge les fiches de ton choix sur ton ordinateur. Sélectionne ensuite un ou plusieurs PDF. Le lecteur reconnaît chaque sujet et extrait son texte ici.</p><div id="dropbox">'+icon('pdf')+'<strong>Dépose tes fiches HODACE ici</strong><span>De 1 à 15 documents en anglais</span>'+b('pick','Choisir mes PDF','solid')+'<input id="localFiles" type="file" accept=".pdf,application/pdf" multiple hidden></div><label class="remember"><input id="retain" type="checkbox"> Retrouver les fichiers, les notes et les traductions dans ce navigateur</label><p class="fine">Aucun document envoyé au site. Par défaut, le rechargement efface les nouveaux imports. Si tu coches cette option, les données restent sur ce profil de navigateur, dans le stockage partagé par les pages de ugadavid.github.io. Utilise uniquement les fiches HODACE.</p><div id="fileStatus" role="status"></div><div id="collection"></div><p class="fine">© [Université Grenoble Alpes] – All rights reserved. Les originaux restent inchangés. La lecture française automatique est personnelle et non officielle.</p>',request?b('returnDetail','Synthèse','outline','data-id="'+request+'"'):'');
+ if(prGuest){
+  const keep=$('#retain');keep.disabled=true;keep.checked=false;
+  keep.closest('label').style.display='none';
+  keep.closest('label').nextElementSibling.textContent='Dans cette visite, les documents et annotations restent en mémoire jusqu’au rechargement.'
+ }
  let box=$('#dropbox'),input=$('#localFiles');
  input.onchange=()=>{const files=[...input.files];input.value='';importMany(files,request,page)};
  box.ondragover=e=>{e.preventDefault();box.classList.add('over')};box.ondragleave=()=>box.classList.remove('over');

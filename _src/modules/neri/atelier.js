@@ -105,14 +105,14 @@ const nrKey='hodace.neri.1',nrNew=()=>({path:[],fly:true,answers:[]});
 let nrGame=nrNew(),nrWarn='',nrTab=0,nrAt=0,nrWord=0,nrTown=0,nrLine=0,nrStop=false;
 function nrLoad(){
  try{
- const str=localStorage.getItem(nrKey);if(!str)return;
+ const str=atlasLocal.getItem(nrKey);if(!str)return;
  const {path,fly,answers}=JSON.parse(str);
  if(!Array.isArray(path)||path.length>15||!path.every(k=>k===0||k===1)||typeof fly!=='boolean'||!Array.isArray(answers)||answers.length>(path.length===15?6:0)||!answers.every(k=>[0,1,2].includes(k)))throw Error();
  nrGame={path,fly,answers}
  }catch{nrWarn='Sauvegarde inaccessible ou illisible. La partie reprend en mémoire.'}
 }
 function nrSave(){
- try{const val=JSON.stringify(nrGame);localStorage.setItem(nrKey,val);if(localStorage.getItem(nrKey)!==val)throw Error();nrWarn=''}
+ try{const val=JSON.stringify(nrGame);atlasLocal.setItem(nrKey,val);if(atlasLocal.getItem(nrKey)!==val)throw Error();nrWarn=''}
  catch{nrWarn='Sauvegarde locale non confirmée. Copie ton voyage avant de partir.'}
 }
 nrLoad();nrAt=nrGame.path.length;

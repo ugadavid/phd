@@ -42,10 +42,10 @@ Pour éviter de répéter les demandes d’accord, le GO d’une mission Atlas a
 
 ## Régie locale · ATL-005
 
-La présentation intégrale reste le défaut. On modifie les entrées du menu et les passerelles dans son propre navigateur. Les prérequis fermés suspendent leurs dépendants. Les choix de réutilisation par le portrait ADN sont indépendants de la disponibilité des écrans. La régie reste joignable par l’aide et `#coulisses`. Ni mot de passe ni droit de publication dans la page. Pour présenter sans ses données, utiliser un profil de navigateur vierge.
+La présentation intégrale reste le défaut. On modifie les entrées du menu et les passerelles dans son propre navigateur. Les prérequis fermés suspendent leurs dépendants. Les choix de réutilisation par le portrait ADN sont indépendants de la disponibilité des écrans. La régie reste joignable par l’aide et `#coulisses`. Ni mot de passe ni droit de publication dans la page. Pour présenter sans ses données, utiliser le lien de visite d’ATL-006.
 
 **Contrôle** · Tester le DC9 en mode discret puis désactivé et vérifier le rétablissement de la lettre de Reviewer 2. Voir [ATL-005](missions/ATL-005.md).
 
-## Ce qui reste ouvert
+## Profils et partage · ATL-006
 
-Les profils nommés, les liens de partage et l’éventuel défaut publié sont à étudier dans [ROADMAP.md](ROADMAP.md). Aucun changement à distance des réglages des autres visiteurs.
+Le lien de visite prime sur le réglage local, qui prime sur le défaut public intégral. Un paramètre inconnu, répété ou invalide ouvre une visite intégrale avec avertissement. Les visiteurs peuvent ajuster temporairement leur menu. Le lien expose seulement les accès et le départ. Le JSON contient aussi le nom. Les modèles publics évoluent par commit, les profils nommés restent locaux. Pour une sélection personnalisée, un futur module absent est initialement désactivé. Voir [ATL-006](missions/ATL-006.md). Aucun changement à distance des réglages des autres visiteurs.

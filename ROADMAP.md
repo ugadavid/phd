@@ -1,6 +1,6 @@
 # Feuille de route de l’Atlas
 
-**30 décembre 2026 · référence alpha-0.27.0.0**. ATL-001, ATL-002, [ATL-003](missions/ATL-003.md), [ATL-004](missions/ATL-004.md) et [ATL-005](missions/ATL-005.md) sont réalisées. Les quatre missions suivantes restent des propositions. Chaque GO Atlas inclut désormais le déploiement après essais réussis selon [AGENTS.md](AGENTS.md).
+**30 décembre 2026 · référence alpha-0.28.0.0**. ATL-001, ATL-002, [ATL-003](missions/ATL-003.md), [ATL-004](missions/ATL-004.md), [ATL-005](missions/ATL-005.md) et [ATL-006](missions/ATL-006.md) sont réalisées. Les trois missions suivantes restent des propositions. Chaque GO Atlas inclut désormais le déploiement après essais réussis selon [AGENTS.md](AGENTS.md).
 
 ## Les neuf missions
 
@@ -47,7 +47,7 @@ Contrôles distincts livrés pour activation, présence dans le menu et présenc
 
 **Réglages éditoriaux à étudier** · Animations complètes, discrètes ou arrêtées, ambiance Atlas ou Planétarium, mascotte bavarde, discrète ou absente, humour complice ou sobre, explications synthétiques ou détaillées, outils expérimentaux et boutons de copie. Respecter les préférences d’accessibilité. Conserver le clin d’œil des trois positions « Activée » de la montgolfière sans neutraliser l’arrêt des animations.
 
-### Profils de présentation proposés
+### Profils de présentation disponibles
 
 | Profil | Sélection de départ |
 |---|---|
@@ -57,9 +57,9 @@ Contrôles distincts livrés pour activation, présence dans le menu et présenc
 | Pédagogie | Laboratoires, simulations et enquêtes |
 | Démonstration | Visite guidée et expériences visuelles |
 | Atlas intégral | Toutes les fonctions livrées |
-| Atelier | Fonctions en développement et contrôles de conception, selon l’accès retenu |
+| Atelier | Outils publics de conception, de vérification et de simulation |
 
-**Diffusion envisagée** · Après le réglage local, étudier des profils nommés partageables et un fichier de configuration publié par Git. Exemples futurs, `?profil=universite`, `?profil=recherche` et `?profil=integral`. Aucune de ces adresses n’active aujourd’hui un profil. Définir la priorité entre lien, choix local et défaut publié, le comportement face à un nom inconnu et les contrôles des imports. Prévoir un aperçu avec des données d’exemple, sans exposer le profil réel du présentateur.
+**[Diffusion livrée](missions/ATL-006.md)** · Les modèles, les sélections et l’ouverture temporaire sont accessibles dans [Profils et partage](https://ugadavid.github.io/phd/#profils). Priorité au lien, puis au menu local, puis au défaut publié. La visite part d’un état vierge. Les transitions et la démonstration guidée restent à travailler.
 
 Une API PHP hébergée séparément reste une option si une administration commune en temps réel devient nécessaire. Une URL non annoncée ou un contenu masqué sur le site public reste accessible. Décider séparément de l’hébergement et de l’authentification de toute commande privilégiée. Ne jamais embarquer de jeton d’écriture dans le navigateur public.
 
@@ -79,4 +79,4 @@ Final facultatif, ouvrir la prévisualisation des Coulisses et passer à l’Atl
 
 - **Narration documentaire de Découverte** · Produire et contrôler une voix pour les 22 scènes, avec sous-titres ou texte accessible, synchronisation, pause et reprise. Retrouver le brief de production avant d’enregistrer. L’Atlas actuel utilise la voix locale disponible.
 - **Athéna, bibliothécaire intelligente** · Piste distincte autour de questions documentaires, de réponses vérifiables à la page et d’une évaluation sur 50 questions. Maintenir une séparation entre les ressources publiques et une bibliothèque locale personnelle. L’Encyclopédie explique les fonctionnalités. Athéna aiderait à explorer les documents.
-- **À arbitrer** · Portée des futurs profils partagés, visibilité initiale des futures fonctions, traitement des dépendances en mode présentation. Les exemples ci-dessus restent modifiables avant mise en œuvre.
+- **À arbitrer** · Prévisualisation des transitions et présentation pédagogique des dépendances. Les exemples ci-dessus restent modifiables avant mise en œuvre.

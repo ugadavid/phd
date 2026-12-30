@@ -236,7 +236,7 @@ const iqValid=r=>[r.pin,r.cause,r.check].every(x=>[0,1,2].includes(x))&&r.read==
 let iqOK=true,iqN=1,iqPage=0;
 const iqBook=(()=>{
  let saved;
- try{saved=JSON.parse(localStorage.getItem(iqKey))}catch{iqOK=false}
+ try{saved=JSON.parse(atlasLocal.getItem(iqKey))}catch{iqOK=false}
  return iqCases.map((c,i)=>{
   const raw=saved?.[i],r=iqBlank();
   if(raw&&typeof raw==='object'){
@@ -260,7 +260,7 @@ paths.iqGlass='M17 10a7 7 0 1 1-14 0 7 7 0 1 1 14 0M15 15l6 6M7 10a3 3 0 0 1 3-3
 paths.iqFolder='M2 7V4h7l3 3h10v13H2ZM2 10h20';
 paths.iqPin='M14 3l7 7-3 1-4 5-1 4-9-9 4-1 5-4zM8 16l-6 6';
 function iqSave(){
- try{const j=JSON.stringify(iqBook);localStorage.setItem(iqKey,j);iqOK=localStorage.getItem(iqKey)===j}catch{iqOK=false}
+ try{const j=JSON.stringify(iqBook);atlasLocal.setItem(iqKey,j);iqOK=atlasLocal.getItem(iqKey)===j}catch{iqOK=false}
  const note=$('#iqSave');if(note)note.hidden=iqOK
 }
 function iqRoute(){

@@ -1,6 +1,7 @@
 // Compléments éditoriaux du catalogue. Les scènes sont des exemples, sans lecture des choix du visiteur.
 // Clé, durée indicative, niveau (1 à 3), besoins, intérêt scientifique, règle, trois temps de démonstration.
 const enNotes={
+ profils:[3,1,'partager lien envoyer inviter professeur présentation université JSON importer exporter','Comment envoyer une sélection sans mes réponses ?','Les liens ouvrent une visite temporaire. Le nom local est inclus uniquement dans le fichier JSON.','Choisis Présentation universitaire.','Sélectionne la fiche DC9 puis essaie le lien.','Copie le lien ou duplique le modèle pour adapter les accès.'],
  coulisses:[3,1,'administration présentation désactiver cacher module menu accès filtrer régie','Comment adapter les outils à un public sans effacer les essais ?','Le mode discret retire une entrée du menu. La désactivation ferme aussi ses accès et suspend les modules qui en dépendent. Les réglages restent locaux.','Cherche Reviewer 2 et choisis Discret.','Vérifie les accès du DC9 dans l’aperçu.','Applique et ouvre le DC9. Le rapport est encore accessible depuis la fiche.'],
  accueil:[2,1,'chercher sujet oral pays ville moteur filtres','Comment faire émerger une question commune à plusieurs équipes ?','Les termes se cumulent. Un mot peut venir de la synthèse ou de l’index public par page. Seul un PDF local ouvre le passage complet.','Tape « prononciation » dans la recherche de l’accueil.','Réduis les résultats à un pays grâce au filtre.','Passe en liste et compare les sujets qui restent.'],
  decouverte:[6,1,'visite guidée audio narration accessibilité animation voix ambiance','Comment passer de la carte du réseau au quotidien d’un projet ?','La visite enchaîne 22 scènes sur une horloge commune. Changer de décor conserve la position. La voix dépend du navigateur.','Ouvre le sommaire de la visite avec S.','Choisis un portrait et fais une pause avec Espace.','Presse T pour passer au Planétarium sans perdre la scène.'],
@@ -56,6 +57,7 @@ const enAllFlows=[
  ['adn','seizieme','Indices pour suggérer un trio'],['orientation','comparaison','Scores et alertes'],['labo','carnet','Essais et avis'],['orientation','arbre','Pistes à confirmer'],['biblio','lectures','Notices épinglées'],['pdf','lecteur','Document choisi'],['favoris','carte','Filtre des favoris'],['favoris','galaxie','Filtre des favoris']
 ];
 const enQuips={
+ profils:'Le facteur trie les adresses avec DISTINCT. Reste à trouver lequel des trois chats a reçu la lettre.',
  coulisses:'J’ai réglé tous les projecteurs sur moi. La régie appelle ça un problème de distribution.',
  apprenant:'J’ai vidé le cache. Heureusement, j’avais écrit ROLLBACK sur ma patte.',
  illusions:'Je vois un B. Ou treize croquettes. Je réclame une seconde mesure.',

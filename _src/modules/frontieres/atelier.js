@@ -387,7 +387,7 @@ const frKey='hodace.frontieres.1',frChoices=['Piste A','Piste B','Les deux','Je 
 let frN=7,frView=0,frLocal=true;
 function frLoad(){
  let data;
- try{data=JSON.parse(localStorage.getItem(frKey))}catch{frLocal=false}
+ try{data=JSON.parse(atlasLocal.getItem(frKey))}catch{frLocal=false}
  return frDebates.map((_,i)=>[0,1].map(j=>{
  const v=data?.[i]?.[j];return Number.isInteger(v)&&frChoices[v]?v:null
  }))
@@ -502,7 +502,7 @@ async function frAction(a,el){
  if(!confirm('Effacer ton intuition et ton avis pour le DC'+frN+' ?'))return;
  r.fill(null)
  }else r[frView]=id;
- try{localStorage.setItem(frKey,JSON.stringify(frAnswers));frLocal=true}catch{frLocal=false}
+ try{atlasLocal.setItem(frKey,JSON.stringify(frAnswers));frLocal=true}catch{frLocal=false}
  for(const btn of all('[data-act=frVote]'))btn.setAttribute('aria-pressed',String(+btn.dataset.id===r[frView]));
  $('#frCount').textContent=frDone()+'/15';$('#frWarning').textContent=frWarning();
  $('#frResult').textContent=a==='frClear'?'Les deux choix ont été effacés.':frFeedback(frDebates[frN-1]);

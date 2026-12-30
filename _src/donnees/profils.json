@@ -1,0 +1,12 @@
+{
+  "defaut": "integral",
+  "modeles": [
+    {"id":"universite","nom":"Présentation universitaire","icone":"univ","couleur":"#146c65","but":"Du réseau européen à une première manipulation en sept étapes.","modules":["decouverte","carte","galaxie","biblio","comparaison","labo"]},
+    {"id":"recherche","nom":"Recherche scientifique","icone":"book","couleur":"#3f558e","but":"Croiser les publications, les équipes et les débats de méthode.","modules":["biblio","citations","equipes","galaxie","frontieres","tribunal","fabrique","reviewer","ponts"]},
+    {"id":"candidat","nom":"Candidat","icone":"needle","couleur":"#a54b30","but":"Comparer les sujets et se projeter dans les villes et les équipes.","modules":["orientation","aveugle","comparaison","favoris","carte","temps","vie","equipes","adn","labo","carnet"]},
+    {"id":"pedagogie","nom":"Pédagogie","icone":"lab","couleur":"#735187","but":"Animer une séance avec les laboratoires, les enquêtes et les simulations.","modules":["apprenant","illusions","neri","labo","carnet","fabrique","enquetes","arbre","accidents"]},
+    {"id":"demonstration","nom":"Démonstration","icone":"balloon","couleur":"#8a5717","but":"Faire découvrir les paysages, les voix et les expériences visuelles.","modules":["decouverte","carte","galaxie","chemins","neri","illusions","adn","equipes"]},
+    {"id":"integral","nom":"Atlas intégral","icone":"grid","couleur":"#155682","but":"Donner accès à tous les modules disponibles dans cette édition.","modules":"*"},
+    {"id":"atelier","nom":"Atelier","icone":"coKnobs","couleur":"#546773","but":"Explorer les outils publiés de conception et de vérification, sans privilège particulier.","modules":["encyclopedie","fabrique","labo","reviewer","enquetes","arbre","ponts","seizieme"]}
+  ]
+}
