@@ -1,4 +1,9 @@
 function route(){
+ const tour=location.hash.match(/^#visite(?:-([1-7]))?$/);
+ if(tour){
+  if(!vuReady())return vuHome();
+  vu.step=Number(tour[1]||1)-1;setAtlas('visite');return
+ }
  if(location.hash==='#apercu'){setAtlas('coulisses');pvOpen('pvCheck');return}
  if(location.hash==='#profils'){setAtlas('profils');return}
  if(location.hash==='#coulisses'){setAtlas('coulisses');return}

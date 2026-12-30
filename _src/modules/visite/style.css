@@ -1,0 +1,78 @@
+.vuWrap{color:#193a55;padding:18px 0 46px;line-height:1.45}
+.vuWrap button,.vuShare button,.vuInvite a,.vuTabs a,#prVisit button{color:#174f7a;border:1px solid #bfd4e1;background:white;font:inherit;font-weight:650;font-size:.92rem;padding:9px 14px;border-radius:10px;display:inline-flex;align-items:center;justify-content:center;gap:7px;cursor:pointer;text-decoration:none}
+.vuWrap button:hover,.vuInvite a:hover,.vuShare button:hover,.vuTabs a:hover{border-color:#177368;background:#eef9f7}
+.vuTop,.vuTop>b,.vuInvite,.vuShare,.vuTabs,.vuFoot,.vuIntro{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.vuTop,.vuFoot,.vuIntro{justify-content:space-between}
+.vuTop,.vuShare{font-size:.92rem;color:#11675d}
+.vuShare input{max-width:100%;width:320px;padding:8px}
+.vuRail{display:grid;grid-template-columns:repeat(7,1fr);margin:14px 0;gap:6px}
+.vuRail button{padding:10px 2px;gap:6px}
+.vuRail b{background:#e8f2f7;border-radius:100%;width:24px;line-height:24px}
+.vuRail [aria-current],.vuTabs [aria-pressed=true],.vuFoot .vuNext,.vuFinal a{background:#11695f;color:white;border-color:#11695f}
+.vuRail [aria-current] b{color:#125d58;background:#fff3d4}
+.vuStage{background:white;border:1px solid #d5e0e5;border-radius:21px;overflow:hidden;box-shadow:0 10px 32px #1439610c}
+.vuIntro{background:linear-gradient(100deg,#ecf8f6,#eff7fc);position:relative;padding:22px 33% 24px 2.7%;min-height:148px}
+.vuIntro strong{font-size:.8rem;letter-spacing:.085em;text-transform:uppercase;color:#9e451d}
+.vuIntro h1,.vuStage h2{color:#153653;font:700 clamp(1.7rem,2.7vw,2.55rem)/1.13 Georgia,serif;letter-spacing:-.025em;margin:6px 0}
+.vuIntro h1:focus,.vuFinal:focus{outline:none}
+.vuStage h2{font-size:1.55rem;margin:14px 0}
+.vuStage p{margin:8px 0 0;line-height:1.48}
+.vuIntro .vuProf,.vuIntro .vuProf:hover{position:absolute;right:0;bottom:0;width:33%;max-width:412px;padding:0;border:0;background:transparent}
+.vuProf svg,.vuDeck svg,.vuPair svg{display:block;width:100%;height:auto}
+.vuProf:hover svg{filter:drop-shadow(0 1px 5px #f69b59)}
+#vuAside{padding:13px 3%;background:#fff0d7}
+#vuAside code{display:inline-block;overflow-wrap:anywhere;max-width:100%;color:#883914}
+#vuBody{padding:20px 2.7%}
+.vuTabs{gap:7px;margin:0 0 14px}
+.vuDeck{display:grid;grid-template-columns:repeat(5,1fr);gap:8px}
+.vuDeck button{min-width:0;position:relative;padding:0;overflow:hidden;background:var(--paper);color:var(--tone);border:1px solid transparent;display:block;text-align:left}
+.vuDeck button:hover{border-color:var(--tone)}
+.vuDeck svg{height:42px}
+.vuDeck span{display:block;padding:5px 8px;font-size:.86rem;background:#ffffffa8}
+.vuDeck b{margin-right:4px}
+.vuStage .vuNote{border-left:3px solid #d26131;margin-top:16px;padding:7px 12px;background:#fff7ed;font-size:.96rem}
+.vuFoot{border-top:1px solid #e1eaef;padding:14px 2.7%}
+.vuFoot .vuDive{border:0;text-decoration:underline;text-underline-offset:4px}
+.vuPair{display:grid;align-items:center;grid-template-columns:1fr 1fr;gap:4%;min-height:280px}
+.vuPair>*{min-width:0}
+.vuPair .vuMap,.vuSky,.vuAxes{background:#e6f4fb;max-height:335px;border-radius:15px}
+.vuPair .vuSky,.vuAxes{background:#102e48;color:white}
+.vuAxes{padding:14px 22px}
+.vuAxes>div{margin:8px 0}
+.vuAxes b{display:inline-block;margin:4px 5px 4px 0;padding:5px;background:var(--paper);color:var(--tone);border-radius:8px}
+.vuPair .vuTabs{margin-top:12px}
+.vuPaper,.vuFinal{background:var(--paper,#fff6e8);padding:24px;align-self:stretch;border-radius:14px;overflow-wrap:anywhere}
+.vuPaper>b{color:var(--tone,#904118)}
+.vuSlider{display:block;margin:14px 0;font-weight:650}
+.vuSlider output{float:right;color:#9c441b}
+.vuSlider input{display:block;width:100%;height:30px;accent-color:#b44d1c}
+.vuFinal{background:#eef8f3;margin-top:16px;scroll-margin-top:100px}
+.vuFinal .vuTabs{margin:14px 0 0}
+.vuWrap button:focus-visible,.vuShare button:focus-visible{outline:3px solid #da6a21;outline-offset:-3px}
+@media(prefers-reduced-motion:no-preference){.vuFlight{animation:vuLift 3.8s ease-out}}
+@keyframes vuLift{from{transform:translate(24px,92px)}}
+@media(max-width:1050px){
+ .vuRail button{flex-direction:column;font-size:.82rem}
+ .vuDeck{grid-template-columns:repeat(3,1fr)}
+ .vuDeck svg{height:29px}
+}
+@media(max-width:730px){
+ .vuWrap{padding-top:10px}
+ .vuRail button{padding:6px 0}
+ .vuRail span{display:none}
+ .vuTop{gap:5px}
+ .vuTop b,.vuShare button{font-size:.83rem}
+ .vuIntro{padding:16px 15px 86px}
+ .vuIntro .vuProf,.vuIntro .vuProf:hover{width:205px}
+ .vuDeck,.vuPair{grid-template-columns:1fr;gap:12px;min-height:auto}
+ .vuDeck{grid-template-columns:repeat(2,1fr);gap:5px}
+ .vuDeck button{display:flex;justify-content:flex-start;gap:0;flex-wrap:wrap}
+ .vuDeck svg{height:18px}
+ .vuDeck span{width:100%;font-size:.76rem;padding:4px;overflow-wrap:anywhere}
+ .vuFoot .vuDive{order:3;flex:1 0 100%}
+ .vuFoot .vuNext{margin-left:auto}
+ .vuTabs button,.vuFoot button{font-size:.84rem;padding:10px 8px}
+ .vuPaper{padding:15px}
+ .vuStage h2{font-size:1.28rem}
+}
+body:has(.vuWrap) #prVisit button{display:none}

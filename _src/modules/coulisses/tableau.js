@@ -46,7 +46,7 @@ function coSide(){
  <div class="coAlert ${blocked.length?'coWarn':''}">${blocked.length?'<b>En attente d’un prérequis</b>'+blocked.map(m=>`<p>${m.titre} est suspendu. Réactive ${coMissing(m,s).map(coTitle).join(', ')} pour le retrouver.</p>`).join(''):'✓ Tous les prérequis sont satisfaits.'}</div></div>
  <details class="coPanel coHelp"><summary>Comment régler les accès ?</summary>
  <p><b>Visible</b> · Dans le menu et accessible par lien.</p><p><b>Discret</b> · Hors menu et raccourcis d’accueil. Accessible par lien, guide et autres outils.</p><p><b>Désactivé</b> · Accès fermé, données conservées.</p>
- <p>Les cases « Sur les fiches » règlent les passerelles des doctorats. Les huit outils communs restent hors du menu. Le lecteur suit Mes PDF.</p><p>« Garder 7 entrées » prépare la visite universitaire. « Atlas intégral » réactive les accès. Les deux conservent les choix de sources ADN. Vérifie l’aperçu puis clique sur Appliquer. Pour sortir, clique sur le logo HODACE.</p></details>`
+ <p>Les cases « Sur les fiches » règlent les passerelles des doctorats. Les neuf outils communs restent hors du menu. Le lecteur suit Mes PDF.</p><p>« Garder 7 entrées » prépare la visite universitaire. « Atlas intégral » réactive les accès. Les deux conservent les choix de sources ADN. Vérifie l’aperçu puis clique sur Appliquer. Pour sortir, clique sur le logo HODACE.</p></details>`
 }
 function coBar(){
  const n=coDelta(coDraft,prEditing?prDraft:coActive),different=coLast&&coDelta(coLast,coActive);

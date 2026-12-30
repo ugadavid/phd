@@ -9,10 +9,10 @@ Les conditions en vigueur sont celles des établissements et de l’appel offici
 
 ## Reprendre ou maintenir le projet
 
-**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-007](missions/ATL-007.md), l’Atlas passe en alpha-0.29.0.0. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
+**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-008](missions/ATL-008.md), l’Atlas passe en alpha-0.30.0.0. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
 
 - [Sources et assemblage](ARCHITECTURE.md#assemblage) pour les contributeurs. Le fichier `index.html` reste autonome. Dans le catalogue, cliquer sur le pilote pour retrouver le fichier qui gère une destination.
-- [Les 282 usages de l’Atlas](CATALOGUE.md) et [les 18 interventions du Pr. Miaou](CATALOGUE.md#miaou).
+- [Les 294 usages de l’Atlas](CATALOGUE.md) et [les 19 interventions du Pr. Miaou](CATALOGUE.md#miaou).
 
 - [Inventaire des 33 accès](FONCTIONNALITES.md) et [carte du code et des données](ARCHITECTURE.md).
 - [Consignes de contribution](AGENTS.md), [décisions](DECISIONS.md) et [tests reproductibles](TESTS.md).
@@ -36,6 +36,22 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## Visite universitaire · alpha-0.30.0.0
+
+**[Visite universitaire](https://ugadavid.github.io/phd/?profil=universite#visite) · environ cinq minutes**. Ouvrir directement cette invitation ou passer par F1 → Visite universitaire. Dans Profils et partage, choisir Présentation universitaire. « Copier l’invitation » reprend toujours le début du parcours guidé. « Copier le lien » conserve la présentation libre avec son propre point de départ.
+
+1. Filtrer les quinze sujets par IA puis IA et prononciation. Cliquer sur une carte pour ouvrir la fiche et revenir.
+2. Dans Découverte, passer des villes aux séjours et aux trois axes. Le film complet s’ouvre en pause.
+3. Suivre les séjours du DC7 à Grenoble et Lille.
+4. Croiser l’IA avec trois méthodes et lire les renvois aux pages.
+5. Examiner ce que permet d’affirmer la mention de Mora en 2026 dans le DC8.
+6. Comparer les questions, méthodes et résultats visés des deux projets de Barcelone.
+7. Aligner les deux contours simulés puis conclure. La superposition ne suffit pas à démontrer l’apprentissage.
+
+Choisir un numéro pour sauter une étape. Après un détour dans un outil complet, utiliser Retour. Le professeur à la toque défend son plan de salle quand on le touche. La conclusion propose un aperçu des Coulisses et une invitation à explorer l’Atlas intégral dans un nouvel onglet.
+
+Les essais restent en mémoire et disparaissent au rechargement. Aucun PDF ni compte à préparer. Le compteur habituel s’applique une fois par page chargée. Les changements d’étape et l’aperçu ne le relancent pas.
 
 ## Le troisième écran · alpha-0.29.0.0
 
@@ -72,7 +88,7 @@ Ouvre **Aide → Outils → Les Coulisses** (F1 hors fenêtre modale) ou [entre 
 5. Dans **ADN**, quatre cases autorisent séparément la reprise locale des réponses au questionnaire, de l’aventure à l’aveugle, des lectures et du carnet du labo par le portrait. Même un outil fermé peut fournir ses données. Les exemples et les bilans que tu colles restent disponibles.
 6. **Appliquer** enregistre sur ce navigateur. **Annuler** écarte les changements en attente. **Réglage précédent** rappelle la dernière configuration remplacée, à confirmer avec **Appliquer**. **Atlas intégral** rétablit les accès. Les deux raccourcis de présentation conservent les cases ADN.
 
-Le tableau affiche les 33 entrées possibles, dont 32 réglables et l’accueil permanent. Les huit outils communs restent hors du menu. Le lecteur suit Mes PDF. Les compteurs du guide reflètent les destinations actives. Une configuration locale ne rend rien confidentiel. Les réponses et favoris déjà présents peuvent rester visibles. Utilise **Essayer le lien** pour lancer une présentation vierge.
+Le tableau affiche les 33 entrées possibles, dont 32 réglables et l’accueil permanent. Les neuf outils communs restent hors du menu. Le lecteur suit Mes PDF. Les compteurs du guide reflètent les destinations actives. Une configuration locale ne rend rien confidentiel. Les réponses et favoris déjà présents peuvent rester visibles. Utilise **Essayer le lien** pour lancer une présentation vierge.
 
 En cas d’erreur d’écriture, le réglage actif est conservé. Si un autre onglet a changé la configuration, recharge la page avant de continuer. Un fichier local ouvert directement et le site Pages peuvent avoir des stockages distincts. Le chat au casque tient son propre journal SQL fictif.
 

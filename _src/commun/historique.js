@@ -12,7 +12,7 @@ function dockState(){
 }
 function frame(){
  let pane=nowLayer(),vp=$('.viewport');
- return {enState:atlas==='encyclopedie'?enFrame():null,reviewerState:atlas==='reviewer'?[rvN,rvStep]:null,pontState:atlas==='ponts'?pnCurrent():null,neriState:atlas==='neri'?nrFrame():null,illusionState:atlas==='illusions'?[ilN,ilView]:null,brainState:atlas==='brain'?cxState():null,courtState:atlas==='court'?[jtN,jtView]:null,accidentState:atlas==='accidents'?[acN,acPage]:null,frontState:atlas==='frontiers'?[frN,frView]:null,pressState:atlas==='press'?[uneN,uneView]:null,fxState:atlas==='factory'?[fxDC,fxPage,fxStamp]:null,kgState:atlas==='tree'?[kgDC,kgPlan,kgBranch,kgLeaf]:null,iqState:atlas==='detective'?[iqN,iqPage]:null,mvState:atlas==='life'?[mvCity,mvOther,mvMode,mvHour]:null,vtState:atlas==='time'?[vtDoc,vtMonth,vtBase]:null,sxState:atlas==='xvi'?[sxN,sxPane]:null,hcState:atlas==='people'?[hcDC,hcID]:null,dnaState:atlas==='dna'?[dnaLens,dnaPick,dnaDemo]:null,labState:atlas==='lab'?[labId,labPage]:null,trek:atlas==='trails'?{...trek}:null,filmPos:film?[film.i,film.t,film.speed]:null,bState:pane===bName?{...bs}:null,round:pane===blindName?bd.stamp:null,stage:pane===blindName?bd.i:pane==='Orientation'?quizPage:null,opened:pane==='Orientation'?all('details.qresult[open]').map(z=>z.dataset.rank):[],pick:pane==='Comparateur'?[...compare]:null,axisPick:compareAxis,diff:diffMode,tableX:$('.compareTable .scroll')?.scrollLeft||0,atlas,focusId,town,onlyFav,topic,kind,zoom,axisFilter,intersect,mode,view,
+ return {vuStep:atlas==='visite'?vu.step:null,enState:atlas==='encyclopedie'?enFrame():null,reviewerState:atlas==='reviewer'?[rvN,rvStep]:null,pontState:atlas==='ponts'?pnCurrent():null,neriState:atlas==='neri'?nrFrame():null,illusionState:atlas==='illusions'?[ilN,ilView]:null,brainState:atlas==='brain'?cxState():null,courtState:atlas==='court'?[jtN,jtView]:null,accidentState:atlas==='accidents'?[acN,acPage]:null,frontState:atlas==='frontiers'?[frN,frView]:null,pressState:atlas==='press'?[uneN,uneView]:null,fxState:atlas==='factory'?[fxDC,fxPage,fxStamp]:null,kgState:atlas==='tree'?[kgDC,kgPlan,kgBranch,kgLeaf]:null,iqState:atlas==='detective'?[iqN,iqPage]:null,mvState:atlas==='life'?[mvCity,mvOther,mvMode,mvHour]:null,vtState:atlas==='time'?[vtDoc,vtMonth,vtBase]:null,sxState:atlas==='xvi'?[sxN,sxPane]:null,hcState:atlas==='people'?[hcDC,hcID]:null,dnaState:atlas==='dna'?[dnaLens,dnaPick,dnaDemo]:null,labState:atlas==='lab'?[labId,labPage]:null,trek:atlas==='trails'?{...trek}:null,filmPos:film?[film.i,film.t,film.speed]:null,bState:pane===bName?{...bs}:null,round:pane===blindName?bd.stamp:null,stage:pane===blindName?bd.i:pane==='Orientation'?quizPage:null,opened:pane==='Orientation'?all('details.qresult[open]').map(z=>z.dataset.rank):[],pick:pane==='Comparateur'?[...compare]:null,axisPick:compareAxis,diff:diffMode,tableX:$('.compareTable .scroll')?.scrollLeft||0,atlas,focusId,town,onlyFav,topic,kind,zoom,axisFilter,intersect,mode,view,
    filters:filters.map(k=>$('#'+k).value),q:q.value,x:scrollX,y:scrollY,vx:vp?.scrollLeft||0,vy:vp?.scrollTop||0,
    sy:$('.inspector')?.scrollTop||0,tx:$('.times')?.scrollLeft||0,pane,id:reader?.id||current||(pane==='biblio'?originDoc:0),
    page:reader?.p||(pane==='biblio'?requestPage:0),my:modal.scrollTop,
@@ -27,6 +27,7 @@ function caption(f){
  if(f.pane===bName)return bCaption(f.bState);if(f.pane===blindName)return f.round!==bd.stamp?'À l’aveugle':f.stage===20?'À l’aveugle · Bilan':'À l’aveugle · '+numDay(f.stage);if(f.pane==='Orientation')return 'Orientation · '+qsteps[f.stage??0];if(f.pane==='fiche')return 'Synthèse · DC'+f.id;
  if(f.pane==='biblio')return 'Mes PDF'+(f.id?' · DC'+f.id:'');
  if(f.pane)return f.pane;
+ if(f.atlas==='visite')return 'Visite · '+vuPlan[f.vuStep][0];
  if(f.atlas==='profils')return 'Profils et partage';
  if(f.atlas==='coulisses')return 'Les Coulisses';
  if(f.atlas==='encyclopedie')return enCaption(f.enState);
@@ -64,7 +65,7 @@ function caption(f){
 }
 function signature(s){
  const {atlas,focusId,town,onlyFav,topic,kind,axisFilter,intersect,mode,filters,q,pane,id,page,target,dock}=s;
- return JSON.stringify([atlas,atlas?[focusId,town,onlyFav,topic,kind,axisFilter,intersect]:[mode,filters,q],pane,id,page,target,dock?.type,dock?.meaning,dock?.draft?.n.i,s.stage,s.bState,s.trek,s.labState,s.dnaState,s.hcState,s.sxState,s.vtState,s.mvState,s.iqState,s.kgState,s.fxState,s.pressState,s.frontState,s.accidentState,s.courtState,s.brainState,s.illusionState,s.neriState,s.pontState,s.reviewerState,s.enState])
+ return JSON.stringify([atlas,atlas?[focusId,town,onlyFav,topic,kind,axisFilter,intersect]:[mode,filters,q],pane,id,page,target,dock?.type,dock?.meaning,dock?.draft?.n.i,s.stage,s.bState,s.trek,s.labState,s.dnaState,s.hcState,s.sxState,s.vtState,s.mvState,s.iqState,s.kgState,s.fxState,s.pressState,s.frontState,s.accidentState,s.courtState,s.brainState,s.illusionState,s.neriState,s.pontState,s.reviewerState,s.enState,s.vuStep])
 }
 function keepWalk(){
  // Only public catalogue choices survive reload. A private query or draft lives in memory.
@@ -75,6 +76,8 @@ function keepWalk(){
 }
 function address(f){
  let url=new URL(location.href);
+ // Conserver la visite vierge au rechargement, même après un détour sans fragment de visite.
+ if(prGuest&&!url.searchParams.has('profil')&&/^https?:$/.test(url.protocol))url.searchParams.set('profil','universite');
  url.hash=f.pane===filmTitle?'decouverte'+(f.filmPos?.[0]?'-'+(f.filmPos[0]+1):''):f.pane===bName?bHash(f.bState):f.pane===blindName?'aveugle':f.pane==='Orientation'?'orientation':f.pane==='Comparateur'?'comparer':f.pane==='fiche'||f.pane==='lecture'?'DC'+f.id:atlasHash();
  if(url.searchParams.get('croisement')==='ia-multimodalite'&&(f.topic!==0||f.intersect!==1||f.atlas!=='sky'))url.searchParams.delete('croisement');
  if(f.atlas==='sky'&&f.topic===0&&f.intersect===1)url.searchParams.set('croisement','ia-multimodalite');
@@ -136,6 +139,7 @@ function replay(f){
  const closed=coFrameBlock(f);if(closed)return coFallback(closed);
  hideLayer();
  ({atlas,focusId,town,onlyFav,topic,kind,zoom,axisFilter,intersect,mode,view}=f);
+ if(f.vuStep!=null)vu.step=f.vuStep;
  if(f.enState)enRestore(f.enState);
  if(f.reviewerState)rvRestore(...f.reviewerState);
  if(f.pontState)pnRestore(f.pontState);
@@ -178,7 +182,7 @@ function replay(f){
  else if(f.pane==='HODACE 2027')apply();
  if(modal.open&&f.pane!=='lecture')modal.scrollTop=f.my;
  paintWalk();
- if(atlas&&atlas!=='profils'&&atlas!=='coulisses'&&atlas!=='encyclopedie'&&atlas!=='reviewer'&&atlas!=='ponts'&&atlas!=='neri'&&atlas!=='illusions'&&atlas!=='brain'&&atlas!=='court'&&atlas!=='accidents'&&atlas!=='frontiers'&&atlas!=='press'&&atlas!=='factory'&&atlas!=='tree'&&atlas!=='detective'&&atlas!=='life'&&atlas!=='time'&&atlas!=='xvi'&&atlas!=='people'&&atlas!=='dna'&&atlas!=='trails'&&atlas!=='lab'){$('.viewport').scrollTo(f.vx,f.vy);$('.inspector').scrollTop=f.sy;if($('.times'))$('.times').scrollLeft=f.tx}
+ if(atlas&&atlas!=='visite'&&atlas!=='profils'&&atlas!=='coulisses'&&atlas!=='encyclopedie'&&atlas!=='reviewer'&&atlas!=='ponts'&&atlas!=='neri'&&atlas!=='illusions'&&atlas!=='brain'&&atlas!=='court'&&atlas!=='accidents'&&atlas!=='frontiers'&&atlas!=='press'&&atlas!=='factory'&&atlas!=='tree'&&atlas!=='detective'&&atlas!=='life'&&atlas!=='time'&&atlas!=='xvi'&&atlas!=='people'&&atlas!=='dna'&&atlas!=='trails'&&atlas!=='lab'){$('.viewport').scrollTo(f.vx,f.vy);$('.inspector').scrollTop=f.sy;if($('.times'))$('.times').scrollLeft=f.tx}
  window.scrollTo(f.x,f.y)
  }finally{rewinding=false}
 }
@@ -194,6 +198,7 @@ function browseClick(e){
  if(el.tagName==='A'&&(e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||e.button!==0))return;
  let a=el.dataset.act;
  if(['pvHome','pvCheck','pvProfile'].includes(a))return pvOpen(a);
+ if(a&&/^vu[A-Z]/.test(a))return vuAction(a,el);
  if(a&&/^pr[A-Z]/.test(a))return prAction(a,el);
  if(a&&/^co[A-Z]/.test(a))return coAction(a,el);
  if(a?.startsWith('vt'))return vtAction(a,el);

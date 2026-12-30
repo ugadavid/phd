@@ -9,6 +9,7 @@ def run(browser, width):
                               reduced_motion="reduce" if width < 600 else "no-preference")
     page = ctx.new_page()
     page.set_default_timeout(4000)
+    page.set_default_navigation_timeout(15000)  # Chargement du fichier pendant les essais concurrents
     errors, calls = [], []
     page.on("pageerror", lambda error: errors.append(str(error)))
 
@@ -23,13 +24,13 @@ def run(browser, width):
     base = (ROOT / "index.html").as_uri()
     page.goto(base + "#encyclopedie")
     ev, click = page.evaluate, page.click
-    require(ev("enBooks.length===41 && enTotal()===282 && enCats().length===18"), "Catalogue")
+    require(ev("enBooks.length===42 && enTotal()===294 && enCats().length===19"), "Catalogue")
     require(ev("""enBooks.every(m=>enNotes[m.id]?.length===8)
         && enCats().every(([m])=>enQuips[m.id])
         && enTours.length===7 && enTours.every(t=>t[3].split(' ').every(k=>enBy.has(k)))
         && enFlows.every(([a,z])=>enBy.has(a)&&enBy.has(z))
         && enGems.every(id=>enBooks.some(m=>m.fonctions.some(f=>f.id===id)))"""), "Renvois")
-    require(page.locator(".enCard").count() == 41, "Rayons")
+    require(page.locator(".enCard").count() == 42, "Rayons")
     require(ev("document.documentElement.scrollWidth<=innerWidth"), "Largeur du guide")
     if width > 600:
         click(".enMotion")
@@ -69,9 +70,9 @@ def run(browser, width):
     click(".enCrumbs [data-act=enShelf]")
     require(page.input_value("#enQuery") == "SQL", "Retour aux résultats")
     click(".enIllustration")
-    require(page.locator("#enBody .enLine").count() == 18, "Chat")
+    require(page.locator("#enBody .enLine").count() == 19, "Chat")
     click("[data-act=enDistinct]")
-    require("282 usages distincts" in page.inner_text(".enQuery"), "Jointure")
+    require("294 usages distincts" in page.inner_text(".enQuery"), "Jointure")
     click(".enNav [data-key=temps]")
     require(page.url.endswith("/chronologie"), "Chronologie")
     click(".enPane [data-key=temps]")
@@ -127,7 +128,7 @@ def run(browser, width):
                                      for k, h in calls), "Pixel")
     require(not errors and not ctx.service_workers and not ctx.cookies(), errors)
     ctx.close()
-    print(f"{width} px · 41 × 7 chapitres, deux recherches, DBA, verdict, Retour, aide, SQL et pixel OK", flush=True)
+    print(f"{width} px · 42 × 7 chapitres, deux recherches, DBA, verdict, Retour, aide, SQL et pixel OK", flush=True)
 
 
 if __name__ == "__main__":

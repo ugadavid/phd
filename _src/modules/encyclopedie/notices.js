@@ -1,6 +1,7 @@
 // Compléments éditoriaux du catalogue. Les scènes sont des exemples, sans lecture des choix du visiteur.
 // Clé, durée indicative, niveau (1 à 3), besoins, intérêt scientifique, règle, trois temps de démonstration.
 const enNotes={
+ visite:[5,1,'professeurs amphithéâtre démonstration universitaire visite guidée prononciation voix','Comment comparer quinze sujets puis tester une hypothèse ?','L’invitation démarre à la première étape dans une session temporaire.','Resserre les sujets sur IA et prononciation.','Suis les mobilités du DC7, puis vérifie la référence à Mora.','Compare les deux projets et ajuste la courbe orange.'],
  apercu:[3,1,'aperçu prévisualiser dépendances prérequis simulation téléphone mobile ordinateur coupure désactiver','Comment prévoir les effets d’une désactivation ?','Un prérequis fermé suspend les accès dépendants. Les liens facultatifs ne bloquent pas les modules.','Ouvre le troisième écran depuis les Coulisses.','Simule une coupure de la bibliographie et examine les citations.','Rétablis le prérequis en discret puis essaie le menu mobile.'],
  profils:[3,1,'partager lien envoyer inviter professeur présentation université JSON importer exporter','Comment envoyer une sélection sans mes réponses ?','Les liens ouvrent une visite temporaire. Le nom local est inclus uniquement dans le fichier JSON.','Choisis Présentation universitaire.','Sélectionne la fiche DC9 puis essaie le lien.','Copie le lien ou duplique le modèle pour adapter les accès.'],
  coulisses:[3,1,'administration présentation désactiver cacher module menu accès filtrer régie','Comment adapter les outils à un public sans effacer les essais ?','Le mode discret retire une entrée du menu. La désactivation ferme aussi ses accès et suspend les modules qui en dépendent. Les réglages restent locaux.','Cherche Reviewer 2 et choisis Discret.','Vérifie les accès du DC9 dans l’aperçu.','Applique et ouvre le DC9. Le rapport est encore accessible depuis la fiche.'],
@@ -58,6 +59,7 @@ const enAllFlows=[
  ['adn','seizieme','Indices pour suggérer un trio'],['orientation','comparaison','Scores et alertes'],['labo','carnet','Essais et avis'],['orientation','arbre','Pistes à confirmer'],['biblio','lectures','Notices épinglées'],['pdf','lecteur','Document choisi'],['favoris','carte','Filtre des favoris'],['favoris','galaxie','Filtre des favoris']
 ];
 const enQuips={
+ visite:'Le professeur Chat a réussi à mettre tout l’amphi au premier rang.',
  apercu:'Trois écrans, trois emplacements, six permutations. J’ai enfin compris pourquoi le DBA exige un ordre explicite.',
  profils:'Le facteur trie les adresses avec DISTINCT. Reste à trouver lequel des trois chats a reçu la lettre.',
  coulisses:'J’ai réglé tous les projecteurs sur moi. La régie appelle ça un problème de distribution.',

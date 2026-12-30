@@ -28,6 +28,7 @@ function prCard(){
  ${i>=0||!m?prBtn('Name',i>=0?'Renommer / enregistrer':'Enregistrer sous…') :''}
  ${i>=0?prBtn('Delete','Supprimer','','prRed'):''}</div>
  ${prEditor?`<form id="prForm"><label for="prName">Nom du profil</label><div><input required maxlength="60" id="prName" value="${esc(prPending??prTitle)}" placeholder="Ex. Séminaire de janvier" autocomplete="off"><button type="submit" class="coPrimary">Enregistrer</button>${prBtn('Cancel','Annuler','','','type="button"')}</div></form>`:''}
+ ${prSelected==='universite'&&!prEditor?`<div class="prShare"><h3>${icon('univ')} Visite universitaire · 7 étapes</h3><p>Parcours guidé fixe du modèle universitaire, de la sélection des sujets au labo DC8.</p>${vuInvite()}</div>`:''}
  <div class="prShare">
  <h3>${icon('prMail')} Lien de présentation</h3>
  <label for="prStart">Ouvrir sur</label><select id="prStart">${options(prDestinations(prDraft),open)}</select>

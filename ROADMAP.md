@@ -1,6 +1,6 @@
 # Feuille de route de l’Atlas
 
-**30 décembre 2026 · référence alpha-0.29.0.0**. ATL-001, ATL-002, [ATL-003](missions/ATL-003.md), [ATL-004](missions/ATL-004.md), [ATL-005](missions/ATL-005.md), [ATL-006](missions/ATL-006.md) et [ATL-007](missions/ATL-007.md) sont réalisées. Les deux missions suivantes restent des propositions. Chaque GO Atlas inclut désormais le déploiement après essais réussis selon [AGENTS.md](AGENTS.md).
+**30 décembre 2026 · référence alpha-0.30.0.0**. ATL-001, ATL-002, [ATL-003](missions/ATL-003.md), [ATL-004](missions/ATL-004.md), [ATL-005](missions/ATL-005.md), [ATL-006](missions/ATL-006.md), [ATL-007](missions/ATL-007.md) et [ATL-008](missions/ATL-008.md) sont réalisées. ATL-009 reste une proposition. Chaque GO Atlas inclut désormais le déploiement après essais réussis selon [AGENTS.md](AGENTS.md).
 
 ## Les neuf missions
 
@@ -79,4 +79,4 @@ Final facultatif, ouvrir la prévisualisation des Coulisses et passer à l’Atl
 
 - **Narration documentaire de Découverte** · Produire et contrôler une voix pour les 22 scènes, avec sous-titres ou texte accessible, synchronisation, pause et reprise. Retrouver le brief de production avant d’enregistrer. L’Atlas actuel utilise la voix locale disponible.
 - **Athéna, bibliothécaire intelligente** · Piste distincte autour de questions documentaires, de réponses vérifiables à la page et d’une évaluation sur 50 questions. Maintenir une séparation entre les ressources publiques et une bibliothèque locale personnelle. L’Encyclopédie explique les fonctionnalités. Athéna aiderait à explorer les documents.
-- **[Prévisualisation livrée](missions/ATL-007.md)** · Fenêtre interactive, transitions, prérequis et réparations. La visite en sept étapes reste une proposition pour ATL-008.
+- **[Prévisualisation livrée](missions/ATL-007.md)** · Fenêtre interactive, transitions, prérequis et réparations. La [Visite universitaire](https://ugadavid.github.io/phd/?profil=universite#visite) est livrée dans [ATL-008](missions/ATL-008.md).

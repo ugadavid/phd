@@ -43,7 +43,7 @@ function prBanner(){
  if(!prGuest)return;
  const bar=$('#prVisit');
  bar.hidden=false;
- bar.innerHTML=`<div class="wrap"><b>${icon('prMail')} ${esc(prVisit)}</b><span>Visite temporaire · Les essais disparaissent au rechargement.</span></div>`
+ bar.innerHTML=`<div class="wrap"><b>${icon('prMail')} ${esc(prVisit)}</b><span>Visite temporaire · Les essais disparaissent au rechargement.</span>${vuReady()?b('vuHome','Visite guidée','outline'):''}</div>`
 }
 const prDestinations=s=>[['','Accueil de l’Atlas'],...coMenu.filter(m=>m.fragment&&m.id!=='lectures'&&coEnabled(m.id,s)).map(m=>[m.fragment,m.titre]),...docs.map(d=>['#'+d.code,d.code+' · '+d.title])];
 const prAllowed=(s,hash)=>prDestinations(s).some(([v])=>v===hash);

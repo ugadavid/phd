@@ -1,6 +1,6 @@
-# Catalogue de l’Atlas · alpha-0.29.0.0
+# Catalogue de l’Atlas · alpha-0.30.0.0
 
-**282 usages** dans 41 destinations, dont **18 [interventions du Pr. Miaou](#miaou)** dans 17 destinations.
+**294 usages** dans 42 destinations, dont **19 [interventions du Pr. Miaou](#miaou)** dans 18 destinations.
 
 [Ouvrir l’Atlas](https://ugadavid.github.io/phd/) · [Menu et adresses](FONCTIONNALITES.md) · [Passerelles des fiches](#passerelles) · [Guide](README.md)
 
@@ -12,7 +12,7 @@
 | S’orienter | 11 | 103 | 7 |
 | Bibliothèque | 4 | 26 | 1 |
 | Ma sélection | 4 | 10 | 0 |
-| Hors menu | 8 | 56 | 3 |
+| Hors menu | 9 | 68 | 4 |
 
 ### Comment compter ?
 
@@ -30,7 +30,7 @@ Les variantes, formats d’un même export, dessins, répliques automatiques, op
 
 **Ma sélection** · [Mes favoris](#favoris) (1) · [Comparer](#comparaison) (6) · [Mes lectures](#lectures) (1) · [Mon carnet du labo](#carnet) (2)
 
-**Hors menu** · [Fiche d’un doctorat](#fiche) (3) · [Lecteur augmenté](#lecteur) (12) · [Navigation et réglages communs](#navigation) (6) · [Aide](#aide) (1) · [Candidater](#candidature) (2) · [Les Coulisses](#coulisses) (10) · [Profils et partage](#profils) (10) · [Le troisième écran](#apercu) (12)
+**Hors menu** · [Fiche d’un doctorat](#fiche) (3) · [Lecteur augmenté](#lecteur) (12) · [Navigation et réglages communs](#navigation) (6) · [Aide](#aide) (1) · [Candidater](#candidature) (2) · [Les Coulisses](#coulisses) (10) · [Profils et partage](#profils) (10) · [Le troisième écran](#apercu) (12) · [Visite universitaire](#visite) (12)
 
 ## Miaou
 
@@ -56,6 +56,7 @@ Les interventions du professeur, regroupées pour les amateurs de SQL et de mous
 | [Les Coulisses](#coulisses) | Consulter le journal SQL du régisseur |
 | [Profils et partage](#profils) | Découvrir la tournée du facteur et ses adresses distinctes |
 | [Le troisième écran](#apercu) | Recevoir le ticket du chat et de ses trois écrans |
+| [Visite universitaire](#visite) | Vérifier le classement du professeur Chat |
 
 ## Passerelles
 
@@ -96,7 +97,7 @@ La version situe l’outil dans l’histoire du site. Les repères du code aiden
 Chercher et filtrer les fiches.
 
 - **Vues** · Grille ou liste, trois filtres cumulables
-- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · [Les Coulisses](#coulisses) · [Profils et partage](#profils)
+- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · [Les Coulisses](#coulisses) · [Profils et partage](#profils) · [Visite universitaire](#visite)
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Lecteur augmenté](#lecteur)
 - **Prérequis** · — · **Facultatifs** · [Mes favoris](#favoris) · [Comparer](#comparaison)
 - **Données** · Préférence grille ou liste locale, recherche et filtres de la vue
@@ -119,7 +120,7 @@ Chercher et filtrer les fiches.
 Suivre la visite guidée en 22 scènes.
 
 - **Vues** · 22 scènes, #decouverte-2, ?ambiance=atlas ou planetarium
-- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · `#decouverte`
+- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Visite universitaire](#visite) · `#decouverte`
 - **Vers** · [Fiche d’un doctorat](#fiche)
 - **Prérequis** · — · **Facultatifs** · [Carte européenne](#carte) · [Galaxie scientifique](#galaxie)
 - **Données** · Ambiance mémorisée localement, scène dans le parcours
@@ -259,7 +260,7 @@ Explorer 105 duos de doctorats.
 Voir les villes et les séjours.
 
 - **Vues** · #carte, universités et lieux de séjour
-- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [Constellation humaine](#equipes) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · [Navigation et réglages communs](#navigation) · `#carte`
+- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [Constellation humaine](#equipes) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · [Navigation et réglages communs](#navigation) · [Visite universitaire](#visite) · `#carte`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Galaxie scientifique](#galaxie) · [Lecteur augmenté](#lecteur) · [Mes favoris](#favoris)
 - **Prérequis** · — · **Facultatifs** · [Mes favoris](#favoris)
 - **Données** · Filtres et point de vue du parcours
@@ -361,7 +362,7 @@ Explorer sept villes et comparer les budgets.
 Relier les thèmes et les méthodes.
 
 - **Vues** · #galaxie, croisement IA et multimodalité
-- **Accès** · Menu · [Carte européenne](#carte) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Mon ADN scientifique](#adn) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · `#galaxie`
+- **Accès** · Menu · [Carte européenne](#carte) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Mon ADN scientifique](#adn) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · [Visite universitaire](#visite) · `#galaxie`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Chemins de la connaissance](#chemins) · [Mes favoris](#favoris) · [Bibliographie](#biblio)
 - **Prérequis** · — · **Facultatifs** · [Mes favoris](#favoris) · [Lecteur augmenté](#lecteur)
 - **Données** · Notion et croisement dans le parcours
@@ -522,7 +523,7 @@ Choisir dans 20 situations de recherche.
 Essayer les 15 manips.
 
 - **Vues** · #labo-DC1 à #labo-DC15, manipulation, analyse et débriefing
-- **Accès** · Menu · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [Machine à voyager dans le temps](#temps) · [La fabrique d’expériences](#fabrique) · [Le détective scientifique](#enquetes) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Mon carnet du labo](#carnet) · [Fiche d’un doctorat](#fiche) · `#labo`
+- **Accès** · Menu · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [Machine à voyager dans le temps](#temps) · [La fabrique d’expériences](#fabrique) · [Le détective scientifique](#enquetes) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Mon carnet du labo](#carnet) · [Fiche d’un doctorat](#fiche) · [Visite universitaire](#visite) · `#labo`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Bibliographie](#biblio) · [Le détective scientifique](#enquetes) · [Mon carnet du labo](#carnet) · [La fabrique d’expériences](#fabrique)
 - **Prérequis** · — · **Facultatifs** · [Lecteur augmenté](#lecteur) · [Bibliographie](#biblio) · [Le détective scientifique](#enquetes)
 - **Données** · Essais, étapes et avis locaux par projet
@@ -817,7 +818,7 @@ Trouver un outil et en essayer une démonstration.
 Parcourir les références et les auteurs.
 
 - **Vues** · Références, auteurs, #bibliographie-DC7 ou suffixe de notice
-- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Galaxie scientifique](#galaxie) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Laboratoire virtuel](#labo) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Réseau de citations](#citations) · [Mes lectures](#lectures) · [Fiche d’un doctorat](#fiche) · `#bibliographie` (vue partagée)
+- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Galaxie scientifique](#galaxie) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Laboratoire virtuel](#labo) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Réseau de citations](#citations) · [Mes lectures](#lectures) · [Fiche d’un doctorat](#fiche) · [Visite universitaire](#visite) · `#bibliographie` (vue partagée)
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Réseau de citations](#citations) · [Mes lectures](#lectures)
 - **Prérequis** · — · **Facultatifs** · [Lecteur augmenté](#lecteur) · [Mes lectures](#lectures)
 - **Données** · Requête, notice et tri dans le parcours
@@ -913,7 +914,7 @@ Retrouver tes doctorats préférés.
 Confronter jusqu’à trois doctorats.
 
 - **Vues** · Deux ou trois projets, radar et tableau depuis la version 0.3
-- **Accès** · Menu · [Les 15 doctorats](#accueil) · [Questionnaire d’orientation](#orientation) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Mes favoris](#favoris) · [Fiche d’un doctorat](#fiche) · `#comparer`
+- **Accès** · Menu · [Les 15 doctorats](#accueil) · [Questionnaire d’orientation](#orientation) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Mes favoris](#favoris) · [Fiche d’un doctorat](#fiche) · [Visite universitaire](#visite) · `#comparer`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Questionnaire d’orientation](#orientation) · [Lecteur augmenté](#lecteur)
 - **Prérequis** · — · **Facultatifs** · [Questionnaire d’orientation](#orientation)
 - **Données** · Sélection courante de trois projets maximum
@@ -1063,8 +1064,8 @@ Bandeau, parcours et commandes partagées.
 Consulter le guide intégré.
 
 - **Vues** · Présentation, Raccourcis, Version et Outils
-- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Navigation et réglages communs](#navigation) · [Les Coulisses](#coulisses) · [Profils et partage](#profils) · [Le troisième écran](#apercu)
-- **Vers** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Les Coulisses](#coulisses) · [Profils et partage](#profils) · [Le troisième écran](#apercu)
+- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Navigation et réglages communs](#navigation) · [Les Coulisses](#coulisses) · [Profils et partage](#profils) · [Le troisième écran](#apercu) · [Visite universitaire](#visite)
+- **Vers** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Les Coulisses](#coulisses) · [Profils et partage](#profils) · [Le troisième écran](#apercu) · [Visite universitaire](#visite)
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Aucune saisie nécessaire
 - **Clavier** · F1 hors fenêtre modale · Repères fonctionnels du dépôt
@@ -1136,8 +1137,8 @@ Préparer le menu et les accès de ta présentation.
 Préparer un Atlas sur mesure à envoyer.
 
 - **Vues** · Sept modèles, profils nommés, liens et fichiers JSON
-- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Aide](#aide) · [Les Coulisses](#coulisses) · [Le troisième écran](#apercu) · `#profils`
-- **Vers** · [Les Coulisses](#coulisses) · [Aide](#aide) · [Les 15 doctorats](#accueil) · [Le troisième écran](#apercu)
+- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Aide](#aide) · [Les Coulisses](#coulisses) · [Le troisième écran](#apercu) · [Visite universitaire](#visite) · `#profils`
+- **Vers** · [Les Coulisses](#coulisses) · [Aide](#aide) · [Les 15 doctorats](#accueil) · [Le troisième écran](#apercu) · [Visite universitaire](#visite)
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Nom local dans le JSON. Accès et départ dans le lien. Visite temporaire isolée.
 - **Clavier** · Tab et Entrée, sélection du lien si copie manuelle · Profils et partage dans les Coulisses
@@ -1166,7 +1167,7 @@ Préparer un Atlas sur mesure à envoyer.
 Prévisualiser la présentation et vérifier ses dépendances.
 
 - **Vues** · Ordinateur, mobile, prérequis et simulation de coupure
-- **Accès** · [Aide](#aide) · [Les Coulisses](#coulisses) · [Profils et partage](#profils) · `#apercu`
+- **Accès** · [Aide](#aide) · [Les Coulisses](#coulisses) · [Profils et partage](#profils) · [Visite universitaire](#visite) · `#apercu`
 - **Vers** · [Les Coulisses](#coulisses) · [Profils et partage](#profils) · [Aide](#aide) · [Fiche d’un doctorat](#fiche)
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Essais en mémoire dans un cadre isolé. Seuls les réglages repris rejoignent le brouillon.
@@ -1188,5 +1189,37 @@ Prévisualiser la présentation et vérifier ses dépendances.
 | `apercu.annuler` | Annuler les essais successifs ou fermer sans modifier la sélection | `pvUndo` |
 | `apercu.reprendre` | Reporter les réglages dans le brouillon de départ | `pvTake` |
 | `apercu.ecrans` | 🐾 Recevoir le ticket du chat et de ses trois écrans | `pvJoke` |
+
+[Retour au sommaire](#sommaire)
+
+## visite
+
+**Visite universitaire** · Hors menu · outil · alpha-0.30.0.0
+
+Relier quinze sujets à une expérience sur la voix en sept étapes.
+
+- **Vues** · Départ guidé, accès direct aux étapes et exploration libre
+- **Accès** · [Aide](#aide) · [Profils et partage](#profils) · `#visite`
+- **Vers** · [Profils et partage](#profils) · [Aide](#aide) · [Les 15 doctorats](#accueil) · [Découverte](#decouverte) · [Carte européenne](#carte) · [Galaxie scientifique](#galaxie) · [Bibliographie](#biblio) · [Comparer](#comparaison) · [Laboratoire virtuel](#labo) · [Le troisième écran](#apercu)
+- **Prérequis** · — · **Facultatifs** · —
+- **Données** · Essais en mémoire dans la visite temporaire
+- **Clavier** · Tab, Entrée et flèches sur les curseurs · F1 ou Profils et partage
+- **Pilote** · [`vuRender`](_src/modules/visite/atelier.js) · **Action** · `vuHome` · **Icône** · `univ`
+- **Essai** · Ouvrir la visite, comparer DC7 et DC8 et aligner les contours du DC8
+
+| Identifiant | Usage | Repères du code |
+|---|---|---|
+| `visite.inviter` | Copier le lien fixe du parcours guidé | `vuCopyBar` |
+| `visite.etapes` | Naviguer entre les sept étapes | `vuGo` |
+| `visite.tri` | Isoler les deux projets sur IA et prononciation | `vuDocs` |
+| `visite.film` | Situer le réseau en trois scènes | `vuFilm` |
+| `visite.carte` | Suivre les séjours du DC7 | `vuTrip` |
+| `visite.galaxie` | Croiser IA et méthode avec renvois aux pages | `vuGalaxy` |
+| `visite.source` | Distinguer notice établie et rapprochement probable | `vuSource` |
+| `visite.duo` | Comparer les deux projets de Barcelone | `vuCompare` |
+| `visite.voix` | Superposer deux mélodies simulées | `vuLab` |
+| `visite.explorer` | Ouvrir les outils complets au fil de la visite | `vuDive` |
+| `visite.final` | Conclure et explorer l’Atlas intégral | `vuFinal` |
+| `visite.chat` | 🐾 Vérifier le classement du professeur Chat | `vuProfessor` |
 
 [Retour au sommaire](#sommaire)

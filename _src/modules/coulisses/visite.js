@@ -1,5 +1,7 @@
 // Ce choix intervient avant la première lecture d’un atelier, même avec une adresse invalide.
-const prParams=new URLSearchParams(location.search).getAll('profil'),prGuest=prParams.length>0;
+const prParams=new URLSearchParams(location.search).getAll('profil');
+if(!prParams.length&&/^#visite(?:-[1-7])?$/.test(location.hash))prParams.push('universite');
+const prGuest=prParams.length>0;
 function prStorage(key){
  if(!prGuest)return {
   getItem:k=>window[key].getItem(k),setItem:(k,v)=>window[key].setItem(k,v),removeItem:k=>window[key].removeItem(k)

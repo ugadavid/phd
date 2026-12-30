@@ -1,6 +1,10 @@
 # Historique de l’Atlas
 
-## 30 décembre 2026 · ATL-007 · alpha-0.29.0.0
+## 30 décembre 2026 · ATL-008 · alpha-0.30.0.0
+
+[Visite universitaire](missions/ATL-008.md) en sept étapes autour des DC7 et DC8. Douze usages, dont le plan de salle du Pr. Miaou. Lien à copier, accès F1, retours depuis les outils et manipulation de contours de voix.
+
+## 30 décembre 2026 · [ATL-007](https://github.com/ugadavid/phd/commit/15393e32da816ba196ed65db89ada84738ccd576) · alpha-0.29.0.0
 
 [Le troisième écran](missions/ATL-007.md) ajoute douze usages. Visite isolée en deux tailles, transitions et historique indépendant, passerelles par DC, six prérequis à explorer, coupures réversibles et retour au brouillon. Mise à jour du guide, de l’aide et du catalogue.
 

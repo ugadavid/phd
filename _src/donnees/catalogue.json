@@ -3514,7 +3514,8 @@
         "encyclopedie",
         "coulisses",
         "profils",
-        "apercu"
+        "apercu",
+        "visite"
       ],
       "essai": "Appuyer sur F1 puis retrouver le catalogue dans Outils",
       "fonctions": [
@@ -3698,7 +3699,8 @@
         "coulisses",
         "aide",
         "accueil",
-        "apercu"
+        "apercu",
+        "visite"
       ],
       "essai": "Choisir le modèle universitaire et tester le lien sur DC9",
       "fonctions": [
@@ -3908,6 +3910,136 @@
         }
       ],
       "aide": "Prévisualiser depuis les Coulisses ou les profils",
+      "nature": "outil"
+    },
+    {
+      "id": "visite",
+      "titre": "Visite universitaire",
+      "groupe": "hors-menu",
+      "icone": "univ",
+      "resume": "Relier quinze sujets à une expérience sur la voix en sept étapes",
+      "action": "vuHome",
+      "valeur": null,
+      "fragment": "#visite",
+      "repere": "alpha-0.30.0.0",
+      "pilote": "vuRender",
+      "variantes": "Départ guidé, accès direct aux étapes et exploration libre",
+      "clavier": "Tab, Entrée et flèches sur les curseurs",
+      "donnees": "Essais en mémoire dans la visite temporaire",
+      "requis": [],
+      "facultatifs": [],
+      "liens": [
+        "profils",
+        "aide",
+        "accueil",
+        "decouverte",
+        "carte",
+        "galaxie",
+        "biblio",
+        "comparaison",
+        "labo",
+        "apercu"
+      ],
+      "essai": "Ouvrir la visite, comparer DC7 et DC8 et aligner les contours du DC8",
+      "fonctions": [
+        {
+          "id": "visite.inviter",
+          "usage": "Copier le lien fixe du parcours guidé",
+          "indices": [
+            "vuCopyBar"
+          ],
+          "chat": false
+        },
+        {
+          "id": "visite.etapes",
+          "usage": "Naviguer entre les sept étapes",
+          "indices": [
+            "vuGo"
+          ],
+          "chat": false
+        },
+        {
+          "id": "visite.tri",
+          "usage": "Isoler les deux projets sur IA et prononciation",
+          "indices": [
+            "vuDocs"
+          ],
+          "chat": false
+        },
+        {
+          "id": "visite.film",
+          "usage": "Situer le réseau en trois scènes",
+          "indices": [
+            "vuFilm"
+          ],
+          "chat": false
+        },
+        {
+          "id": "visite.carte",
+          "usage": "Suivre les séjours du DC7",
+          "indices": [
+            "vuTrip"
+          ],
+          "chat": false
+        },
+        {
+          "id": "visite.galaxie",
+          "usage": "Croiser IA et méthode avec renvois aux pages",
+          "indices": [
+            "vuGalaxy"
+          ],
+          "chat": false
+        },
+        {
+          "id": "visite.source",
+          "usage": "Distinguer notice établie et rapprochement probable",
+          "indices": [
+            "vuSource"
+          ],
+          "chat": false
+        },
+        {
+          "id": "visite.duo",
+          "usage": "Comparer les deux projets de Barcelone",
+          "indices": [
+            "vuCompare"
+          ],
+          "chat": false
+        },
+        {
+          "id": "visite.voix",
+          "usage": "Superposer deux mélodies simulées",
+          "indices": [
+            "vuLab"
+          ],
+          "chat": false
+        },
+        {
+          "id": "visite.explorer",
+          "usage": "Ouvrir les outils complets au fil de la visite",
+          "indices": [
+            "vuDive"
+          ],
+          "chat": false
+        },
+        {
+          "id": "visite.final",
+          "usage": "Conclure et explorer l’Atlas intégral",
+          "indices": [
+            "vuFinal"
+          ],
+          "chat": false
+        },
+        {
+          "id": "visite.chat",
+          "usage": "Vérifier le classement du professeur Chat",
+          "indices": [
+            "vuProfessor"
+          ],
+          "chat": true
+        }
+      ],
+      "aide": "F1 ou Profils et partage",
       "nature": "outil"
     }
   ]

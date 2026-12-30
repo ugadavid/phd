@@ -49,6 +49,7 @@ function coRouteBlock(){
 }
 function coFrameBlock(f){
  if(!f)return '';
+ if(f.atlas==='visite'){const closed=coSeven.find(id=>!coEnabled(id));if(closed)return closed}
  const sub=f.atlas==='encyclopedie'?f.enState?.id||(f.enState?.view==='carte'?f.enState.center:''):'';
  const layer=f.pane===filmTitle?'decouverte':f.pane===bName?({2:'citations',3:'lectures'}[f.bState?.tab]||'biblio'):f.pane===blindName?'aveugle':({Orientation:'orientation',Comparateur:'comparaison',lecture:'lecteur',biblio:'pdf'})[f.pane];
  return [coAtlas[f.atlas],sub,f.atlas==='lab'&&f.labState?.[0]===-1?'carnet':'',layer,!f.atlas&&f.mode==='favs'?'favoris':''].find(k=>k&&!coEnabled(k))

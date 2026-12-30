@@ -5,6 +5,7 @@ function renderAtlas(){
  labStop();if(atlas==='lab'){document.body.classList.add('exploring');host.hidden=false;labRender();return}
  document.body.classList.toggle('exploring',!!atlas);host.hidden=!atlas;
  if(!atlas){host.innerHTML='';return}
+ if(atlas==='visite')return vuRender();
  if(atlas==='profils')return prRender();
  if(atlas==='coulisses')return coRender();
  if(atlas==='encyclopedie')return enRender();

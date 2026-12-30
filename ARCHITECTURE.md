@@ -1,6 +1,6 @@
 # Carte technique de l’Atlas
 
-**Repère ATL-007 · alpha-0.29.0.0**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
+**Repère ATL-008 · alpha-0.30.0.0**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
 
 **Attention à l’ordre des données.** Au démarrage, chaque fiche reçoit son numéro depuis sa position dans le tableau `docs`. Des tableaux parallèles attribuent les universités, les séjours et les scénarios. Trier les données sources pour modifier l’affichage pourrait associer une note, un PDF ou une expérience au mauvais doctorat. Trier une copie destinée à la vue et vérifier la correspondance des quinze identifiants.
 
@@ -75,12 +75,18 @@ Chercher les symboles ci-dessous avec la recherche dans le fichier. Éviter de c
 5. **Adresses** · `route` interprète le fragment initial. `atlasHash` et `address` produisent l’adresse d’une vue. Une même adresse peut correspondre à plusieurs états d’interface. La fenêtre Mes PDF ne se reconstitue pas par simple partage de l’adresse.
 6. **Parcours** · `rememberHere` mémorise le départ. `frame` capture l’état, `signature` identifie les changements, `finishWalk` met à jour la pile et l’historique, `stepTo` et `replay` restaurent la vue. Tester aussi les filtres, la position, les fenêtres et la reprise après rechargement. Une simple ouverture du menu ne justifie aucune étape.
 
+## Visite universitaire
+
+Le [parcours](_src/modules/visite/atelier.js) suit `coSeven`. Les vues puisent dans `docs`, `filmScenes`, `geo`, `trips`, `science` et `shelf`. Le dernier écran réemploie `labCurve`. Conserver les indices des méthodes et contrôler la notice `7j` si les sources évoluent. [Les dessins](_src/modules/visite/scene.js) et [les styles](_src/modules/visite/style.css) restent autonomes.
+
+Le fragment `#visite` ou `#visite-2` à `#visite-7` sans modèle initialise le profil universitaire avant la lecture des espaces personnels. L’invitation explicite contient `?profil=universite` pour que le profil survive aux détours. Hors de ce modèle, `vuHome` propose une ouverture séparée. L’historique retient le numéro de l’étape, les manipulations restent en mémoire. L’invitation ne sérialise rien de cet état.
+
 ## Source du catalogue
 
 Le [catalogue source](_src/donnees/catalogue.json) associé à `const catalogueAtlas=` reste embarqué dans le fichier autonome. Il n’y a aucun téléchargement de données à l’ouverture. Le lien du guide externe se trouve dans `help`. Les identifiants de destination restent stables quand un libellé évolue. Un usage appartient à une seule destination, sous la forme `destination.usage`.
 
 - **groupes** · L’ordre du tableau fixe celui des rubriques. Les couleurs et icônes sont conservées.
-- **destinations** · L’ordre à l’intérieur de chaque groupe fixe celui de ses accès. `hors-menu` exclut les huit destinations transversales de la projection. Le couple `action` et `valeur` distingue les vues. Le fragment indique un exemple d’adresse et peut être vide ou partagé.
+- **destinations** · L’ordre à l’intérieur de chaque groupe fixe celui de ses accès. `hors-menu` exclut les neuf destinations transversales de la projection. Le couple `action` et `valeur` distingue les vues. Le fragment indique un exemple d’adresse et peut être vide ou partagé.
 - **fonctions** · Chaque ligne décrit un objectif. `indices` donne les chaînes à chercher dans le code ou dans le balisage. `chat` signale une action impliquant le personnage. Le pilote de la destination situe le traitement principal, parfois partagé.
 - **liens** · Les entrées inverses sont calculées à partir des liaisons déclarées. `passerelles` consigne l’ordre, l’action et les exceptions par DC dans `bridges`. Un tableau `dc` vide vise tous les doctorats.
 - **requis** et **facultatifs** · Les dépendances désignent les données ou services associés à un outil. Elles sont distinctes de ses liens de navigation et des bibliothèques communes. Un cycle de prérequis fait échouer le contrôle.

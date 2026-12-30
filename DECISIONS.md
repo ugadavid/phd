@@ -53,3 +53,7 @@ Le lien de visite prime sur le réglage local, qui prime sur le défaut public i
 ## Prévisualisation et dépendances · ATL-007
 
 La fenêtre exécute la présentation vierge dans un cadre isolé. Le compteur, les profils nommés, les fichiers et les données de travail restent en dehors. Les deux tailles testent la mise en page. Les essais ne créent aucune étape dans l’historique principal. Ne jamais valider automatiquement un profil ou un menu depuis cette fenêtre. Un complément facultatif indisponible ne doit pas suspendre le module. Une coupure conserve le réglage des dépendants sauf désactivation explicitement demandée. Voir [ATL-007](missions/ATL-007.md).
+
+## Visite universitaire · ATL-008
+
+L’invitation guidée reste distincte du partage libre et des profils modifiés. Elle ouvre le modèle universitaire temporaire en sept étapes, hors menu, avec une sortie explicite vers une nouvelle visite intégrale. Elle ne contient ni brouillon ni sélection, et n’envoie rien automatiquement. Aucun son ne démarre pendant le parcours. La durée est indicative. Les mobilités sont prévisionnelles, la référence commune reste hypothétique et les courbes sont simulées.
