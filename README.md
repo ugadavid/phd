@@ -7,6 +7,16 @@ Guide indépendant en français des 15 projets doctoraux du réseau européen HO
 
 Les conditions en vigueur sont celles des établissements et de l’appel officiel. Les sources ont été consultées le 28 décembre 2026.
 
+## Reprendre ou maintenir le projet
+
+**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Le jalon documentaire ATL-001 accompagne la version alpha-0.24.0.0 de l’application.
+
+- [Inventaire des 32 accès](FONCTIONNALITES.md) et [carte du code et des données](ARCHITECTURE.md).
+- [Consignes de contribution](AGENTS.md), [décisions](DECISIONS.md) et [tests reproductibles](TESTS.md).
+- [Historique des versions](CHANGELOG.md) et [neuf missions proposées ou réalisées](ROADMAP.md).
+
+Les sections ci-dessous constituent le guide d’utilisation. Les numéros accolés à une fonctionnalité donnent des repères historiques.
+
 ## Utilisation
 
 Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (branche `main`, dossier racine) ou directement dans un navigateur. La recherche locale interroge les fiches françaises et le vocabulaire indexé par page des documents anglais. Les documents originaux restent hébergés par HODACE. Les favoris sont propres à chaque navigateur et à chaque adresse du site. Un pixel de fréquentation est chargé une fois par page. Voir la rubrique Fréquentation.

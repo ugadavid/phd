@@ -1,0 +1,50 @@
+# Recette de reprise · ATL-001
+
+Ces contrôles s’exécutent depuis la racine d’une copie du dépôt. Ils utilisent une bibliothèque vide et ne demandent ni compte, ni PDF, ni historique de conversation. Ils ne modifient pas le site. Les dépendances de test ne servent pas à l’usage de l’Atlas.
+
+## 1. Contrôle sans réseau
+
+Avec Python 3.10 ou plus récent, lancer la commande suivante.
+
+```sh
+python tests/reprise.py
+```
+
+Le test lit les neuf documents Markdown de référence et les chemins locaux indiqués dans leurs liens. Il vérifie la version, les identifiants des projets, les 79 pages indexées, le relevé des 32 accès dans l’ordre du menu, les neuf missions, la présence de l’historique initial et l’image de fréquentation. Il ne consulte pas les liens externes. Il dépend de la structure actuelle du menu et du tableau dans [FONCTIONNALITES.md](FONCTIONNALITES.md). Lors d’une évolution volontaire, adapter les repères au nouveau contrat après vérification.
+
+## 2. Contrôle dans Chromium
+
+Installer Playwright pour Python dans un environnement isolé. L’installation peut télécharger des dépendances. Les commandes suivantes fonctionnent avec un environnement virtuel activé. Sous Windows, `py` peut remplacer `python` si nécessaire.
+
+```sh
+python -m pip install playwright
+python -m playwright install chromium
+python tests/navigation.py
+```
+
+Pour réutiliser un exécutable Chromium compatible installé localement, renseigner la variable d’environnement `CHROMIUM_PATH` avec son chemin et omettre l’installation du navigateur. Les essais ATL-001 ont utilisé Playwright Python 1.62.0 et Chromium disponible sur le poste de test. L’installation à neuf sur un autre système reste à vérifier.
+
+Le script lance un serveur temporaire sur `127.0.0.1` et un port libre. Il ouvre des profils de test séparés à **1 440 et 390 px**, avec réduction des animations. Il bloque les requêtes vers l’extérieur avant l’ouverture de l’Atlas. Il signale les destinations externes inattendues et les erreurs JavaScript non interceptées.
+
+- Sur chaque largeur, ouvrir DC9, compter les raccourcis, passer au manuscrit de Reviewer 2 et vérifier les deux résultats SQL.
+- Revenir à la fiche, ouvrir les 14 ponts de DC9 parmi les 105 duos et revenir à la fiche avec Retour.
+- Vérifier une tentative pour le pixel invisible, aucune autre pendant cette navigation, puis une nouvelle tentative au rechargement. Contrôler l’absence d’en-têtes Referer et Cookie sur la requête.
+- Parcourir les 32 accès en repartant de l’accueil pour chacun, vérifier les fragments initiaux et distinguer les vues qui partagent la même adresse. Un chargement complet par entrée est volontaire. Le service de comptage ne reçoit rien.
+
+Le script termine avec deux lignes de réussite. En cas d’échec, relever la commande, la version, la largeur, l’accès et le premier message d’erreur. Pour un menu différent, comparer `guideGroups` au relevé. Pour un défaut de Retour, inspecter `frame`, `signature` et `replay` avant toute correction. Ne pas supprimer les données réelles pour remettre le test au vert.
+
+## 3. Vérifications manuelles selon les changements
+
+| Parcours | Résultat à examiner |
+|---|---|
+| Aide F1, puis fin de fenêtre et réouverture | Présentation, Raccourcis, Version et Outils restent accessibles au clavier. |
+| Accueil, filtres, fiche, expérience, Retour | Sélection, vue, focus et position restent cohérents. Comparer à 930 et 931 px. |
+| Découverte, changement d’ambiance et pause | La scène se poursuit sans redémarrage. Vérifier la réduction du mouvement et l’absence de voix. |
+| Orientation, jeu à l’aveugle et portrait | La copie contient les résultats attendus, sans révélation prématurée des projets du jeu ni promesse d’admission. |
+| Reviewer 2 | Répondre aux trois avis, modifier la lettre, obtenir un verdict, réviser puis copier les versions. Recharger et contrôler la reprise. |
+| Bibliothèque | Tester un document autorisé dans un profil de test, la persistance choisie, les notes et leur export. Essayer aussi sans stockage, traduction ou presse-papiers disponibles. |
+| Publication de l’application | Comparer les fichiers attendus et les empreintes distantes, vérifier le déploiement Pages puis une interaction sur l’adresse publique. Cette visite peut être comptée. |
+
+## Périmètre
+
+Les deux scripts forment le socle de reprise. Le passage par un bouton ne prouve pas chacune des fonctions qu’il ouvre. Ces contrôles ne qualifient ni les contenus scientifiques, ni tous les scénarios, ni un serveur de comptage réel, ni les appareils physiques. La matrice complète, les profils futurs et les régressions visuelles relèvent d’ATL-009.

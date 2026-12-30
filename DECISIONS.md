@@ -1,0 +1,39 @@
+# Décisions et précautions de reprise
+
+Ce relevé rassemble les règles portées par le guide, les choix visibles dans le code et les observations de reprise du 30 décembre 2026. Les décisions ultérieures doivent indiquer la date, le problème, le choix, son effet et le contrôle permettant de le vérifier.
+
+## 1. Le service rendu
+
+L’Atlas est un guide indépendant en français des quinze doctorats HODACE. Il rapproche des fiches, donne accès aux sources et permet d’expérimenter. Les dates, conditions et exigences doivent être revérifiées dans l’appel et auprès des établissements. Ne pas actualiser une date de consultation sans relecture des sources. Séparer faits documentés, synthèses, scénarios pédagogiques et fictions. Le classement d’orientation ne prédit pas l’admission.
+
+**Contrôle** · Sur une fiche, retrouver les sources et les critères. Sur Reviewer 2, vérifier que les manuscrits et verdicts sont décrits comme fictifs. Respecter le secret du jeu à l’aveugle jusqu’au bilan, y compris dans les raccourcis et les portraits.
+
+## 2. Les documents et les choix restent chez le visiteur
+
+Le site public propose des synthèses et un index. Orienter vers la [page de l’appel](https://www.hodace-msca-dn.eu/call-applications). Ne pas republier les PDF, leur traduction ou leurs textes intégraux. Ne pas ajouter de consultation distante automatique des originaux. Les liens source présents dans les données ne constituent pas une autorisation de diffusion.
+
+L’utilisateur choisit ses fichiers, la conservation locale disponible et les copies ou exports qu’il souhaite effectuer. Un lien partagé ne doit jamais contenir ses réponses, ses notes, ses budgets ou ses extraits. Ne pas publier de sauvegarde de profil, d’export, de capture personnelle ou de clé privée. Les simulations se testent avec des données fictives. Les choix de mémorisation varient selon l’outil.
+
+**Contrôle** · Une copie propre doit fonctionner sans bibliothèque importée et sans profil. Quitter une vue, utiliser Retour, puis recharger. Distinguer une session, une conservation demandée et une copie déclenchée par le visiteur.
+
+## 3. Continuité de la navigation et du dessin
+
+Les lecteurs doivent pouvoir revenir à l’étape précédente après plusieurs actions. Les URL, fiches, liens croisés et l’historique font partie de l’expérience. Respecter les décors Atlas et Planétarium, les illustrations originales, la montgolfière, le téléphérique et les interventions du Pr. Miaou. Le trait d’humour ne doit pas masquer les précautions scientifiques. Les commandes de pause et les préférences de réduction des animations restent effectives.
+
+**Contrôle** · Ouvrir un module depuis une fiche, changer de point de vue et remonter le parcours. Comparer les rendus grand et petit écran, ainsi que l’usage sans animation.
+
+## 4. Fréquentation
+
+Conserver un seul pixel « Y a quelqu’un ? » en fin de document avec sa clé fixe d’Atlas, `hidden`, `alt=""` et `referrerpolicy="no-referrer"`. Aucun cookie ni identifiant de visiteur ajouté par l’intégration. Ni les clics, ni les changements de fragment, ni la reconstruction du menu ne doivent relancer la requête. Le site reste utilisable si elle échoue. Le chargement initial transmet au serveur les informations habituelles de connexion.
+
+**Contrôle** · Bloquer la requête pendant les tests et compter les tentatives. Une par chargement complet, aucune supplémentaire pendant le parcours. Vérifier le détail dans [TESTS.md](TESTS.md).
+
+## 5. Continuité du projet
+
+Le code et la documentation publique de maintenance vivent ensemble dans Git. Une personne doit pouvoir repartir de la branche publiée, sans le fil d’origine ni les fichiers d’un poste particulier. Le code distribué tient actuellement dans un HTML. L’organisation future des sources reste à arbitrer. Les anciens jalons du guide et les tests utiles doivent rester identifiables.
+
+**Contrôle** · Reprendre depuis une copie vierge en suivant [REPRISE.md](REPRISE.md). Une évolution de présentation ne doit jamais provoquer l’effacement d’un profil.
+
+## Ce qui reste ouvert
+
+Les profils, l’Encyclopédie et les Coulisses sont proposés dans [ROADMAP.md](ROADMAP.md). Masquer une entrée n’empêche aujourd’hui ni un lien de fiche ni un accès direct. Lors de l’audit de DC9, le retrait local du bouton Reviewer 2 du menu laissait le bouton de la fiche utilisable. Ne pas confondre visibilité éditoriale et confidentialité. Aucune configuration d’administration partagée n’a été publiée.
