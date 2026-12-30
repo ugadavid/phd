@@ -1,6 +1,8 @@
-# Repères fonctionnels · alpha-0.25.0.1
+# Repères fonctionnels · alpha-0.26.0.0
 
-Voir aussi le [catalogue des usages](CATALOGUE.md), ses [passerelles](CATALOGUE.md#passerelles) et [le Pr. Miaou](CATALOGUE.md#miaou). Les 32 entrées correspondent aux boutons du menu. Certaines ouvrent des vues du même outil. Chaque ligne indique le résultat du clic depuis un profil vide. Les fragments sont des exemples observés, pas des identifiants de fonctionnalités. La colonne « Action » distingue les variantes d’un même bouton par leur valeur.
+Voir aussi le [catalogue des usages](CATALOGUE.md), ses [passerelles](CATALOGUE.md#passerelles) et [le Pr. Miaou](CATALOGUE.md#miaou). Les 33 entrées correspondent aux boutons du menu. Certaines ouvrent des vues du même outil. Chaque ligne indique le résultat du clic depuis un profil vide. Les fragments sont des exemples observés, pas des identifiants de fonctionnalités. La colonne « Action » distingue les variantes d’un même bouton par leur valeur.
+
+Le guide interactif regroupe 38 fiches et 250 usages. [ATL-004](missions/ATL-004.md) détaille les essais. L’Encyclopédie est elle-même comptée une fois dans cet inventaire.
 
 ## Explorer
 
@@ -41,6 +43,7 @@ Voir aussi le [catalogue des usages](CATALOGUE.md), ses [passerelles](CATALOGUE.
 
 | Destination | À quoi sert-elle ? | Action | Fragment initial |
 |---|---|---|---|
+| L’Encyclopédie de l’Atlas | Trouver un outil et en essayer une démonstration | `enHome` | `#encyclopedie` |
 | Bibliographie | Parcourir les références et les auteurs | `openB` | `#bibliographie` |
 | Réseau de citations | Explorer les liens entre publications | `bxTab:2` | `#citations` |
 | Mes PDF | Importer ou lire tes fiches locales | `manage` | — |

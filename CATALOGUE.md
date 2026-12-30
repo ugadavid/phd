@@ -1,6 +1,6 @@
-# Catalogue de l’Atlas · alpha-0.25.0.1
+# Catalogue de l’Atlas · alpha-0.26.0.0
 
-**239 usages** dans 37 destinations, dont **14 [interventions du Pr. Miaou](#miaou)** dans 13 destinations.
+**250 usages** dans 38 destinations, dont **15 [interventions du Pr. Miaou](#miaou)** dans 14 destinations.
 
 [Ouvrir l’Atlas](https://ugadavid.github.io/phd/) · [Menu et adresses](FONCTIONNALITES.md) · [Passerelles des fiches](#passerelles) · [Guide](README.md)
 
@@ -10,7 +10,7 @@
 |---|---:|---:|---:|
 | Explorer | 14 | 87 | 7 |
 | S’orienter | 11 | 103 | 7 |
-| Bibliothèque | 3 | 15 | 0 |
+| Bibliothèque | 4 | 26 | 1 |
 | Ma sélection | 4 | 10 | 0 |
 | Hors menu | 5 | 24 | 0 |
 
@@ -26,7 +26,7 @@ Les variantes, formats d’un même export, dessins, répliques automatiques, op
 
 **S’orienter** · [Questionnaire d’orientation](#orientation) (11) · [Le doctorat à l’aveugle](#aveugle) (8) · [Laboratoire virtuel](#labo) (20) · [La fabrique d’expériences](#fabrique) (12) · [Le détective scientifique](#enquetes) (8) · [Le tribunal scientifique](#tribunal) (8) · [Reviewer 2](#reviewer) (9) · [Les accidents de la recherche](#accidents) (6) · [L’arbre des connaissances](#arbre) (7) · [Mon ADN scientifique](#adn) (7) · [Le seizième doctorat](#seizieme) (7)
 
-**Bibliothèque** · [Bibliographie](#biblio) (10) · [Réseau de citations](#citations) (1) · [Mes PDF](#pdf) (4)
+**Bibliothèque** · [L’Encyclopédie de l’Atlas](#encyclopedie) (11) · [Bibliographie](#biblio) (10) · [Réseau de citations](#citations) (1) · [Mes PDF](#pdf) (4)
 
 **Ma sélection** · [Mes favoris](#favoris) (1) · [Comparer](#comparaison) (6) · [Mes lectures](#lectures) (1) · [Mon carnet du labo](#carnet) (2)
 
@@ -52,6 +52,7 @@ Les interventions du professeur, regroupées pour les amateurs de SQL et de mous
 | [Reviewer 2](#reviewer) | Corriger le comptage des plaintes du chat par LEFT JOIN avec COUNT(p.id) |
 | [Les accidents de la recherche](#accidents) | Ouvrir la note administrative du chat pour le mois |
 | [L’arbre des connaissances](#arbre) | Demander conseil au chat sur sa balançoire |
+| [L’Encyclopédie de l’Atlas](#encyclopedie) | Démêler les doublons du bibliothécaire en comptant les identifiants distincts |
 
 ## Passerelles
 
@@ -92,7 +93,7 @@ La version situe l’outil dans l’histoire du site. Les repères du code aiden
 Chercher et filtrer les fiches.
 
 - **Vues** · Grille ou liste, trois filtres cumulables
-- **Accès** · Menu · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation)
+- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation)
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Lecteur augmenté](#lecteur)
 - **Prérequis** · — · **Facultatifs** · [Mes favoris](#favoris) · [Comparer](#comparaison)
 - **Données** · Préférence grille ou liste locale, recherche et filtres de la vue
@@ -115,7 +116,7 @@ Chercher et filtrer les fiches.
 Suivre la visite guidée en 22 scènes.
 
 - **Vues** · 22 scènes, #decouverte-2, ?ambiance=atlas ou planetarium
-- **Accès** · Menu · `#decouverte`
+- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · `#decouverte`
 - **Vers** · [Fiche d’un doctorat](#fiche)
 - **Prérequis** · — · **Facultatifs** · [Carte européenne](#carte) · [Galaxie scientifique](#galaxie)
 - **Données** · Ambiance mémorisée localement, scène dans le parcours
@@ -142,7 +143,7 @@ Suivre la visite guidée en 22 scènes.
 Suivre une phrase de l’écoute à la réponse.
 
 - **Vues** · Cinq scènes, #cerveau-1 à #cerveau-5
-- **Accès** · Menu · [Fiche d’un doctorat](#fiche) · `#cerveau-1`
+- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#cerveau-1`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Laboratoire virtuel](#labo)
 - **Prérequis** · — · **Facultatifs** · [Laboratoire virtuel](#labo)
 - **Données** · Scène dans le parcours, essai en mémoire
@@ -169,7 +170,7 @@ Suivre une phrase de l’écoute à la réponse.
 Passer six épreuves et examiner ses résultats.
 
 - **Vues** · Six épreuves, #illusions-1 à -6, suffixe -bilan et #illusions-carnet
-- **Accès** · Menu · [Fiche d’un doctorat](#fiche) · `#illusions`
+- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#illusions`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Laboratoire virtuel](#labo)
 - **Prérequis** · — · **Facultatifs** · [Laboratoire virtuel](#labo)
 - **Données** · Essai actif en mémoire et derniers bilans locaux par épreuve
@@ -201,7 +202,7 @@ Passer six épreuves et examiner ses résultats.
 Traverser quinze siècles dans la vallée de Néri.
 
 - **Vues** · Vallée, #evolution-lexique, -vols et -defi. Depuis DC6 et DC12
-- **Accès** · Menu · [Fiche d’un doctorat](#fiche) · `#evolution`
+- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#evolution`
 - **Vers** · [Fiche d’un doctorat](#fiche)
 - **Prérequis** · — · **Facultatifs** · [Fiche d’un doctorat](#fiche)
 - **Données** · Partie locale, décisions, vols et réponses
@@ -229,7 +230,7 @@ Traverser quinze siècles dans la vallée de Néri.
 Explorer 105 duos de doctorats.
 
 - **Vues** · #ponts-A-B, #ponts-catalogue et #ponts-favoris, filtre DC facultatif
-- **Accès** · Menu · [Fiche d’un doctorat](#fiche) · `#ponts-6-9`
+- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#ponts-6-9`
 - **Vers** · [Fiche d’un doctorat](#fiche)
 - **Prérequis** · — · **Facultatifs** · [Fiche d’un doctorat](#fiche)
 - **Données** · Favoris locaux distincts des doctorats, duos vus en mémoire
@@ -255,7 +256,7 @@ Explorer 105 duos de doctorats.
 Voir les villes et les séjours.
 
 - **Vues** · #carte, universités et lieux de séjour
-- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [Constellation humaine](#equipes) · [Fiche d’un doctorat](#fiche) · [Navigation et réglages communs](#navigation) · `#carte`
+- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [Constellation humaine](#equipes) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · [Navigation et réglages communs](#navigation) · `#carte`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Galaxie scientifique](#galaxie) · [Lecteur augmenté](#lecteur) · [Mes favoris](#favoris)
 - **Prérequis** · — · **Facultatifs** · [Mes favoris](#favoris)
 - **Données** · Filtres et point de vue du parcours
@@ -277,7 +278,7 @@ Voir les villes et les séjours.
 Vivre les 36 mois d’un doctorat.
 
 - **Vues** · #temps-DC7-M1-9, 36 mois, calendrier du réseau sur 48 mois
-- **Accès** · Menu · [La une de demain](#gazette) · [Les accidents de la recherche](#accidents) · [Fiche d’un doctorat](#fiche) · `#temps-DC7-M1-9`
+- **Accès** · Menu · [La une de demain](#gazette) · [Les accidents de la recherche](#accidents) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#temps-DC7-M1-9`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Constellation humaine](#equipes) · [Carte européenne](#carte) · [Ma vie de doctorant](#vie) · [Laboratoire virtuel](#labo) · [Bibliographie](#biblio) · [Lecteur augmenté](#lecteur) · [Les accidents de la recherche](#accidents) · [La une de demain](#gazette)
 - **Prérequis** · [Carte européenne](#carte) · **Facultatifs** · [Constellation humaine](#equipes)
 - **Données** · Mois et hypothèse de départ dans le lien
@@ -304,7 +305,7 @@ Vivre les 36 mois d’un doctorat.
 Feuilleter les 15 journaux fictifs de 2035.
 
 - **Vues** · #une-kiosque et #une-DC7-sources
-- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [Les frontières de la connaissance](#frontieres) · [Fiche d’un doctorat](#fiche) · `#une-DC7`
+- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [Les frontières de la connaissance](#frontieres) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#une-DC7`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Machine à voyager dans le temps](#temps) · [Bibliographie](#biblio) · [Les frontières de la connaissance](#frontieres) · [La fabrique d’expériences](#fabrique)
 - **Prérequis** · — · **Facultatifs** · [Machine à voyager dans le temps](#temps) · [Bibliographie](#biblio)
 - **Données** · Numéro et vue dans le parcours
@@ -330,7 +331,7 @@ Feuilleter les 15 journaux fictifs de 2035.
 Explorer sept villes et comparer les budgets.
 
 - **Vues** · Sept villes et quatre heures, jour, comparaison et budget
-- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [Fiche d’un doctorat](#fiche) · `#vie-barcelone-jour-forli-0`
+- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#vie-barcelone-jour-forli-0`
 - **Vers** · [Fiche d’un doctorat](#fiche)
 - **Prérequis** · — · **Facultatifs** · [Fiche d’un doctorat](#fiche)
 - **Données** · Un budget par ville dans la session de l’onglet
@@ -357,7 +358,7 @@ Explorer sept villes et comparer les budgets.
 Relier les thèmes et les méthodes.
 
 - **Vues** · #galaxie, croisement IA et multimodalité
-- **Accès** · Menu · [Carte européenne](#carte) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Mon ADN scientifique](#adn) · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · `#galaxie`
+- **Accès** · Menu · [Carte européenne](#carte) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Mon ADN scientifique](#adn) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · `#galaxie`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Chemins de la connaissance](#chemins) · [Mes favoris](#favoris) · [Bibliographie](#biblio)
 - **Prérequis** · — · **Facultatifs** · [Mes favoris](#favoris) · [Lecteur augmenté](#lecteur)
 - **Données** · Notion et croisement dans le parcours
@@ -380,7 +381,7 @@ Relier les thèmes et les méthodes.
 Explorer 15 débats et 30 publications.
 
 - **Vues** · #frontieres-DC7-etudes et #frontieres-carnet
-- **Accès** · Menu · [La une de demain](#gazette) · [Le tribunal scientifique](#tribunal) · [Les accidents de la recherche](#accidents) · [Fiche d’un doctorat](#fiche) · `#frontieres-DC7`
+- **Accès** · Menu · [La une de demain](#gazette) · [Le tribunal scientifique](#tribunal) · [Les accidents de la recherche](#accidents) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#frontieres-DC7`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [La fabrique d’expériences](#fabrique) · [Le tribunal scientifique](#tribunal) · [La une de demain](#gazette)
 - **Prérequis** · — · **Facultatifs** · [Fiche d’un doctorat](#fiche)
 - **Données** · Intuitions et avis après lecture en local
@@ -407,7 +408,7 @@ Explorer 15 débats et 30 publications.
 Rencontrer les équipes de recherche.
 
 - **Vues** · #constellation-DC7-11 et annuaire
-- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [Fiche d’un doctorat](#fiche) · `#constellation-DC7-11`
+- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#constellation-DC7-11`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Carte européenne](#carte) · [Galaxie scientifique](#galaxie) · [Bibliographie](#biblio) · [Lecteur augmenté](#lecteur)
 - **Prérequis** · — · **Facultatifs** · [Galaxie scientifique](#galaxie) · [Bibliographie](#biblio)
 - **Données** · Équipe et personne dans le parcours
@@ -433,7 +434,7 @@ Rencontrer les équipes de recherche.
 Voyager entre deux notions.
 
 - **Vues** · #chemins-17-0-0-2, notions et méthodes
-- **Accès** · Menu · [Galaxie scientifique](#galaxie) · `#chemins-17-0-0-2`
+- **Accès** · Menu · [Galaxie scientifique](#galaxie) · [L’Encyclopédie de l’Atlas](#encyclopedie) · `#chemins-17-0-0-2`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Galaxie scientifique](#galaxie) · [Bibliographie](#biblio) · [Réseau de citations](#citations) · [Lecteur augmenté](#lecteur)
 - **Prérequis** · [Galaxie scientifique](#galaxie) · **Facultatifs** · [Bibliographie](#biblio) · [Réseau de citations](#citations) · [Lecteur augmenté](#lecteur)
 - **Données** · Étape dans le parcours, questions vues en mémoire
@@ -459,7 +460,7 @@ Voyager entre deux notions.
 Classer les projets selon tes affinités.
 
 - **Vues** · Six étapes et classement, #orientation
-- **Accès** · Menu · [Le doctorat à l’aveugle](#aveugle) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [Comparer](#comparaison) · `#orientation`
+- **Accès** · Menu · [Le doctorat à l’aveugle](#aveugle) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Comparer](#comparaison) · `#orientation`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Comparer](#comparaison) · [Mon ADN scientifique](#adn) · [Lecteur augmenté](#lecteur)
 - **Prérequis** · — · **Facultatifs** · [Comparer](#comparaison) · [Mon ADN scientifique](#adn)
 - **Données** · Profil en mémoire ou sauvegarde locale sur demande
@@ -490,7 +491,7 @@ Classer les projets selon tes affinités.
 Choisir dans 20 situations de recherche.
 
 - **Vues** · Cinq chapitres, vingt situations, réécriture en 0.4.1.0
-- **Accès** · Menu · [Mon ADN scientifique](#adn) · `#aveugle`
+- **Accès** · Menu · [Mon ADN scientifique](#adn) · [L’Encyclopédie de l’Atlas](#encyclopedie) · `#aveugle`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Questionnaire d’orientation](#orientation) · [Mon ADN scientifique](#adn)
 - **Prérequis** · — · **Facultatifs** · [Questionnaire d’orientation](#orientation) · [Mon ADN scientifique](#adn)
 - **Données** · Votes de la session de l’onglet
@@ -518,7 +519,7 @@ Choisir dans 20 situations de recherche.
 Essayer les 15 manips.
 
 - **Vues** · #labo-DC1 à #labo-DC15, manipulation, analyse et débriefing
-- **Accès** · Menu · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [Machine à voyager dans le temps](#temps) · [La fabrique d’expériences](#fabrique) · [Le détective scientifique](#enquetes) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Mon carnet du labo](#carnet) · [Fiche d’un doctorat](#fiche) · `#labo`
+- **Accès** · Menu · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [Machine à voyager dans le temps](#temps) · [La fabrique d’expériences](#fabrique) · [Le détective scientifique](#enquetes) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Mon carnet du labo](#carnet) · [Fiche d’un doctorat](#fiche) · `#labo`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Bibliographie](#biblio) · [Le détective scientifique](#enquetes) · [Mon carnet du labo](#carnet) · [La fabrique d’expériences](#fabrique)
 - **Prérequis** · — · **Facultatifs** · [Lecteur augmenté](#lecteur) · [Bibliographie](#biblio) · [Le détective scientifique](#enquetes)
 - **Données** · Essais, étapes et avis locaux par projet
@@ -558,7 +559,7 @@ Essayer les 15 manips.
 Concevoir, simuler et interpréter un protocole.
 
 - **Vues** · Protocole, résultats, interprétation et #fabrique-carnet
-- **Accès** · Menu · [La une de demain](#gazette) · [Les frontières de la connaissance](#frontieres) · [Laboratoire virtuel](#labo) · [Le tribunal scientifique](#tribunal) · [L’arbre des connaissances](#arbre) · [Fiche d’un doctorat](#fiche) · `#fabrique-DC7`
+- **Accès** · Menu · [La une de demain](#gazette) · [Les frontières de la connaissance](#frontieres) · [Laboratoire virtuel](#labo) · [Le tribunal scientifique](#tribunal) · [L’arbre des connaissances](#arbre) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#fabrique-DC7`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [L’arbre des connaissances](#arbre) · [Le détective scientifique](#enquetes) · [Laboratoire virtuel](#labo)
 - **Prérequis** · — · **Facultatifs** · [L’arbre des connaissances](#arbre) · [Le détective scientifique](#enquetes)
 - **Données** · Protocoles et vingt derniers tirages simulés en local
@@ -590,7 +591,7 @@ Concevoir, simuler et interpréter un protocole.
 Enquêter sur 15 études fictives avec le chat.
 
 - **Vues** · #detective-001 à -015 et #detective-archives
-- **Accès** · Menu · [Laboratoire virtuel](#labo) · [La fabrique d’expériences](#fabrique) · [L’arbre des connaissances](#arbre) · [Fiche d’un doctorat](#fiche) · `#detective-001`
+- **Accès** · Menu · [Laboratoire virtuel](#labo) · [La fabrique d’expériences](#fabrique) · [L’arbre des connaissances](#arbre) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#detective-001`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Laboratoire virtuel](#labo)
 - **Prérequis** · — · **Facultatifs** · [Laboratoire virtuel](#labo)
 - **Données** · Pièces lues, indices, décisions et scores locaux
@@ -618,7 +619,7 @@ Enquêter sur 15 études fictives avec le chat.
 Interroger les témoins et rendre 15 verdicts.
 
 - **Vues** · Audience, -pieces, -delibere, -jugement et #tribunal-registre
-- **Accès** · Menu · [Les frontières de la connaissance](#frontieres) · [Fiche d’un doctorat](#fiche) · `#tribunal-DC9`
+- **Accès** · Menu · [Les frontières de la connaissance](#frontieres) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#tribunal-DC9`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Les frontières de la connaissance](#frontieres) · [La fabrique d’expériences](#fabrique)
 - **Prérequis** · [Les frontières de la connaissance](#frontieres) · **Facultatifs** · —
 - **Données** · Brouillons, notes et verdicts locaux par affaire
@@ -646,7 +647,7 @@ Interroger les témoins et rendre 15 verdicts.
 Défendre un manuscrit face à trois rapports.
 
 - **Vues** · #reviewer2-DC9, étapes -1 à -5, #reviewer2-carnet
-- **Accès** · Menu · [Fiche d’un doctorat](#fiche) · `#reviewer2-DC9`
+- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#reviewer2-DC9`
 - **Vers** · [Fiche d’un doctorat](#fiche)
 - **Prérequis** · — · **Facultatifs** · [Fiche d’un doctorat](#fiche)
 - **Données** · Brouillons, réponses et lettres locales par article
@@ -675,7 +676,7 @@ Défendre un manuscrit face à trois rapports.
 Piloter ta thèse en 36 décisions avec le chat.
 
 - **Vues** · #accidents-DC7 et suffixe -journal
-- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [Fiche d’un doctorat](#fiche) · `#accidents-DC7`
+- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#accidents-DC7`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Machine à voyager dans le temps](#temps) · [Les frontières de la connaissance](#frontieres)
 - **Prérequis** · — · **Facultatifs** · [Machine à voyager dans le temps](#temps)
 - **Données** · Historique local distinct par doctorat
@@ -701,7 +702,7 @@ Piloter ta thèse en 36 décisions avec le chat.
 Faire pousser ses acquis et préparer sa formation.
 
 - **Vues** · Racines et six branches, #arbre-DC7-parcours
-- **Accès** · Menu · [La fabrique d’expériences](#fabrique) · [Mon ADN scientifique](#adn) · [Fiche d’un doctorat](#fiche) · `#arbre`
+- **Accès** · Menu · [La fabrique d’expériences](#fabrique) · [Mon ADN scientifique](#adn) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · `#arbre`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Questionnaire d’orientation](#orientation) · [Mon ADN scientifique](#adn) · [Laboratoire virtuel](#labo) · [Le détective scientifique](#enquetes) · [Bibliographie](#biblio) · [La fabrique d’expériences](#fabrique)
 - **Prérequis** · — · **Facultatifs** · [Questionnaire d’orientation](#orientation) · [Mon ADN scientifique](#adn) · [Laboratoire virtuel](#labo) · [Le détective scientifique](#enquetes) · [Bibliographie](#biblio)
 - **Données** · Niveaux locaux partagés par les parcours, profil facultatif
@@ -728,7 +729,7 @@ Faire pousser ses acquis et préparer sa formation.
 Croiser mes envies et mes expériences.
 
 - **Vues** · Portrait personnel, exemple et bilan collé
-- **Accès** · Menu · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [L’arbre des connaissances](#arbre) · [Le seizième doctorat](#seizieme) · [Mon carnet du labo](#carnet) · `#adn`
+- **Accès** · Menu · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [L’arbre des connaissances](#arbre) · [Le seizième doctorat](#seizieme) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Mon carnet du labo](#carnet) · `#adn`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [Laboratoire virtuel](#labo) · [Bibliographie](#biblio) · [Galaxie scientifique](#galaxie) · [L’arbre des connaissances](#arbre) · [Le seizième doctorat](#seizieme)
 - **Prérequis** · — · **Facultatifs** · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [Mon carnet du labo](#carnet) · [Mes lectures](#lectures)
 - **Données** · Portrait calculé en mémoire, lectures et réponses si disponibles
@@ -755,7 +756,7 @@ Croiser mes envies et mes expériences.
 Composer mon propre sujet de recherche.
 
 - **Vues** · Composer, personnaliser, relire et copier
-- **Accès** · Menu · [Mon ADN scientifique](#adn) · `#seizieme`
+- **Accès** · Menu · [Mon ADN scientifique](#adn) · [L’Encyclopédie de l’Atlas](#encyclopedie) · `#seizieme`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Mon ADN scientifique](#adn) · [Questionnaire d’orientation](#orientation) · [Bibliographie](#biblio)
 - **Prérequis** · — · **Facultatifs** · [Mon ADN scientifique](#adn) · [Questionnaire d’orientation](#orientation) · [Bibliographie](#biblio)
 - **Données** · Trois brouillons locaux avec textes personnels
@@ -775,6 +776,37 @@ Composer mon propre sujet de recherche.
 
 [Retour au sommaire](#sommaire)
 
+## encyclopedie
+
+**L’Encyclopédie de l’Atlas** · Bibliothèque · outil · alpha-0.26.0.0
+
+Trouver un outil et en essayer une démonstration.
+
+- **Vues** · Rayons, parcours, connexions, chronologie, cabinet du chat et fiches
+- **Accès** · Menu · [Aide](#aide) · `#encyclopedie`
+- **Vers** · [Les 15 doctorats](#accueil) · [Découverte](#decouverte) · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [L’évolution d’une langue](#neri) · [Les ponts inattendus](#ponts) · [Carte européenne](#carte) · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Ma vie de doctorant](#vie) · [Galaxie scientifique](#galaxie) · [Les frontières de la connaissance](#frontieres) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [Laboratoire virtuel](#labo) · [La fabrique d’expériences](#fabrique) · [Le détective scientifique](#enquetes) · [Le tribunal scientifique](#tribunal) · [Reviewer 2](#reviewer) · [Les accidents de la recherche](#accidents) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [Bibliographie](#biblio) · [Réseau de citations](#citations) · [Mes PDF](#pdf) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Mes lectures](#lectures) · [Mon carnet du labo](#carnet) · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Navigation et réglages communs](#navigation) · [Aide](#aide) · [Candidater](#candidature)
+- **Prérequis** · — · **Facultatifs** · —
+- **Données** · Recherche en mémoire dans la page. Étapes publiques dans le parcours de l’onglet. Démonstrations fictives sans écriture dans les outils.
+- **Clavier** · Tab et Entrée, Échap pour effacer une recherche · Aide F1 et guide du dépôt
+- **Pilote** · [`enRender`](_src/modules/encyclopedie/guide.js) · **Action** · `enHome` · **Icône** · `enBook`
+- **Essai** · Chercher Reviewer 2 puis faire varier la décision fictive et revenir aux résultats
+
+| Identifiant | Usage | Repères du code |
+|---|---|---|
+| `encyclopedie.rayons` | Parcourir les fiches par rubrique et retrouver les fonctions de chaque outil | `enShelves` |
+| `encyclopedie.recherche` | Chercher un mot ou un besoin dans les usages et les explications | `enResults` |
+| `encyclopedie.projets` | Distinguer les résultats dans les synthèses des doctorats et rejoindre leur fiche | `enProjects` |
+| `encyclopedie.parcours` | Suivre un itinéraire conseillé pour un profil | `enTours` |
+| `encyclopedie.demo` | Essayer un exemple en étapes sans modifier ses choix réels | `enDemo` |
+| `encyclopedie.methode` | Comprendre la question scientifique, le calcul et ses limites | `enArticle` |
+| `encyclopedie.liens` | Explorer les passages entre outils et les données réutilisées | `enGraph` |
+| `encyclopedie.vie-privee` | Vérifier les données utilisées et leur durée de conservation | `enArticle` |
+| `encyclopedie.chronologie` | Parcourir les jalons de l’Atlas et retrouver le contexte de chaque outil | `enTimeline` |
+| `encyclopedie.surprise` | Découvrir un usage tiré au sort et essayer sa démonstration | `enSurprise` |
+| `encyclopedie.sql` | 🐾 Démêler les doublons du bibliothécaire en comptant les identifiants distincts | `enAudit` |
+
+[Retour au sommaire](#sommaire)
+
 ## biblio
 
 **Bibliographie** · Bibliothèque · outil · alpha-0.4.0.0
@@ -782,7 +814,7 @@ Composer mon propre sujet de recherche.
 Parcourir les références et les auteurs.
 
 - **Vues** · Références, auteurs, #bibliographie-DC7 ou suffixe de notice
-- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Galaxie scientifique](#galaxie) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Laboratoire virtuel](#labo) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [Réseau de citations](#citations) · [Mes lectures](#lectures) · [Fiche d’un doctorat](#fiche) · `#bibliographie` (vue partagée)
+- **Accès** · Menu · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Galaxie scientifique](#galaxie) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Laboratoire virtuel](#labo) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Réseau de citations](#citations) · [Mes lectures](#lectures) · [Fiche d’un doctorat](#fiche) · `#bibliographie` (vue partagée)
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Réseau de citations](#citations) · [Mes lectures](#lectures)
 - **Prérequis** · — · **Facultatifs** · [Lecteur augmenté](#lecteur) · [Mes lectures](#lectures)
 - **Données** · Requête, notice et tri dans le parcours
@@ -812,7 +844,7 @@ Parcourir les références et les auteurs.
 Explorer les liens entre publications.
 
 - **Vues** · #citations et suffixe de notice
-- **Accès** · Menu · [Chemins de la connaissance](#chemins) · [Bibliographie](#biblio) · [Mes lectures](#lectures) · `#citations`
+- **Accès** · Menu · [Chemins de la connaissance](#chemins) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Bibliographie](#biblio) · [Mes lectures](#lectures) · `#citations`
 - **Vers** · [Bibliographie](#biblio)
 - **Prérequis** · [Bibliographie](#biblio) · **Facultatifs** · —
 - **Données** · Centre du graphe dans le parcours
@@ -833,7 +865,7 @@ Explorer les liens entre publications.
 Importer ou lire tes fiches locales.
 
 - **Vues** · Sélection ou dépôt de fichiers, import multiple
-- **Accès** · Menu · [Lecteur augmenté](#lecteur)
+- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Lecteur augmenté](#lecteur)
 - **Vers** · [Lecteur augmenté](#lecteur) · [Fiche d’un doctorat](#fiche)
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Fichiers en mémoire ou IndexedDB sur demande
@@ -857,7 +889,7 @@ Importer ou lire tes fiches locales.
 Retrouver tes doctorats préférés.
 
 - **Vues** · Liste personnelle, état du navigateur
-- **Accès** · Menu · [Les 15 doctorats](#accueil) · [Carte européenne](#carte) · [Galaxie scientifique](#galaxie) · [Fiche d’un doctorat](#fiche)
+- **Accès** · Menu · [Les 15 doctorats](#accueil) · [Carte européenne](#carte) · [Galaxie scientifique](#galaxie) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche)
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Lecteur augmenté](#lecteur) · [Comparer](#comparaison)
 - **Prérequis** · — · **Facultatifs** · [Les 15 doctorats](#accueil)
 - **Données** · Identifiants des projets en local
@@ -878,7 +910,7 @@ Retrouver tes doctorats préférés.
 Confronter jusqu’à trois doctorats.
 
 - **Vues** · Deux ou trois projets, radar et tableau depuis la version 0.3
-- **Accès** · Menu · [Les 15 doctorats](#accueil) · [Questionnaire d’orientation](#orientation) · [Mes favoris](#favoris) · [Fiche d’un doctorat](#fiche) · `#comparer`
+- **Accès** · Menu · [Les 15 doctorats](#accueil) · [Questionnaire d’orientation](#orientation) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Mes favoris](#favoris) · [Fiche d’un doctorat](#fiche) · `#comparer`
 - **Vers** · [Fiche d’un doctorat](#fiche) · [Questionnaire d’orientation](#orientation) · [Lecteur augmenté](#lecteur)
 - **Prérequis** · — · **Facultatifs** · [Questionnaire d’orientation](#orientation)
 - **Données** · Sélection courante de trois projets maximum
@@ -904,7 +936,7 @@ Confronter jusqu’à trois doctorats.
 Retrouver et exporter tes références.
 
 - **Vues** · Onglet Mes lectures, adresse partagée avec Bibliographie
-- **Accès** · Menu · [Bibliographie](#biblio) · `#bibliographie` (vue partagée)
+- **Accès** · Menu · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Bibliographie](#biblio) · `#bibliographie` (vue partagée)
 - **Vers** · [Bibliographie](#biblio) · [Réseau de citations](#citations)
 - **Prérequis** · [Bibliographie](#biblio) · **Facultatifs** · —
 - **Données** · Sélection locale de notices
@@ -925,7 +957,7 @@ Retrouver et exporter tes références.
 Revoir tes essais et copier ton bilan.
 
 - **Vues** · #labo-carnet
-- **Accès** · Menu · [Laboratoire virtuel](#labo) · `#labo-carnet`
+- **Accès** · Menu · [Laboratoire virtuel](#labo) · [L’Encyclopédie de l’Atlas](#encyclopedie) · `#labo-carnet`
 - **Vers** · [Laboratoire virtuel](#labo) · [Mon ADN scientifique](#adn)
 - **Prérequis** · [Laboratoire virtuel](#labo) · **Facultatifs** · [Mon ADN scientifique](#adn)
 - **Données** · Avis et essais lus dans le carnet local
@@ -947,7 +979,7 @@ Revoir tes essais et copier ton bilan.
 Consulter la synthèse depuis les cartes, les modules et les liens DC.
 
 - **Vues** · #DC1 à #DC15, 18 passerelles par fiche et 19 pour DC6 et DC12 · Néri uniquement pour DC6 et DC12
-- **Accès** · [Les 15 doctorats](#accueil) · [Découverte](#decouverte) · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [L’évolution d’une langue](#neri) · [Les ponts inattendus](#ponts) · [Carte européenne](#carte) · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Ma vie de doctorant](#vie) · [Galaxie scientifique](#galaxie) · [Les frontières de la connaissance](#frontieres) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [Laboratoire virtuel](#labo) · [La fabrique d’expériences](#fabrique) · [Le détective scientifique](#enquetes) · [Le tribunal scientifique](#tribunal) · [Reviewer 2](#reviewer) · [Les accidents de la recherche](#accidents) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [Bibliographie](#biblio) · [Mes PDF](#pdf) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Lecteur augmenté](#lecteur) · `#DC9`
+- **Accès** · [Les 15 doctorats](#accueil) · [Découverte](#decouverte) · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [L’évolution d’une langue](#neri) · [Les ponts inattendus](#ponts) · [Carte européenne](#carte) · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Ma vie de doctorant](#vie) · [Galaxie scientifique](#galaxie) · [Les frontières de la connaissance](#frontieres) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Questionnaire d’orientation](#orientation) · [Le doctorat à l’aveugle](#aveugle) · [Laboratoire virtuel](#labo) · [La fabrique d’expériences](#fabrique) · [Le détective scientifique](#enquetes) · [Le tribunal scientifique](#tribunal) · [Reviewer 2](#reviewer) · [Les accidents de la recherche](#accidents) · [L’arbre des connaissances](#arbre) · [Mon ADN scientifique](#adn) · [Le seizième doctorat](#seizieme) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Bibliographie](#biblio) · [Mes PDF](#pdf) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Lecteur augmenté](#lecteur) · `#DC9`
 - **Vers** · [Machine à voyager dans le temps](#temps) · [La une de demain](#gazette) · [Les frontières de la connaissance](#frontieres) · [Dans la tête d’un apprenant](#apprenant) · [Laboratoire des illusions linguistiques](#illusions) · [Les ponts inattendus](#ponts) · [L’évolution d’une langue](#neri) · [Le tribunal scientifique](#tribunal) · [Reviewer 2](#reviewer) · [Les accidents de la recherche](#accidents) · [Ma vie de doctorant](#vie) · [Le détective scientifique](#enquetes) · [L’arbre des connaissances](#arbre) · [La fabrique d’expériences](#fabrique) · [Constellation humaine](#equipes) · [Laboratoire virtuel](#labo) · [Bibliographie](#biblio) · [Carte européenne](#carte) · [Galaxie scientifique](#galaxie) · [Lecteur augmenté](#lecteur) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Candidater](#candidature)
 - **Prérequis** · — · **Facultatifs** · [Lecteur augmenté](#lecteur) · [Mes favoris](#favoris) · [Comparer](#comparaison)
 - **Données** · Projet courant et position dans le parcours
@@ -970,7 +1002,7 @@ Consulter la synthèse depuis les cartes, les modules et les liens DC.
 Ouvrir une page d’une fiche locale.
 
 - **Vues** · Lecture depuis une page ou une référence, carnet et outils augmentés depuis 0.2
-- **Accès** · [Les 15 doctorats](#accueil) · [Carte européenne](#carte) · [Machine à voyager dans le temps](#temps) · [Galaxie scientifique](#galaxie) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Questionnaire d’orientation](#orientation) · [Laboratoire virtuel](#labo) · [Bibliographie](#biblio) · [Mes PDF](#pdf) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Fiche d’un doctorat](#fiche)
+- **Accès** · [Les 15 doctorats](#accueil) · [Carte européenne](#carte) · [Machine à voyager dans le temps](#temps) · [Galaxie scientifique](#galaxie) · [Constellation humaine](#equipes) · [Chemins de la connaissance](#chemins) · [Questionnaire d’orientation](#orientation) · [Laboratoire virtuel](#labo) · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Bibliographie](#biblio) · [Mes PDF](#pdf) · [Mes favoris](#favoris) · [Comparer](#comparaison) · [Fiche d’un doctorat](#fiche)
 - **Vers** · [Mes PDF](#pdf) · [Fiche d’un doctorat](#fiche) · [Les 15 doctorats](#accueil) · [Galaxie scientifique](#galaxie)
 - **Prérequis** · [Mes PDF](#pdf) · **Facultatifs** · [Galaxie scientifique](#galaxie)
 - **Données** · Texte et carnet en mémoire, persistance avec le document dans IndexedDB si choisie
@@ -1002,7 +1034,7 @@ Ouvrir une page d’une fiche locale.
 Bandeau, parcours et commandes partagées.
 
 - **Vues** · Menu compact jusqu’à 930 px, bandeau, parcours et liens directs · historique depuis 0.2.0.1
-- **Accès** · Bandeau et historique
+- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · Bandeau et historique
 - **Vers** · [Les 15 doctorats](#accueil) · [Aide](#aide) · [Candidater](#candidature) · [Carte européenne](#carte) · [Galaxie scientifique](#galaxie)
 - **Prérequis** · — · **Facultatifs** · [Carte européenne](#carte) · [Galaxie scientifique](#galaxie)
 - **Données** · Parcours de l’onglet et position de lecture
@@ -1028,8 +1060,8 @@ Bandeau, parcours et commandes partagées.
 Consulter le guide intégré.
 
 - **Vues** · Présentation, Raccourcis, Version et Outils
-- **Accès** · [Navigation et réglages communs](#navigation)
-- **Vers** · —
+- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Navigation et réglages communs](#navigation)
+- **Vers** · [L’Encyclopédie de l’Atlas](#encyclopedie)
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Aucune saisie nécessaire
 - **Clavier** · F1 hors fenêtre modale · Repères fonctionnels du dépôt
@@ -1049,7 +1081,7 @@ Consulter le guide intégré.
 Préparer un dossier et retrouver les liens officiels.
 
 - **Vues** · Bouton Candidater, appel officiel et formulaire externe
-- **Accès** · [Fiche d’un doctorat](#fiche) · [Navigation et réglages communs](#navigation)
+- **Accès** · [L’Encyclopédie de l’Atlas](#encyclopedie) · [Fiche d’un doctorat](#fiche) · [Navigation et réglages communs](#navigation)
 - **Vers** · —
 - **Prérequis** · — · **Facultatifs** · —
 - **Données** · Aucun dossier transmis par l’Atlas

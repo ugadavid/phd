@@ -63,7 +63,7 @@ def main():
             and img.get("width") == img.get("height") == "1"
             and pixel in html.rsplit("</script>", 1)[-1], "Attributs et position du pixel")
     print(f"{versions[0]} · {len(guides)} documents, liens locaux, 15 DC, 79 pages, "
-          "32 accès, 9 missions, historique et pixel OK")
+          "33 accès, 9 missions, historique et pixel OK")
 
 
 if __name__ == "__main__":

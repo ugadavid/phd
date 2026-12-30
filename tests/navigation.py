@@ -82,10 +82,10 @@ def run(browser, url, width):
     require(ev("version") in page.locator("#modal").inner_text(), "Version de l’aide")
     page.keyboard.press("Escape")
     groups = ev("guideGroups")
-    require([len(g[4]) for g in groups] == [14, 11, 3, 4], "Structure du menu")
+    require([len(g[4]) for g in groups] == [14, 11, 4, 4], "Structure du menu")
     guide = (ROOT / "FONCTIONNALITES.md").read_text(encoding="utf-8")
     rows = re.findall(r"^\| ([^|]+) \| [^|]+ \| `([^`]+)` \| (?:`(#[^`]+)`|—) \|$", guide, re.M)
-    require(len(rows) == 32, "Inventaire des destinations")
+    require(len(rows) == 33, "Inventaire des destinations")
     i = 0
     for group_index, group in enumerate(groups):
         for act, _, name, tip, *value in group[4]:

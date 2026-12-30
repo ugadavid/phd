@@ -1,10 +1,11 @@
 function options(arr,sel){return arr.map(([i,s])=>`<option value="${i}" ${String(i)===String(sel)?'selected':''}>${esc(s)}</option>`).join('')}
 function renderAtlas(){
- ilHalt();
+ enStop();ilHalt();
  vtStop();
  labStop();if(atlas==='lab'){document.body.classList.add('exploring');host.hidden=false;labRender();return}
  document.body.classList.toggle('exploring',!!atlas);host.hidden=!atlas;
  if(!atlas){host.innerHTML='';return}
+ if(atlas==='encyclopedie')return enRender();
  if(atlas==='reviewer')return rvRender();
  if(atlas==='ponts')return pnRender();
  if(atlas==='neri')return nrRender();

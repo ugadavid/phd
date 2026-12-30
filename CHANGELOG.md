@@ -1,6 +1,10 @@
 # Historique de l’Atlas
 
-## 30 décembre 2026 · ATL-003 · alpha-0.25.0.1
+## 30 décembre 2026 · ATL-004 · alpha-0.26.0.0
+
+[L’Encyclopédie](missions/ATL-004.md) rejoint Bibliothèque et F1. Les 239 usages précédents et les 11 usages du guide donnent 250 usages dans 38 fiches. Recherche séparée des doctorats, sept parcours, démonstrations, carte, chronologie et registre SQL du Pr. Miaou. Nouvel essai sur le fichier autonome, contrôle des 33 accès dans les deux menus et vérification de Retour. Les parcours conseillés, les durées et les cas illustratifs restent des choix éditoriaux.
+
+## 30 décembre 2026 · [ATL-003](https://github.com/ugadavid/phd/commit/62930de6b21b45dc03da92a9b693a52f186d4954) · alpha-0.25.0.1
 
 [Organisation des sources et résultats](missions/ATL-003.md). [Assemblage](ARCHITECTURE.md#assemblage) du fichier autonome, séparation de Reviewer 2, liens du catalogue vers les pilotes et essais de reconstruction et de relecture. Le contenu applicatif reste identique à ATL-002 hors version et date d’édition. La règle de publication après GO est consignée dans [AGENTS.md](AGENTS.md).
 

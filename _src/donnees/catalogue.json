@@ -2499,6 +2499,155 @@
       "nature": "simulation"
     },
     {
+      "id": "encyclopedie",
+      "titre": "L’Encyclopédie de l’Atlas",
+      "groupe": "bibliotheque",
+      "icone": "enBook",
+      "resume": "Trouver un outil et en essayer une démonstration",
+      "action": "enHome",
+      "valeur": null,
+      "fragment": "#encyclopedie",
+      "repere": "alpha-0.26.0.0",
+      "pilote": "enRender",
+      "variantes": "Rayons, parcours, connexions, chronologie, cabinet du chat et fiches",
+      "clavier": "Tab et Entrée, Échap pour effacer une recherche",
+      "donnees": "Recherche en mémoire dans la page. Étapes publiques dans le parcours de l’onglet. Démonstrations fictives sans écriture dans les outils.",
+      "requis": [],
+      "facultatifs": [],
+      "liens": [
+        "accueil",
+        "decouverte",
+        "apprenant",
+        "illusions",
+        "neri",
+        "ponts",
+        "carte",
+        "temps",
+        "gazette",
+        "vie",
+        "galaxie",
+        "frontieres",
+        "equipes",
+        "chemins",
+        "orientation",
+        "aveugle",
+        "labo",
+        "fabrique",
+        "enquetes",
+        "tribunal",
+        "reviewer",
+        "accidents",
+        "arbre",
+        "adn",
+        "seizieme",
+        "biblio",
+        "citations",
+        "pdf",
+        "favoris",
+        "comparaison",
+        "lectures",
+        "carnet",
+        "fiche",
+        "lecteur",
+        "navigation",
+        "aide",
+        "candidature"
+      ],
+      "essai": "Chercher Reviewer 2 puis faire varier la décision fictive et revenir aux résultats",
+      "fonctions": [
+        {
+          "id": "encyclopedie.rayons",
+          "usage": "Parcourir les fiches par rubrique et retrouver les fonctions de chaque outil",
+          "indices": [
+            "enShelves"
+          ],
+          "chat": false
+        },
+        {
+          "id": "encyclopedie.recherche",
+          "usage": "Chercher un mot ou un besoin dans les usages et les explications",
+          "indices": [
+            "enResults"
+          ],
+          "chat": false
+        },
+        {
+          "id": "encyclopedie.projets",
+          "usage": "Distinguer les résultats dans les synthèses des doctorats et rejoindre leur fiche",
+          "indices": [
+            "enProjects"
+          ],
+          "chat": false
+        },
+        {
+          "id": "encyclopedie.parcours",
+          "usage": "Suivre un itinéraire conseillé pour un profil",
+          "indices": [
+            "enTours"
+          ],
+          "chat": false
+        },
+        {
+          "id": "encyclopedie.demo",
+          "usage": "Essayer un exemple en étapes sans modifier ses choix réels",
+          "indices": [
+            "enDemo"
+          ],
+          "chat": false
+        },
+        {
+          "id": "encyclopedie.methode",
+          "usage": "Comprendre la question scientifique, le calcul et ses limites",
+          "indices": [
+            "enArticle"
+          ],
+          "chat": false
+        },
+        {
+          "id": "encyclopedie.liens",
+          "usage": "Explorer les passages entre outils et les données réutilisées",
+          "indices": [
+            "enGraph"
+          ],
+          "chat": false
+        },
+        {
+          "id": "encyclopedie.vie-privee",
+          "usage": "Vérifier les données utilisées et leur durée de conservation",
+          "indices": [
+            "enArticle"
+          ],
+          "chat": false
+        },
+        {
+          "id": "encyclopedie.chronologie",
+          "usage": "Parcourir les jalons de l’Atlas et retrouver le contexte de chaque outil",
+          "indices": [
+            "enTimeline"
+          ],
+          "chat": false
+        },
+        {
+          "id": "encyclopedie.surprise",
+          "usage": "Découvrir un usage tiré au sort et essayer sa démonstration",
+          "indices": [
+            "enSurprise"
+          ],
+          "chat": false
+        },
+        {
+          "id": "encyclopedie.sql",
+          "usage": "Démêler les doublons du bibliothécaire en comptant les identifiants distincts",
+          "indices": [
+            "enAudit"
+          ],
+          "chat": true
+        }
+      ],
+      "aide": "Aide F1 et guide du dépôt",
+      "nature": "outil"
+    },
+    {
       "id": "biblio",
       "titre": "Bibliographie",
       "groupe": "bibliotheque",
@@ -3359,7 +3508,9 @@
       "donnees": "Aucune saisie nécessaire",
       "requis": [],
       "facultatifs": [],
-      "liens": [],
+      "liens": [
+        "encyclopedie"
+      ],
       "essai": "Appuyer sur F1 puis retrouver le catalogue dans Outils",
       "fonctions": [
         {

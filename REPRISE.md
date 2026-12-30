@@ -1,6 +1,6 @@
 # Reprendre l’Atlas HODACE
 
-**Point de reprise du 30 décembre 2026 · ATL-003 · alpha-0.25.0.1**
+**Point de reprise du 30 décembre 2026 · ATL-004 · alpha-0.26.0.0**
 
 Pour reprendre sans le fil d’origine, lire d’abord le bloc ci-dessous. Le [site](https://ugadavid.github.io/phd/) aide à explorer quinze doctorats et à essayer des activités de recherche. C’est un guide indépendant. Les conditions officielles relèvent des établissements et de l’appel HODACE.
 
@@ -10,12 +10,13 @@ Pour reprendre sans le fil d’origine, lire d’abord le bloc ci-dessous. Le [s
 
 ## Où en sommes-nous ?
 
-- **Dernière expérience ajoutée** · [Reviewer 2, d498726b](https://github.com/ugadavid/phd/commit/d498726bc70247df218a43bd6c9e2b4fd71f8c80). [Publication vérifiée](https://github.com/ugadavid/phd/actions/runs/52724474999). Les numéros alpha associés aux rubriques du guide indiquent leur histoire.
+- **Avant le guide** · [Reviewer 2, d498726b](https://github.com/ugadavid/phd/commit/d498726bc70247df218a43bd6c9e2b4fd71f8c80). [Publication vérifiée](https://github.com/ugadavid/phd/actions/runs/52724474999). Les numéros alpha associés aux rubriques du guide indiquent leur histoire.
 - **ATL-001** · Ajout du dossier de reprise, du relevé des accès et de premiers tests. Cette étape documentaire a conservé la version de Reviewer 2. Ce dossier décrit un état précis, à confronter à la tête de branche lors de chaque reprise.
-- **ATL-002** · Le [catalogue](CATALOGUE.md) alimente les quatre rubriques du menu. Les 32 entrées et cinq destinations hors menu regroupent 239 usages, dont 14 interventions du chat. Depuis l’aide F1, descendre à Outils. La [recette](TESTS.md) distingue les contrôles du catalogue, les clics testés et les essais manuels.
-- **[ATL-003](missions/ATL-003.md)** · Sources séparées, pilote Reviewer 2 et assemblage reproductible. Éditer [_src](_src/) et reconstruire [index.html](index.html). Les 37 destinations du catalogue renvoient à leur code. Les contrôles de [TESTS.md](TESTS.md) couvrent aussi le fichier autonome.
+- **ATL-002** · Le [catalogue](CATALOGUE.md) alimente les quatre rubriques du menu. À ce jalon, les 32 entrées et cinq destinations hors menu regroupaient 239 usages, dont 14 interventions du chat. Depuis l’aide F1, descendre à Outils. La [recette](TESTS.md) distingue les contrôles du catalogue, les clics testés et les essais manuels.
+- **[ATL-003](missions/ATL-003.md)** · Sources séparées, pilote Reviewer 2 et assemblage reproductible. Éditer [_src](_src/) et reconstruire [index.html](index.html). Les 37 destinations de ce jalon renvoyaient à leur code. Les contrôles de [TESTS.md](TESTS.md) couvrent aussi le fichier autonome.
+- **[ATL-004](missions/ATL-004.md)** · [Encyclopédie interactive](https://ugadavid.github.io/phd/#encyclopedie) dans Bibliothèque et F1. 33 entrées et cinq outils hors menu, 250 usages dont 15 interventions du chat. Compléter les notices à chaque ajout et rejouer `python tests/encyclopedie.py`.
 - **Règle de clôture** · Chaque GO Atlas inclut la publication sur Pages après essais réussis. En cas d’échec, commit et push sur une branche séparée. Voir [AGENTS.md](AGENTS.md).
-- **Suite proposée** · ATL-004, Encyclopédie interactive. Les six missions suivantes attendent chacune leur GO.
+- **Suite proposée** · ATL-005, Les Coulisses. Les cinq missions suivantes attendent chacune leur GO.
 
 ## Repartir d’une copie propre
 
@@ -23,7 +24,7 @@ Pour reprendre sans le fil d’origine, lire d’abord le bloc ci-dessous. Le [s
 2. Depuis la racine, exécuter `python tests/reprise.py`. Pour la vérification en navigateur, suivre [TESTS.md](TESTS.md). Elle bloque les appels externes, dont la mesure de fréquentation.
 3. Pour une visite manuelle, ouvrir `index.html` ou lancer `python -m http.server 8000 --bind 127.0.0.1` puis visiter `http://127.0.0.1:8000/#DC9`. Arrêter le serveur avec Ctrl+C. Une ouverture manuelle connectée peut compter une visite. La consultation ne demande ni serveur applicatif ni outil de compilation. Pour modifier et réassembler le site, consulter [Architecture](ARCHITECTURE.md#assemblage).
 4. Sur la fiche DC9, ouvrir **Reviewer 2**, puis **Le carnet SQL du Pr. Miaou**. Le résultat passe de 1 à 0 en essayant `COUNT(p.id)`. Revenir à la fiche via **Fiche DC9**, ouvrir **Ses 14 ponts**, puis utiliser **Retour**. Vérifier la version dans l’aide.
-5. Pour comparer à l’état de référence, `git hash-object index.html` donnait `a29d7ce2152f9957e1061b3220b5113527d48db4` au jalon ATL-003, avec les fins de ligne du dépôt. Une différence appelle une lecture du diff et de l’historique. Elle ne justifie jamais un retour automatique en arrière.
+5. Pour comparer à l’état de référence, `git hash-object index.html` donnait `c87410b90f6c20642eae5ad555dae31e372b7c83` au jalon ATL-004, avec les fins de ligne du dépôt. Une différence appelle une lecture du diff et de l’historique. Elle ne justifie jamais un retour automatique en arrière.
 
 ## Quel document ouvrir ensuite ?
 

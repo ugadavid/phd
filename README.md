@@ -9,12 +9,12 @@ Les conditions en vigueur sont celles des établissements et de l’appel offici
 
 ## Reprendre ou maintenir le projet
 
-**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-003](missions/ATL-003.md), l’Atlas passe en alpha-0.25.0.1. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
+**[Commencer par REPRISE.md](REPRISE.md)** pour reprendre sans l’historique de conversation. Avec [ATL-004](missions/ATL-004.md), l’Atlas passe en alpha-0.26.0.0. Depuis le site, utiliser **Aide (F1) → Outils → Catalogue des fonctionnalités**.
 
 - [Sources et assemblage](ARCHITECTURE.md#assemblage) pour les contributeurs. Le fichier `index.html` reste autonome. Dans le catalogue, cliquer sur le pilote pour retrouver le fichier qui gère une destination.
-- [Les 239 usages de l’Atlas](CATALOGUE.md) et [les 14 interventions du Pr. Miaou](CATALOGUE.md#miaou).
+- [Les 250 usages de l’Atlas](CATALOGUE.md) et [les 15 interventions du Pr. Miaou](CATALOGUE.md#miaou).
 
-- [Inventaire des 32 accès](FONCTIONNALITES.md) et [carte du code et des données](ARCHITECTURE.md).
+- [Inventaire des 33 accès](FONCTIONNALITES.md) et [carte du code et des données](ARCHITECTURE.md).
 - [Consignes de contribution](AGENTS.md), [décisions](DECISIONS.md) et [tests reproductibles](TESTS.md).
 - [Historique des versions](CHANGELOG.md) et [neuf missions proposées ou réalisées](ROADMAP.md).
 
@@ -30,12 +30,22 @@ Le site statique tient dans `index.html`. Il se consulte avec GitHub Pages (bran
 | --- | --- |
 | Explorer | Les 15 doctorats, Découverte, Dans la tête d’un apprenant, Laboratoire des illusions linguistiques, L’évolution d’une langue, Les ponts inattendus, Carte européenne, Machine à voyager dans le temps, La une de demain, Ma vie de doctorant, Galaxie scientifique, Les frontières de la connaissance, Constellation humaine, Chemins de la connaissance |
 | S’orienter | Questionnaire d’orientation, Le doctorat à l’aveugle, Laboratoire virtuel, La fabrique d’expériences, Le détective scientifique, Le tribunal scientifique, Reviewer 2, Les accidents de la recherche, L’arbre des connaissances, Mon ADN scientifique, Le seizième doctorat |
-| Bibliothèque | Bibliographie, Réseau de citations, Mes PDF |
+| Bibliothèque | L’Encyclopédie de l’Atlas, Bibliographie, Réseau de citations, Mes PDF |
 | Ma sélection | Mes favoris, Comparer, Mes lectures, Mon carnet du labo |
 
 Sur petit écran, **Menu** affiche les quatre groupes dans un panneau déroulant. Le logo HODACE retrouve la liste des doctorats. **Candidater** et l’aide restent accessibles dans le bandeau. Par exemple, pour copier le bilan de tes expériences, ouvre **Ma sélection → Mon carnet du labo → Copier mon bilan**.
 
 Au clavier, utilise Tab pour atteindre une rubrique, Entrée ou ↓ pour l’ouvrir, ↑ et ↓ pour parcourir ses entrées, puis Entrée pour choisir. Sur ordinateur, ← et → passent d’une rubrique à l’autre. Échap referme le menu. F1 affiche l’aide. Ouvrir un menu ne crée aucune étape dans l’historique de l’Atlas.
+
+## L’Encyclopédie de l’Atlas · alpha-0.26.0.0
+
+Dans **Bibliothèque**, ouvre [L’Encyclopédie de l’Atlas](https://ugadavid.github.io/phd/#encyclopedie). Autre accès par **F1 → Outils**. Cherche « mémoire » ou « évaluation ». Le premier résultat regroupe les outils du guide. Plus bas, le second porte sur les synthèses publiques des quinze doctorats. Le filtre de rubrique agit seulement sur le guide. Échap efface le texte lorsque le curseur est dans la recherche.
+
+- **Les fiches** donnent le premier geste, une démo en trois étapes, les usages, les principes scientifiques et les limites, les connexions, les données et le jalon de référence. Les durées et niveaux sont indicatifs. Le lien technique ouvre le catalogue sur GitHub.
+- **[Reviewer 2](https://ugadavid.github.io/phd/#encyclopedie/reviewer/demo)** montre une objection du DC9. Passe à la décision, révise la réponse et vérifie le nouveau verdict. La démo recalcule ce cas fictif sans modifier ta lettre. Dans toutes les démos, tu peux avancer à la main ou lancer la lecture. Le bouton de la fiche ouvre le vrai module, avec ses propres données.
+- **Parcours** propose sept itinéraires. Une fois sur une fiche, la suite se trouve en bas. **Surprends-moi** présente un usage choisi au hasard. **Connexions** distingue les raccourcis des exemples de données réutilisées. Choisis un voisin pour recentrer la carte et déplie la liste complète pour tout voir.
+- **Chronologie** classe les versions de référence du catalogue. Pour l’historique des corrections, voir le [journal](CHANGELOG.md). **Le coin du chat** réunit ses interventions. Clique sur le bibliothécaire pour vérifier son inventaire.
+- **Retour** retrouve la sélection pendant la visite. La recherche disparaît au rechargement. L’adresse publique désigne une vue, une fiche ou un chapitre. Elle ne contient ni texte saisi ni réponse d’atelier. L’animation de la bibliothèque se met en pause en bas à droite. La préférence système de réduction des mouvements est respectée.
 
 ## Les ponts inattendus · alpha-0.23.0.0
 

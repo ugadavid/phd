@@ -19,7 +19,7 @@ function buildGuide(){
  refreshGuide()
 }
 function refreshGuide(){
- const active=({reviewer:'rvHome',ponts:'pnHome',neri:'nrHome',illusions:'ilHome',brain:'cxHome',court:'jtHome',accidents:'acHome',frontiers:'frHome',press:'uneHome',factory:'fxHome',tree:'kgHome',detective:'iqHome',life:'mvHome',time:'vtHome',xvi:'sxHome',people:'hcHome',dna:'dnaHome',map:'map',sky:'sky',trails:'trEnter',lab:labId===-1?'labBook':'labHome'})[atlas]||mode;
+ const active=({encyclopedie:'enHome',reviewer:'rvHome',ponts:'pnHome',neri:'nrHome',illusions:'ilHome',brain:'cxHome',court:'jtHome',accidents:'acHome',frontiers:'frHome',press:'uneHome',factory:'fxHome',tree:'kgHome',detective:'iqHome',life:'mvHome',time:'vtHome',xvi:'sxHome',people:'hcHome',dna:'dnaHome',map:'map',sky:'sky',trails:'trEnter',lab:labId===-1?'labBook':'labHome'})[atlas]||mode;
  const counts={favs:fav.length,compare:compare.length,manage:savedDocs.size,labBook:labDone().length};
  for(const item of guide.querySelectorAll('.gdLink')){
   const {act,val}=item.dataset, count=val==='3'?stackB.size:counts[act],badge=item.lastElementChild;

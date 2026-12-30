@@ -1,6 +1,6 @@
 # Carte technique de l’Atlas
 
-**Repère ATL-003 · alpha-0.25.0.1**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
+**Repère ATL-004 · alpha-0.26.0.0**. Le visiteur ouvre directement [index.html](index.html), qui contient le HTML, les styles, les illustrations SVG, les données, le lecteur PDF et le JavaScript. Pour modifier l’Atlas, partir des [sources](_src/).
 
 **Attention à l’ordre des données.** Au démarrage, chaque fiche reçoit son numéro depuis sa position dans le tableau `docs`. Des tableaux parallèles attribuent les universités, les séjours et les scénarios. Trier les données sources pour modifier l’affichage pourrait associer une note, un PDF ou une expérience au mauvais doctorat. Trier une copie destinée à la vue et vérifier la correspondance des quinze identifiants.
 
@@ -19,6 +19,12 @@
 | [Commun](_src/commun/) | Accueil, illustrations communes, aide, menu, routage, historique, passerelles et styles partagés. |
 | [Modules](_src/modules/) | Dossiers par domaine. Plusieurs destinations peuvent partager un même domaine. |
 | [PDF.js](_src/pdfjs/) | Moteur déjà embarqué et licence. Conserver les charges encodées intactes. |
+
+### Encyclopédie
+
+Le [guide](_src/modules/encyclopedie/guide.js) utilise les destinations, actions, identifiants, liens et usages du catalogue. Les [notices](_src/modules/encyclopedie/notices.js) complètent chaque identifiant avec une estimation, des termes de recherche, un objectif, une règle et trois scènes. Les parcours, les échanges de données documentés et les répliques sont éditoriaux. [Décor](_src/modules/encyclopedie/illustrations.js) et [styles](_src/modules/encyclopedie/style.css) restent locaux. Pour une nouvelle destination, renseigner la notice, vérifier la démo, les liens, l’ouverture réelle et, si nécessaire, la réplique et le paramètre d’entrée dans `enOpen`.
+
+`enRoute` et `enHash` réservent `#encyclopedie/chronologie` aux jalons et `#encyclopedie/temps` à la machine. `enFrame` et `enRestore` participent à Retour. `keepWalk` vide la recherche avant écriture en session. Le guide ne crée aucune clé persistante. La démo du DC9 utilise `rvArticles` et `rvGrade` sans modifier les lettres. La carte distingue les liens de navigation des exemples de flux édités dans `enFlows`. Le décompte SQL simule une jointure gauche en mémoire en comptant au moins une ligne par usage et autant de lignes que de sorties pour sa fiche.
 
 ### Premier module détaillé · Reviewer 2
 

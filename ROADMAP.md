@@ -1,6 +1,6 @@
 # Feuille de route de l’Atlas
 
-**30 décembre 2026 · référence alpha-0.25.0.1**. ATL-001, ATL-002 et [ATL-003](missions/ATL-003.md) sont réalisées. Les six missions suivantes restent des propositions. Chaque GO Atlas inclut désormais le déploiement après essais réussis selon [AGENTS.md](AGENTS.md).
+**30 décembre 2026 · référence alpha-0.26.0.0**. ATL-001, ATL-002, [ATL-003](missions/ATL-003.md) et [ATL-004](missions/ATL-004.md) sont réalisées. Les cinq missions suivantes restent des propositions. Chaque GO Atlas inclut désormais le déploiement après essais réussis selon [AGENTS.md](AGENTS.md).
 
 ## Les neuf missions
 
@@ -20,18 +20,18 @@
 
 Le [catalogue ATL-002](CATALOGUE.md) recense les usages et produit les [tables du menu](FONCTIONNALITES.md). Pour chaque entrée, relever identifiant stable, titre, famille, icône, résumé, responsable dans le code, action et paramètres, adresses et variantes, points d’entrée, dépendances requises ou facultatives, données lues et écrites, durée de conservation, réglages, aide, exemples, version et tests. Séparer contenu public, simulation, données de visite et réglages éditoriaux.
 
-Le catalogue pilote déjà le menu, la documentation technique et des contrôles. Il pourrait ensuite alimenter les fiches, l’Encyclopédie, les Coulisses et l’aide contextuelle. Vérifier notamment `bxTab` avec les valeurs 2 et 3, les deux usages de `#bibliographie`, et les 18 ou 19 boutons de chaque fiche. Le profil de présentation concerne également les chemins qui n’ont pas d’URL propre.
+Le catalogue pilote le menu, la documentation technique, l’Encyclopédie et des contrôles. Il pourrait ensuite alimenter les Coulisses et l’aide contextuelle. Vérifier notamment `bxTab` avec les valeurs 2 et 3, les deux usages de `#bibliographie`, et les 18 ou 19 boutons de chaque fiche. Le profil de présentation concerne également les chemins qui n’ont pas d’URL propre.
 
 ## L’Encyclopédie de l’Atlas
 
-Un compagnon interactif dans la charte du site, avec le Pr. Miaou bibliothécaire, lunettes, escabeau et dossiers. Son rôle serait de faire découvrir une fonction autant que d’en expliquer l’usage.
+Un compagnon interactif dans la charte du site, avec le Pr. Miaou bibliothécaire, lunettes, escabeau et dossiers. Le [guide livré](missions/ATL-004.md) présente 38 fiches et 250 usages.
 
-- **Fiche type** · Rubrique, version d’apparition, public, objectif, durée et difficulté indicatives, nature des contenus, sauvegarde et place de la mascotte. Onglets envisagés pour la présentation, la démonstration animée, le mode d’emploi, l’intérêt scientifique, les calculs, les connexions, les données personnelles et l’historique. Bouton d’accès direct et notes humoristiques du professeur.
+- **Fiche type** · Rubrique, version de référence, public, objectif, durée et difficulté indicatives, nature des contenus, sauvegarde et place de la mascotte. Onglets pour la présentation, la démonstration animée, le mode d’emploi, l’intérêt scientifique, les calculs, les connexions, les données personnelles et l’historique. Bouton d’accès direct et notes humoristiques du professeur.
 - **Exemple** · Reviewer 2, évaluation par les pairs. Quinze manuscrits fictifs, 45 rapports et 135 réponses possibles. Montrer comment une objection se traduit dans la lettre, la décision et une révision. Une durée de cinq à dix minutes par article reste à mesurer.
 - **Recherche transversale** · Par mots et par besoins, par exemple « oral », « statistiques », « mémoire », « accessibilité » ou « évaluation ». Distinguer une correspondance dans l’aide d’une occurrence dans un projet.
 - **Carte interactive** · Éclairer les relations lorsqu’on sélectionne un module. Exemple autour du questionnaire, du jeu à l’aveugle, du labo, des lectures, de l’ADN et du seizième doctorat. Distinguer l’ouverture d’un écran et le partage effectif de données.
 - **Parcours par profil** · Candidat, enseignant-chercheur, responsable pédagogique, étudiant de master, visiteur curieux, développeur qui reprend le projet et DBA qui surveille le chat.
-- **Chronologie et surprises** · Afficher les jalons et les raisons connues. « Je ne savais pas que ça existait ! » proposerait une fonction méconnue avec une courte démonstration.
+- **Chronologie et surprises** · La chronologie montre les versions de référence et les objectifs. « Surprends-moi » propose une fonction méconnue avec une courte démonstration.
 
 ## Les Coulisses de l’Atlas
 
